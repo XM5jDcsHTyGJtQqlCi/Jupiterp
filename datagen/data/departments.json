@@ -934,7 +934,7 @@
                   },
                   "location": [
                     "SQH",
-                    "2120"
+                    "1117"
                   ]
                 }
               }
@@ -7060,8 +7060,8 @@
                     ]
                   },
                   "location": [
-                    "EDU",
-                    "3233"
+                    "SYM",
+                    "0209"
                   ]
                 }
               }
@@ -7110,8 +7110,8 @@
                     ]
                   },
                   "location": [
-                    "EDU",
-                    "1315"
+                    "SYM",
+                    "0209"
                   ]
                 }
               }
@@ -7160,8 +7160,8 @@
                     ]
                   },
                   "location": [
-                    "SQH",
-                    "1123"
+                    "SYM",
+                    "0209"
                   ]
                 }
               }
@@ -7210,8 +7210,8 @@
                     ]
                   },
                   "location": [
-                    "SQH",
-                    "1111"
+                    "KEY",
+                    "0117"
                   ]
                 }
               }
@@ -7260,8 +7260,8 @@
                     ]
                   },
                   "location": [
-                    "EDU",
-                    "2101"
+                    "KEY",
+                    "0117"
                   ]
                 }
               }
@@ -7310,8 +7310,8 @@
                     ]
                   },
                   "location": [
-                    "ATL",
-                    "0201"
+                    "KEY",
+                    "0117"
                   ]
                 }
               }
@@ -8759,10 +8759,7 @@
                       "Pm"
                     ]
                   },
-                  "location": [
-                    "SYM",
-                    "0209"
-                  ]
+                  "location": null
                 }
               }
             ]
@@ -11201,8 +11198,8 @@
                     ]
                   },
                   "location": [
-                    "EDU",
-                    "2101"
+                    "ASY",
+                    "3203"
                   ]
                 }
               }
@@ -11252,8 +11249,8 @@
                     ]
                   },
                   "location": [
-                    "LEF",
-                    "1222"
+                    "ASY",
+                    "3207"
                   ]
                 }
               }
@@ -11303,8 +11300,8 @@
                     ]
                   },
                   "location": [
-                    "LEF",
-                    "1221"
+                    "ASY",
+                    "3203"
                   ]
                 }
               }
@@ -11354,8 +11351,8 @@
                     ]
                   },
                   "location": [
-                    "ARC",
-                    "1125"
+                    "ASY",
+                    "3207"
                   ]
                 }
               }
@@ -12065,7 +12062,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Julie Garver"
+              "Julie Gabrielli"
             ],
             "class_meetings": [
               {
@@ -13078,8 +13075,8 @@
                     ]
                   },
                   "location": [
-                    "TWS",
-                    "1107"
+                    "ESJ",
+                    "2309"
                   ]
                 }
               }
@@ -14544,8 +14541,8 @@
                     ]
                   },
                   "location": [
-                    "QAN",
-                    "1132"
+                    "JMZ",
+                    "0118"
                   ]
                 }
               }
@@ -15329,15 +15326,7 @@
               "Dain McGlashion"
             ],
             "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": null,
-                  "location": [
-                    "ARM",
-                    "0108"
-                  ]
-                }
-              }
+              "Unspecified"
             ]
           }
         ]
@@ -24726,8 +24715,8 @@
                     ]
                   },
                   "location": [
-                    "KEB",
-                    "1200"
+                    "PLS",
+                    "1140"
                   ]
                 }
               },
@@ -24776,8 +24765,8 @@
                     ]
                   },
                   "location": [
-                    "KEB",
-                    "1200"
+                    "PLS",
+                    "1140"
                   ]
                 }
               },
@@ -32919,8 +32908,8 @@
                     ]
                   },
                   "location": [
-                    "ASY",
-                    "3211"
+                    "VMH",
+                    "1311"
                   ]
                 }
               }
@@ -33925,8 +33914,8 @@
           {
             "sec_code": "0601",
             "instructors": [
-              "Adam VanWagner",
-              "Erin Saddler"
+              "Erin Saddler",
+              "Adam VanWagner"
             ],
             "class_meetings": [
               {
@@ -33966,6 +33955,7 @@
           {
             "sec_code": "FP01",
             "instructors": [
+              "Erin Saddler",
               "Tyrone Clifton"
             ],
             "class_meetings": [
@@ -34025,7 +34015,8 @@
           {
             "sec_code": "FP03",
             "instructors": [
-              "Erin Saddler"
+              "Erin Saddler",
+              "Courtney Bigger"
             ],
             "class_meetings": [
               {
@@ -34204,7 +34195,8 @@
           {
             "sec_code": "FP09",
             "instructors": [
-              "Erin Saddler"
+              "Erin Saddler",
+              "Zachary Lyons"
             ],
             "class_meetings": [
               {
@@ -39374,7 +39366,7 @@
                   },
                   "location": [
                     "VMH",
-                    "2505"
+                    "1418"
                   ]
                 }
               }
@@ -39979,6 +39971,46 @@
         ]
       },
       {
+        "code": "BMGT848F",
+        "name": "Special Topics in Finance; Workshop in Finance Research",
+        "credits": {
+          "Amount": 1
+        },
+        "gen_eds": null,
+        "description": "",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "F",
+                    "start_time": [
+                      10,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      12,
+                      0,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "VMH",
+                    "1330"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
         "code": "BMGT848O",
         "name": "Special Topics in Finance; New Developments in Corporate and Household Finance",
         "credits": {
@@ -40472,21 +40504,21 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "M",
+                    "days": "W",
                     "start_time": [
-                      2,
-                      0,
+                      1,
+                      30,
                       "Pm"
                     ],
                     "end_time": [
-                      5,
-                      0,
+                      4,
+                      45,
                       "Pm"
                     ]
                   },
                   "location": [
                     "VMH",
-                    "3330H"
+                    "3332"
                   ]
                 }
               }
@@ -42722,7 +42754,7 @@
                   },
                   "location": [
                     "PLS",
-                    "1158"
+                    "1130"
                   ]
                 }
               }
@@ -46952,7 +46984,7 @@
                   },
                   "location": [
                     "PLS",
-                    "1162"
+                    "1119"
                   ]
                 }
               },
@@ -47896,7 +47928,7 @@
           {
             "sec_code": "SES1",
             "instructors": [
-              "Instructor: TBA"
+              "Elizabeth Emmert"
             ],
             "class_meetings": [
               {
@@ -51729,27 +51761,21 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Instructor: TBA"
+              "William Meruvia"
             ],
             "class_meetings": [
               {
-                "InPerson": {
-                  "classtime": {
-                    "days": "TuTh",
-                    "start_time": [
-                      11,
-                      0,
-                      "Am"
-                    ],
-                    "end_time": [
-                      12,
-                      15,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "PLS",
-                    "1130"
+                "OnlineSync": {
+                  "days": "TuTh",
+                  "start_time": [
+                    11,
+                    0,
+                    "Am"
+                  ],
+                  "end_time": [
+                    12,
+                    15,
+                    "Pm"
                   ]
                 }
               }
@@ -52862,6 +52888,50 @@
             ],
             "class_meetings": [
               "OnlineAsync"
+            ]
+          }
+        ]
+      },
+      {
+        "code": "BSOS201",
+        "name": "Ensuring your Financial Future Through Stock Investing",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": [
+          "DSHS",
+          "DSSP",
+          "SCIS"
+        ],
+        "description": "Introduces students to investing and trading, with special emphasis on the field of technical analysis.  Planning for one's financial future is a critical skill for all students. Students will learn how to evaluate companies using the investors.com website and the TC2000 stock charting program.  Students will develop an idea of the risks and benefits of investing, establishing a savings strategy, opening an IRA, and strategically planning for future financial security.  In addition to readings, lectures,  and online videos, students will participate in virtual stock market trading exercises and manage a virtual account.",
+        "sections": [
+          {
+            "sec_code": "FC01",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "F",
+                    "start_time": [
+                      1,
+                      30,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      4,
+                      30,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "ESJ",
+                    "2204"
+                  ]
+                }
+              }
             ]
           }
         ]
@@ -55377,6 +55447,35 @@
                 }
               }
             ]
+          },
+          {
+            "sec_code": "0502",
+            "instructors": [
+              "Pablo Slutzky"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "TuTh",
+                    "start_time": [
+                      2,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      3,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "VMH",
+                    "2511"
+                  ]
+                }
+              }
+            ]
           }
         ]
       },
@@ -55822,7 +55921,7 @@
                   },
                   "location": [
                     "VMH",
-                    "2505"
+                    "1520"
                   ]
                 }
               }
@@ -56340,7 +56439,7 @@
                   },
                   "location": [
                     "VMH",
-                    "1520"
+                    "2505"
                   ]
                 }
               }
@@ -56519,7 +56618,10 @@
                       "Pm"
                     ]
                   },
-                  "location": null
+                  "location": [
+                    "BLD4",
+                    "5308"
+                  ]
                 }
               }
             ]
@@ -56614,7 +56716,10 @@
                       "Pm"
                     ]
                   },
-                  "location": null
+                  "location": [
+                    "BLD4",
+                    "5308"
+                  ]
                 }
               }
             ]
@@ -56709,7 +56814,10 @@
                       "Pm"
                     ]
                   },
-                  "location": null
+                  "location": [
+                    "BLD4",
+                    "5308"
+                  ]
                 }
               }
             ]
@@ -56804,7 +56912,10 @@
                       "Pm"
                     ]
                   },
-                  "location": null
+                  "location": [
+                    "BLD4",
+                    "5308"
+                  ]
                 }
               }
             ]
@@ -56899,7 +57010,10 @@
                       "Pm"
                     ]
                   },
-                  "location": null
+                  "location": [
+                    "BLD4",
+                    "5321"
+                  ]
                 }
               }
             ]
@@ -57057,7 +57171,10 @@
                       "Pm"
                     ]
                   },
-                  "location": null
+                  "location": [
+                    "BLD4",
+                    "5321"
+                  ]
                 }
               }
             ]
@@ -58697,7 +58814,7 @@
                   },
                   "location": [
                     "VMH",
-                    "2505"
+                    "1418"
                   ]
                 }
               }
@@ -59294,32 +59411,6 @@
         "sections": [
           {
             "sec_code": "SO92",
-            "instructors": [
-              "Judy Frels"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "SaSu",
-                    "start_time": [
-                      8,
-                      0,
-                      "Am"
-                    ],
-                    "end_time": [
-                      8,
-                      0,
-                      "Pm"
-                    ]
-                  },
-                  "location": null
-                }
-              }
-            ]
-          },
-          {
-            "sec_code": "SO93",
             "instructors": [
               "Judy Frels"
             ],
@@ -62951,8 +63042,8 @@
                     ]
                   },
                   "location": [
-                    "TYD",
-                    "0102"
+                    "TWS",
+                    "0320"
                   ]
                 }
               }
@@ -62980,8 +63071,8 @@
                     ]
                   },
                   "location": [
-                    "TYD",
-                    "0102"
+                    "TWS",
+                    "1100"
                   ]
                 }
               }
@@ -64047,7 +64138,7 @@
                   },
                   "location": [
                     "LEF",
-                    "2207"
+                    "2165E"
                   ]
                 }
               }
@@ -64097,7 +64188,7 @@
                   },
                   "location": [
                     "LEF",
-                    "2165E"
+                    "1171"
                   ]
                 }
               }
@@ -64197,7 +64288,7 @@
                   },
                   "location": [
                     "LEF",
-                    "2165E"
+                    "2207"
                   ]
                 }
               }
@@ -64257,7 +64348,7 @@
                   },
                   "location": [
                     "LEF",
-                    "2207"
+                    "2165E"
                   ]
                 }
               }
@@ -74246,10 +74337,7 @@
         "code": "CHEM399X",
         "name": "Introduction to Chemical Research",
         "credits": {
-          "Range": [
-            1,
-            3
-          ]
+          "Amount": 3
         },
         "gen_eds": null,
         "description": "Prerequsite: permission of department.",
@@ -76584,9 +76672,35 @@
                       "Pm"
                     ]
                   },
+                  "location": null
+                }
+              }
+            ]
+          },
+          {
+            "sec_code": "0201",
+            "instructors": [
+              "Nikita Kimani"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "Th",
+                    "start_time": [
+                      4,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      6,
+                      0,
+                      "Pm"
+                    ]
+                  },
                   "location": [
-                    "ASY",
-                    "3215"
+                    "EDU",
+                    "2101"
                   ]
                 }
               }
@@ -82880,6 +82994,56 @@
                 }
               }
             ]
+          },
+          {
+            "sec_code": "0307",
+            "instructors": [
+              "Christopher Kauffman"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "TuTh",
+                    "start_time": [
+                      2,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      3,
+                      15,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "ESJ",
+                    "0224"
+                  ]
+                }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "MW",
+                    "start_time": [
+                      11,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      11,
+                      50,
+                      "Am"
+                    ]
+                  },
+                  "location": [
+                    "CSI",
+                    "3118"
+                  ]
+                }
+              }
+            ]
           }
         ]
       },
@@ -83237,6 +83401,56 @@
                   "location": [
                     "CSI",
                     "3120"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "sec_code": "0108",
+            "instructors": [
+              "Fawzi Emad"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "MWF",
+                    "start_time": [
+                      10,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      10,
+                      50,
+                      "Am"
+                    ]
+                  },
+                  "location": [
+                    "IRB",
+                    "0324"
+                  ]
+                }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "TuTh",
+                    "start_time": [
+                      11,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      11,
+                      50,
+                      "Am"
+                    ]
+                  },
+                  "location": [
+                    "KEB",
+                    "1200"
                   ]
                 }
               }
@@ -87998,7 +88212,7 @@
           "Amount": 3
         },
         "gen_eds": null,
-        "description": "Covers statistical inference and machine learning methods for analyzing genomic data. Examples of topics covered will include maximum likelihood(including composite and pseudo-likelihood functions), expectation-maximization, clustering algorithms, hidden markov models, statistical testing, MCMC and variational inference. Our focus will be on how these techniques are utilized to solve biological problems and the practical challenges that arise when analyzing large genomic data sets. Prerequisites: Minimum grade of C- in CMSC351 and STAT400",
+        "description": "Prerequisites: Minimum grade of C- in CMSC351 and minimum grade of C- in any STAT400-level course; or DATA400; or ENEE324.<br><br> Covers statistical inference and machine learning methods for analyzing genomic data. Examples of topics covered will include maximum likelihood(including composite and pseudo-likelihood functions), expectation-maximization, clustering algorithms, hidden markov models, statistical testing, MCMC and variational inference. Our focus will be on how these techniques are utilized to solve biological problems and the practical challenges that arise when analyzing large genomic data sets.",
         "sections": [
           {
             "sec_code": "0101",
@@ -88317,46 +88531,6 @@
                   "location": [
                     "CSI",
                     "2117"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "code": "CMSC725",
-        "name": "Geographical Information Systems and Spatial Databases",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "Topics in geographic information systems and spatial databases. Integrates related results from databases, cartography, geography, computer graphics, file access methods, computational geometry, image processing, data structures, and programming languages. Topics include: cartographic modeling, principles of cartography, methods from computational geometry, principles of spatial databases, access methods, and spatial data structures. The architecture of some existing spatial databases and geographic information systems will be examined in greater detail.",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Hanan Samet"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "TuTh",
-                    "start_time": [
-                      9,
-                      30,
-                      "Am"
-                    ],
-                    "end_time": [
-                      10,
-                      45,
-                      "Am"
-                    ]
-                  },
-                  "location": [
-                    "CSI",
-                    "1121"
                   ]
                 }
               }
@@ -91132,6 +91306,35 @@
             ]
           },
           {
+            "sec_code": "9904",
+            "instructors": [
+              "Kalin Schultz"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "TuTh",
+                    "start_time": [
+                      12,
+                      30,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      1,
+                      45,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "SYM",
+                    "0209"
+                  ]
+                }
+              }
+            ]
+          },
+          {
             "sec_code": "9905",
             "instructors": [
               "Tania Nachrin"
@@ -91590,6 +91793,35 @@
                   "location": [
                     "PLS",
                     "1180"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "sec_code": "9922",
+            "instructors": [
+              "Jonathan Leach"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "TuTh",
+                    "start_time": [
+                      12,
+                      30,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      1,
+                      45,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "JMZ",
+                    "2120"
                   ]
                 }
               }
@@ -92598,7 +92830,7 @@
                   },
                   "location": [
                     "BLD3",
-                    "2226"
+                    "2225"
                   ]
                 }
               }
@@ -94090,7 +94322,7 @@
                   },
                   "location": [
                     "BLD3",
-                    "2226"
+                    "4211"
                   ]
                 }
               }
@@ -94788,7 +95020,7 @@
                   },
                   "location": [
                     "BLD3",
-                    "2226"
+                    "3225"
                   ]
                 }
               }
@@ -95104,6 +95336,19 @@
         ]
       },
       {
+        "code": "COMM489",
+        "name": "Topical Research",
+        "credits": {
+          "Range": [
+            1,
+            3
+          ]
+        },
+        "gen_eds": null,
+        "description": "",
+        "sections": null
+      },
+      {
         "code": "COMM498G",
         "name": "Seminar; Event Planning and Communication",
         "credits": {
@@ -95135,7 +95380,7 @@
                   },
                   "location": [
                     "BLD3",
-                    "2226"
+                    "4211"
                   ]
                 }
               }
@@ -95808,8 +96053,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Dani Moore",
-              "Tim Knight"
+              "Tim Knight",
+              "Dani Moore"
             ],
             "class_meetings": [
               {
@@ -95852,8 +96097,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Dani Moore",
-              "Tim Knight"
+              "Tim Knight",
+              "Dani Moore"
             ],
             "class_meetings": [
               {
@@ -95896,8 +96141,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Dani Moore",
-              "Tim Knight"
+              "Tim Knight",
+              "Dani Moore"
             ],
             "class_meetings": [
               {
@@ -98554,7 +98799,7 @@
           {
             "sec_code": "0201",
             "instructors": [
-              "Instructor: TBA"
+              "Sara Pearson"
             ],
             "class_meetings": [
               "Unspecified"
@@ -99383,7 +99628,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Maura Keefe"
+              "Maura Keefe",
+              "Susan Miller"
             ],
             "class_meetings": [
               {
@@ -100734,8 +100980,8 @@
                     ]
                   },
                   "location": [
-                    "MTH",
-                    "0201"
+                    "CHM",
+                    "2201"
                   ]
                 }
               }
@@ -107631,23 +107877,17 @@
             ],
             "class_meetings": [
               {
-                "InPerson": {
-                  "classtime": {
-                    "days": "Th",
-                    "start_time": [
-                      4,
-                      15,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      7,
-                      0,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "EDU",
-                    "3236"
+                "OnlineSync": {
+                  "days": "Th",
+                  "start_time": [
+                    4,
+                    15,
+                    "Pm"
+                  ],
+                  "end_time": [
+                    7,
+                    0,
+                    "Pm"
                   ]
                 }
               }
@@ -107852,7 +108092,27 @@
               "Annie Goldthrite"
             ],
             "class_meetings": [
-              "OnlineAsync"
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "W",
+                    "start_time": [
+                      5,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      8,
+                      0,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "KNI",
+                    "1206"
+                  ]
+                }
+              }
             ]
           },
           {
@@ -107862,6 +108122,15 @@
             ],
             "class_meetings": [
               "OnlineAsync"
+            ]
+          },
+          {
+            "sec_code": "3901",
+            "instructors": [
+              "Cixin Wang"
+            ],
+            "class_meetings": [
+              "Unspecified"
             ]
           }
         ]
@@ -112320,6 +112589,29 @@
         ]
       },
       {
+        "code": "EDSP788",
+        "name": "Selected Topics in Special Education",
+        "credits": {
+          "Range": [
+            1,
+            3
+          ]
+        },
+        "gen_eds": null,
+        "description": "",
+        "sections": [
+          {
+            "sec_code": "PUE1",
+            "instructors": [
+              "Agnesanne Danehey"
+            ],
+            "class_meetings": [
+              "OnlineAsync"
+            ]
+          }
+        ]
+      },
+      {
         "code": "EDSP798",
         "name": "Special Problems in Special Education",
         "credits": {
@@ -113409,6 +113701,47 @@
         ]
       },
       {
+        "code": "ENAE288A",
+        "name": "Topics in Aerospace Engineering; Student Initiated Course Additive Manufacturing: 3D Printing",
+        "credits": {
+          "Amount": 1
+        },
+        "gen_eds": null,
+        "description": "",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Daniel Grammer",
+              "Jeremy Kuznetsov"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "W",
+                    "start_time": [
+                      12,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      12,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "EGR",
+                    "3114"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
         "code": "ENAE311",
         "name": "Compressible Aerodynamics",
         "credits": {
@@ -113785,8 +114118,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Robert Sanner",
-              "Umberto Saetti"
+              "Umberto Saetti",
+              "Robert Sanner"
             ],
             "class_meetings": [
               {
@@ -113836,8 +114169,8 @@
           {
             "sec_code": "0102",
             "instructors": [
-              "Robert Sanner",
-              "Umberto Saetti"
+              "Umberto Saetti",
+              "Robert Sanner"
             ],
             "class_meetings": [
               {
@@ -113938,8 +114271,8 @@
           {
             "sec_code": "0104",
             "instructors": [
-              "Robert Sanner",
-              "Umberto Saetti"
+              "Umberto Saetti",
+              "Robert Sanner"
             ],
             "class_meetings": [
               {
@@ -116900,8 +117233,8 @@
                     ]
                   },
                   "location": [
-                    "MTH",
-                    "0401"
+                    "EGR",
+                    "3106"
                   ]
                 }
               }
@@ -117049,8 +117382,8 @@
                     ]
                   },
                   "location": [
-                    "PHY",
-                    "1201"
+                    "EGR",
+                    "1108"
                   ]
                 }
               }
@@ -117070,7 +117403,6 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Ahmet Aydilek",
               "Intikhab Haider"
             ],
             "class_meetings": [
@@ -117932,8 +118264,8 @@
                     ]
                   },
                   "location": [
-                    "AJC",
-                    "2119"
+                    "EGR",
+                    "3111"
                   ]
                 }
               }
@@ -118254,8 +118586,8 @@
                     ]
                   },
                   "location": [
-                    "ACJ",
-                    "2119"
+                    "AJC",
+                    "2134"
                   ]
                 }
               }
@@ -118571,46 +118903,6 @@
         ]
       },
       {
-        "code": "ENCE673",
-        "name": "Urban Transportation",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "The contempory methodology of urban transportation planning. The urban transportation planning process, interdependence between the urban transportation system and the activity system, urban travel demand models, evaluation of urban transportation alternatives and their implementation.",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Kaveh Farokhi Sadabadi"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "TuTh",
-                    "start_time": [
-                      12,
-                      30,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      1,
-                      45,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "EGR",
-                    "1102"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
         "code": "ENCE675",
         "name": "Airport Planning and Design",
         "credits": {
@@ -118640,7 +118932,10 @@
                       "Pm"
                     ]
                   },
-                  "location": null
+                  "location": [
+                    "EGR",
+                    "3114"
+                  ]
                 }
               }
             ]
@@ -126412,7 +126707,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Instructor: TBA"
+              "David Bowen"
             ],
             "class_meetings": [
               {
@@ -126462,7 +126757,7 @@
           {
             "sec_code": "0102",
             "instructors": [
-              "Instructor: TBA"
+              "David Bowen"
             ],
             "class_meetings": [
               {
@@ -126762,8 +127057,8 @@
                     ]
                   },
                   "location": [
-                    "ATL",
-                    "2316"
+                    "KEB",
+                    "1200"
                   ]
                 }
               }
@@ -129598,8 +129893,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Paige Smith",
-              "Connor Harrigan"
+              "Connor Harrigan",
+              "Samantha Sabihi"
             ],
             "class_meetings": [
               {
@@ -129639,7 +129934,6 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Paige Smith",
               "Connor Harrigan",
               "Samantha Sabihi"
             ],
@@ -130638,7 +130932,7 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "WF",
+                    "days": "F",
                     "start_time": [
                       2,
                       0,
@@ -130653,6 +130947,27 @@
                   "location": [
                     "EGL",
                     "0105"
+                  ]
+                }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "W",
+                    "start_time": [
+                      2,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      3,
+                      15,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "EGR",
+                    "3111"
                   ]
                 }
               }
@@ -132989,8 +133304,8 @@
                     ]
                   },
                   "location": [
-                    "TWS",
-                    "3134"
+                    "KEY",
+                    "0125"
                   ]
                 }
               }
@@ -134265,8 +134580,8 @@
                     ]
                   },
                   "location": [
-                    "ATL",
-                    "2352"
+                    "LEF",
+                    "1220"
                   ]
                 }
               }
@@ -138692,7 +139007,7 @@
                   },
                   "location": [
                     "TWS",
-                    "1105"
+                    "3132"
                   ]
                 }
               }
@@ -140468,8 +140783,8 @@
                     ]
                   },
                   "location": [
-                    "LEF",
-                    "1171"
+                    "KNI",
+                    "1103"
                   ]
                 }
               }
@@ -140555,8 +140870,8 @@
                     ]
                   },
                   "location": [
-                    "ARC",
-                    "1123"
+                    "TWS",
+                    "3136"
                   ]
                 }
               }
@@ -140584,8 +140899,8 @@
                     ]
                   },
                   "location": [
-                    "KEY",
-                    "0124"
+                    "KNI",
+                    "1206"
                   ]
                 }
               }
@@ -140613,8 +140928,8 @@
                     ]
                   },
                   "location": [
-                    "ASY",
-                    "3219"
+                    "TWS",
+                    "0234"
                   ]
                 }
               }
@@ -140972,6 +141287,15 @@
             "sec_code": "ESM1",
             "instructors": [
               "Ruth Phillips"
+            ],
+            "class_meetings": [
+              "OnlineAsync"
+            ]
+          },
+          {
+            "sec_code": "ESM2",
+            "instructors": [
+              "Sarah Goodson"
             ],
             "class_meetings": [
               "OnlineAsync"
@@ -143701,8 +144025,8 @@
                     ]
                   },
                   "location": [
-                    "LEF",
-                    "1220"
+                    "KNI",
+                    "1103"
                   ]
                 }
               }
@@ -145422,67 +145746,6 @@
         ]
       },
       {
-        "code": "ENMA312",
-        "name": "Experimental Methods in Materials Science",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "Introduction to experimental methods in materials   characterization; synthesis of colloidal nanoparticles; X-ray diffraction and light scattering; optical microscopy; thermal conductivity and expansion; electrical measurements; heat capacity; computational materials design.",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Audaldo Ponce"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "Tu",
-                    "start_time": [
-                      2,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      3,
-                      15,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "KEB",
-                    "1135"
-                  ]
-                }
-              },
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "W",
-                    "start_time": [
-                      9,
-                      0,
-                      "Am"
-                    ],
-                    "end_time": [
-                      11,
-                      50,
-                      "Am"
-                    ]
-                  },
-                  "location": [
-                    "KEB",
-                    "1135"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
         "code": "ENMA417",
         "name": "Li-Ion Battery Design, Fabrication and Testing",
         "credits": {
@@ -145985,29 +146248,6 @@
         ]
       },
       {
-        "code": "ENMA499",
-        "name": "Senior Laboratory Project",
-        "credits": {
-          "Range": [
-            1,
-            3
-          ]
-        },
-        "gen_eds": null,
-        "description": "",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Liangbing Hu"
-            ],
-            "class_meetings": [
-              "Unspecified"
-            ]
-          }
-        ]
-      },
-      {
         "code": "ENMA620",
         "name": "Polymer Physics",
         "credits": {
@@ -146198,8 +146438,8 @@
                     ]
                   },
                   "location": [
-                    "MTH",
-                    "0102"
+                    "CHE",
+                    "2118"
                   ]
                 }
               }
@@ -146536,8 +146776,8 @@
                     ]
                   },
                   "location": [
-                    "EGR",
-                    "3102"
+                    "JMP",
+                    "1202"
                   ]
                 }
               },
@@ -146557,8 +146797,8 @@
                     ]
                   },
                   "location": [
-                    "EGR",
-                    "3102"
+                    "JMP",
+                    "1202"
                   ]
                 }
               }
@@ -147204,8 +147444,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Abhijit Dasgupta",
               "Peter Chung",
+              "Abhijit Dasgupta",
               "Xinan Liu"
             ],
             "class_meetings": [
@@ -147256,8 +147496,8 @@
           {
             "sec_code": "0102",
             "instructors": [
-              "Abhijit Dasgupta",
               "Xinan Liu",
+              "Abhijit Dasgupta",
               "Peter Chung"
             ],
             "class_meetings": [
@@ -147423,8 +147663,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Avik Dutt",
-              "Steven Mitchell"
+              "Steven Mitchell",
+              "Avik Dutt"
             ],
             "class_meetings": [
               {
@@ -147525,8 +147765,8 @@
           {
             "sec_code": "0103",
             "instructors": [
-              "Steven Mitchell",
-              "Avik Dutt"
+              "Avik Dutt",
+              "Steven Mitchell"
             ],
             "class_meetings": [
               {
@@ -148247,7 +148487,7 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "WF",
+                    "days": "F",
                     "start_time": [
                       2,
                       0,
@@ -148262,6 +148502,27 @@
                   "location": [
                     "EGL",
                     "0105"
+                  ]
+                }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "W",
+                    "start_time": [
+                      2,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      3,
+                      15,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "EGR",
+                    "3111"
                   ]
                 }
               }
@@ -148300,8 +148561,8 @@
                     ]
                   },
                   "location": [
-                    "PHY",
-                    "1410"
+                    "KEB",
+                    "1200"
                   ]
                 }
               }
@@ -148420,8 +148681,8 @@
                     ]
                   },
                   "location": [
-                    "MTH",
-                    "0106"
+                    "EGR",
+                    "1104"
                   ]
                 }
               }
@@ -149822,8 +150083,8 @@
                     ]
                   },
                   "location": [
-                    "CHE",
-                    "2118"
+                    "EGR",
+                    "1202"
                   ]
                 }
               }
@@ -150741,8 +151002,8 @@
                     ]
                   },
                   "location": [
-                    "CHE",
-                    "2118"
+                    "EGR",
+                    "1202"
                   ]
                 }
               }
@@ -150978,7 +151239,7 @@
       },
       {
         "code": "ENPM614",
-        "name": "Software Testing &amp; Maintenence",
+        "name": "Software Testing &amp; Maintenance",
         "credits": {
           "Amount": 3
         },
@@ -155423,56 +155684,6 @@
                 }
               }
             ]
-          },
-          {
-            "sec_code": "0102",
-            "instructors": [
-              "Peter May"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "TuTh",
-                    "start_time": [
-                      12,
-                      30,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      1,
-                      45,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "ANS",
-                    "0538"
-                  ]
-                }
-              },
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "Th",
-                    "start_time": [
-                      9,
-                      0,
-                      "Am"
-                    ],
-                    "end_time": [
-                      10,
-                      50,
-                      "Am"
-                    ]
-                  },
-                  "location": [
-                    "ANS",
-                    "0538"
-                  ]
-                }
-              }
-            ]
           }
         ]
       },
@@ -156183,46 +156394,6 @@
         ]
       },
       {
-        "code": "ENST689U",
-        "name": "Special Topics; Invasive Species",
-        "credits": {
-          "Amount": 1
-        },
-        "gen_eds": null,
-        "description": "Invasive plants and animals reduce property values and agricultural productivity. They harm native animal and plant populations and affect the overall health of ecosystems. They also impact public utility operations and affect tourism and outdoor recreation. All told, invasive species can cost the United States as much as $120 billion EACH YEAR. This special topics seminar covers the wide variety of programs USDA's Animal and Plant Health Inspection Service uses to address harmful invasive species. Issues may include: nutria, mute swans, feral swine, brown tree snakes, and insects that are tree and forest pests.",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Paul Leisnham"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "M",
-                    "start_time": [
-                      12,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      12,
-                      50,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "ANS",
-                    "1422"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
         "code": "ENST689Z",
         "name": "Special Topics; Introductory University Instruction",
         "credits": {
@@ -156470,6 +156641,26 @@
             "sec_code": "0101",
             "instructors": [
               "Megan Fritz"
+            ],
+            "class_meetings": [
+              "Unspecified"
+            ]
+          }
+        ]
+      },
+      {
+        "code": "ENTM699S",
+        "name": "Advanced Entomology; Outreach Training",
+        "credits": {
+          "Amount": 1
+        },
+        "gen_eds": null,
+        "description": "",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Paula Shrewsbury"
             ],
             "class_meetings": [
               "Unspecified"
@@ -157093,86 +157284,6 @@
                   "location": [
                     "AVW",
                     "1442"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "code": "ENTS759B",
-        "name": "Advanced Topics in Communications; Wireless OFDM Systems",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "<a href=\"http://www.telecom.umd.edu/courses/#ENTS759B\"> Please click here for further course information.</a>",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Alejandra Mercado"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "Tu",
-                    "start_time": [
-                      9,
-                      0,
-                      "Am"
-                    ],
-                    "end_time": [
-                      11,
-                      45,
-                      "Am"
-                    ]
-                  },
-                  "location": [
-                    "AVW",
-                    "1442"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "code": "ENTS759G",
-        "name": "Advanced Topics in Communications; Radio Access Technologies, Networks and System Design",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "Click <a href=\"https://telecom.umd.edu/courses#ENTS759G\"> here </a> for course description.",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Kamran Etemad"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "M",
-                    "start_time": [
-                      1,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      3,
-                      45,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "WDS",
-                    "1114"
                   ]
                 }
               }
@@ -159584,7 +159695,8 @@
                     "0308"
                   ]
                 }
-              }
+              },
+              "Unspecified"
             ]
           },
           {
@@ -159613,7 +159725,8 @@
                     "0308"
                   ]
                 }
-              }
+              },
+              "Unspecified"
             ]
           }
         ]
@@ -162972,10 +163085,51 @@
           {
             "sec_code": "0106",
             "instructors": [
-              "Instructor: TBA"
+              "Becky Epanchin-Niell"
             ],
             "class_meetings": [
-              "Unspecified"
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "M",
+                    "start_time": [
+                      4,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      4,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "SYM",
+                    "0215"
+                  ]
+                }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "W",
+                    "start_time": [
+                      4,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      4,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "SYM",
+                    "0215"
+                  ]
+                }
+              }
             ]
           },
           {
@@ -163076,10 +163230,52 @@
           {
             "sec_code": "0113",
             "instructors": [
-              "Instructor: TBA"
+              "Erin Tran",
+              "Youssef Kousa"
             ],
             "class_meetings": [
-              "Unspecified"
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "Tu",
+                    "start_time": [
+                      8,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      8,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "JMZ",
+                    "0122"
+                  ]
+                }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "M",
+                    "start_time": [
+                      6,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      6,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "JMZ",
+                    "0122"
+                  ]
+                }
+              }
             ]
           },
           {
@@ -163137,7 +163333,48 @@
               "Anil Deane"
             ],
             "class_meetings": [
-              "Unspecified"
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "Tu",
+                    "start_time": [
+                      6,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      6,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "ATL",
+                    "4364"
+                  ]
+                }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "Tu",
+                    "start_time": [
+                      5,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      5,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "ATL",
+                    "4364"
+                  ]
+                }
+              }
             ]
           },
           {
@@ -163366,37 +163603,37 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "Tu",
+                    "days": "W",
                     "start_time": [
-                      8,
+                      4,
                       0,
                       "Pm"
                     ],
                     "end_time": [
-                      8,
+                      4,
                       50,
                       "Pm"
                     ]
                   },
-                  "location": [
-                    "JMZ",
-                    "0122"
-                  ]
+                  "location": null
                 }
               },
               {
-                "OnlineSync": {
-                  "days": "M",
-                  "start_time": [
-                    6,
-                    0,
-                    "Pm"
-                  ],
-                  "end_time": [
-                    6,
-                    50,
-                    "Pm"
-                  ]
+                "InPerson": {
+                  "classtime": {
+                    "days": "W",
+                    "start_time": [
+                      3,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      3,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": null
                 }
               }
             ]
@@ -163526,7 +163763,48 @@
               "Bao Yang"
             ],
             "class_meetings": [
-              "Unspecified"
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "Tu",
+                    "start_time": [
+                      5,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      5,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "EGR",
+                    "3102"
+                  ]
+                }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "W",
+                    "start_time": [
+                      5,
+                      30,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      6,
+                      20,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "EGR",
+                    "3102"
+                  ]
+                }
+              }
             ]
           },
           {
@@ -163612,7 +163890,48 @@
               "Timothy Horiuchi"
             ],
             "class_meetings": [
-              "Unspecified"
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "W",
+                    "start_time": [
+                      8,
+                      30,
+                      "Am"
+                    ],
+                    "end_time": [
+                      9,
+                      20,
+                      "Am"
+                    ]
+                  },
+                  "location": [
+                    "AVW",
+                    "2328"
+                  ]
+                }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "M",
+                    "start_time": [
+                      8,
+                      30,
+                      "Am"
+                    ],
+                    "end_time": [
+                      9,
+                      20,
+                      "Am"
+                    ]
+                  },
+                  "location": [
+                    "EGR",
+                    "1102"
+                  ]
+                }
+              }
             ]
           },
           {
@@ -171233,56 +171552,6 @@
             ]
           },
           {
-            "sec_code": "0104",
-            "instructors": [
-              "Calvert Jones"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "MW",
-                    "start_time": [
-                      1,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      1,
-                      50,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "ATL",
-                    "2324"
-                  ]
-                }
-              },
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "F",
-                    "start_time": [
-                      9,
-                      0,
-                      "Am"
-                    ],
-                    "end_time": [
-                      9,
-                      50,
-                      "Am"
-                    ]
-                  },
-                  "location": [
-                    "TYD",
-                    "1132"
-                  ]
-                }
-              }
-            ]
-          },
-          {
             "sec_code": "0105",
             "instructors": [
               "Calvert Jones"
@@ -173723,8 +173992,8 @@
                     ]
                   },
                   "location": [
-                    "EGR",
-                    "0108"
+                    "ASY",
+                    "3207"
                   ]
                 }
               }
@@ -177261,8 +177530,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Shawndre Jones-Johnson",
-              "Kathryn Dow-Burger"
+              "Kathryn Dow-Burger",
+              "Shawndre Jones-Johnson"
             ],
             "class_meetings": [
               "Unspecified"
@@ -177282,8 +177551,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Shawndre Jones-Johnson",
-              "Kathryn Dow-Burger"
+              "Kathryn Dow-Burger",
+              "Shawndre Jones-Johnson"
             ],
             "class_meetings": [
               "Unspecified"
@@ -179984,46 +180253,6 @@
         ]
       },
       {
-        "code": "HISP645",
-        "name": "Archaeology and Preservation",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "An introduction to issues related to archaeological resources and preservation. Topics will include method and theory in American archaeology, archaeology in support of architectural history, archaeology and the NHPA, archaeological site preservation and conservation, and curation and collections management. Students will have a chance to work at an archaeological site to experience field excavation techniques and challenges, and will visit other archaeological sites and curation facilities in the area.",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Instructor: TBA"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "Tu",
-                    "start_time": [
-                      4,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      6,
-                      40,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "PKT",
-                    "1213"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
         "code": "HISP660",
         "name": "Internship in Historic Preservation",
         "credits": {
@@ -180259,8 +180488,8 @@
                     ]
                   },
                   "location": [
-                    "KEY",
-                    "0117"
+                    "TLF",
+                    "2108"
                   ]
                 }
               }
@@ -186933,8 +187162,8 @@
                     ]
                   },
                   "location": [
-                    "CCC",
-                    "1105"
+                    "SPH",
+                    "1301"
                   ]
                 }
               }
@@ -187734,8 +187963,8 @@
                     ]
                   },
                   "location": [
-                    "CBD",
-                    "1140"
+                    "ANS",
+                    "0408"
                   ]
                 }
               },
@@ -189118,8 +189347,8 @@
                     ]
                   },
                   "location": [
-                    "HBK",
-                    "0108"
+                    "SPH",
+                    "1234A"
                   ]
                 }
               }
@@ -191791,6 +192020,30 @@
             ],
             "class_meetings": [
               "OnlineAsync"
+            ]
+          }
+        ]
+      },
+      {
+        "code": "IDEA468",
+        "name": "Design Thinking Studio",
+        "credits": {
+          "Range": [
+            1,
+            3
+          ]
+        },
+        "gen_eds": null,
+        "description": "Restriction: Permission from the Academy for Innovation and Entrepreneurship.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Christina Hnatov",
+              "Mira Azarm"
+            ],
+            "class_meetings": [
+              "Unspecified"
             ]
           }
         ]
@@ -195900,15 +196153,6 @@
             "class_meetings": [
               "OnlineAsync"
             ]
-          },
-          {
-            "sec_code": "0201",
-            "instructors": [
-              "Donal Heidenblad"
-            ],
-            "class_meetings": [
-              "OnlineAsync"
-            ]
           }
         ]
       },
@@ -195924,6 +196168,25 @@
         "gen_eds": null,
         "description": "Restriction: Permission of INFO-College of Information Studies.",
         "sections": [
+          {
+            "sec_code": "0123",
+            "instructors": [
+              "Donal Heidenblad"
+            ],
+            "class_meetings": [
+              "Unspecified"
+            ]
+          },
+          {
+            "sec_code": "0126",
+            "instructors": [
+              "Scott Jackson",
+              "Donal Heidenblad"
+            ],
+            "class_meetings": [
+              "Unspecified"
+            ]
+          },
           {
             "sec_code": "0314",
             "instructors": [
@@ -195949,9 +196212,9 @@
             "sec_code": "0327",
             "instructors": [
               "Vedat Diker",
-              "Pamela Duffy",
               "Donal Heidenblad",
-              "Iskander Lou"
+              "Iskander Lou",
+              "Pamela Duffy"
             ],
             "class_meetings": [
               "Unspecified"
@@ -196634,8 +196897,8 @@
                     ]
                   },
                   "location": [
-                    "CCC",
-                    "1111"
+                    "EGR",
+                    "1108"
                   ]
                 }
               }
@@ -196871,28 +197134,21 @@
           {
             "sec_code": "0201",
             "instructors": [
-              "P Kshetry",
-              "Aditya Aswin Kumar"
+              "P Kshetry"
             ],
             "class_meetings": [
               {
-                "InPerson": {
-                  "classtime": {
-                    "days": "Tu",
-                    "start_time": [
-                      5,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      6,
-                      30,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "BPS",
-                    "1250"
+                "OnlineSync": {
+                  "days": "Tu",
+                  "start_time": [
+                    5,
+                    0,
+                    "Pm"
+                  ],
+                  "end_time": [
+                    6,
+                    30,
+                    "Pm"
                   ]
                 }
               },
@@ -196923,28 +197179,21 @@
           {
             "sec_code": "0202",
             "instructors": [
-              "P Kshetry",
-              "Aditya Aswin Kumar"
+              "P Kshetry"
             ],
             "class_meetings": [
               {
-                "InPerson": {
-                  "classtime": {
-                    "days": "Tu",
-                    "start_time": [
-                      5,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      6,
-                      30,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "BPS",
-                    "1250"
+                "OnlineSync": {
+                  "days": "Tu",
+                  "start_time": [
+                    5,
+                    0,
+                    "Pm"
+                  ],
+                  "end_time": [
+                    6,
+                    30,
+                    "Pm"
                   ]
                 }
               },
@@ -196975,28 +197224,21 @@
           {
             "sec_code": "0203",
             "instructors": [
-              "P Kshetry",
-              "Aditya Aswin Kumar"
+              "P Kshetry"
             ],
             "class_meetings": [
               {
-                "InPerson": {
-                  "classtime": {
-                    "days": "Tu",
-                    "start_time": [
-                      5,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      6,
-                      30,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "BPS",
-                    "1250"
+                "OnlineSync": {
+                  "days": "Tu",
+                  "start_time": [
+                    5,
+                    0,
+                    "Pm"
+                  ],
+                  "end_time": [
+                    6,
+                    30,
+                    "Pm"
                   ]
                 }
               },
@@ -197027,28 +197269,21 @@
           {
             "sec_code": "0204",
             "instructors": [
-              "P Kshetry",
-              "Aditya Aswin Kumar"
+              "P Kshetry"
             ],
             "class_meetings": [
               {
-                "InPerson": {
-                  "classtime": {
-                    "days": "Tu",
-                    "start_time": [
-                      5,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      6,
-                      30,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "BPS",
-                    "1250"
+                "OnlineSync": {
+                  "days": "Tu",
+                  "start_time": [
+                    5,
+                    0,
+                    "Pm"
+                  ],
+                  "end_time": [
+                    6,
+                    30,
+                    "Pm"
                   ]
                 }
               },
@@ -197328,8 +197563,8 @@
           {
             "sec_code": "0103",
             "instructors": [
-              "Pamela Duffy",
-              "Vedat Diker"
+              "Vedat Diker",
+              "Pamela Duffy"
             ],
             "class_meetings": [
               {
@@ -200525,8 +200760,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Jonathan Martin",
-              "Jason Aston"
+              "Jonathan Martin"
             ],
             "class_meetings": [
               {
@@ -202077,8 +202311,8 @@
                     ]
                   },
                   "location": [
-                    "TWS",
-                    "0234"
+                    "CCC",
+                    "1111"
                   ]
                 }
               }
@@ -202206,8 +202440,7 @@
           {
             "sec_code": "IM01",
             "instructors": [
-              "Jonathan Martin",
-              "Jason Aston"
+              "Jonathan Martin"
             ],
             "class_meetings": [
               {
@@ -202325,26 +202558,6 @@
                   ]
                 }
               },
-              "OnlineAsync"
-            ]
-          }
-        ]
-      },
-      {
-        "code": "INST682",
-        "name": "Personal Health Informatics &amp; Visualization",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "Personal Health Informatics cover a broad concept that encompasses an array of approaches to collect, store, share, analyze, and reflect on personal health data. Not only health care providers are relying on Health Technologies to improve patient care, people are increasingly using health devices and apps in their everyday life. Individuals have started using new technologies to collect data, increase awareness, and reflect on and change their behaviors. They also use various tools for curiosity and fun. This course will provide an overview of this exciting field and examine how social and behavioral theories can be applied to create effective health applications.It is difficult to create health technologies that can successfully be integrated into people's daily life due to many obstacles in individuals' data collection, integration, self-reflection, and sharing practices. Understanding these challenges is an important part of designing Health Technologies. Therefore, this course will cover HCI and design thinking methods that you can leverage in understanding the adoption of Health Technologies. Moreover, visualizations facilitate people to gain insights from their data, so we will cover common visualization approaches used in the personal data contexts.",
-        "sections": [
-          {
-            "sec_code": "IM01",
-            "instructors": [
-              "Sagar Baraskar"
-            ],
-            "class_meetings": [
               "OnlineAsync"
             ]
           }
@@ -206909,7 +207122,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Linh Wright"
+              "Linh Bui"
             ],
             "class_meetings": [
               {
@@ -208281,7 +208494,7 @@
                   },
                   "location": [
                     "KNI",
-                    "3202"
+                    "2109"
                   ]
                 }
               }
@@ -208727,6 +208940,46 @@
                   "location": [
                     "TWS",
                     "0222B"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "JOUR620",
+        "name": "Public Affairs Reporting",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "Designed to add to and sharpen the skills learned in JOUR501 or JOUR502. It is primarily an introduction to \"beat\" reporting that allows students to sample the most common new beats while reporting and writing on deadline. Students are required to develop and hone their multimedia skills by reporting in a variety of media.",
+        "sections": [
+          {
+            "sec_code": "0201",
+            "instructors": [
+              "David Lightman"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "TuTh",
+                    "start_time": [
+                      8,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      9,
+                      50,
+                      "Am"
+                    ]
+                  },
+                  "location": [
+                    "KNI",
+                    "1101"
                   ]
                 }
               }
@@ -209256,29 +209509,6 @@
                   "location": [
                     "KNI",
                     "1101"
-                  ]
-                }
-              }
-            ]
-          },
-          {
-            "sec_code": "0201",
-            "instructors": [
-              "Kalani Gordon"
-            ],
-            "class_meetings": [
-              {
-                "OnlineSync": {
-                  "days": "Th",
-                  "start_time": [
-                    5,
-                    30,
-                    "Pm"
-                  ],
-                  "end_time": [
-                    8,
-                    15,
-                    "Pm"
                   ]
                 }
               }
@@ -210127,7 +210357,7 @@
                   },
                   "location": [
                     "KNI",
-                    "3202"
+                    "2109"
                   ]
                 }
               }
@@ -210657,12 +210887,16 @@
       },
       {
         "code": "JWST319P",
-        "name": "Special Topics in Jewish Studies; Social Innovation, Change, and Justice: Do Good Now",
+        "name": "Arts &amp; Humanities in Social Innovation, Change, and Justice: Do Good Now",
         "credits": {
           "Amount": 3
         },
-        "gen_eds": null,
-        "description": "Cross-listed with ARHU380. For Spring 2022: Credit granted only for JWST319P, ARHU380, BSOS388B, or PLCY388D.<br><br> The course serves as the core course for the Arts-and-Humanities track in PLCY's minor in \"Nonprofit Leadership and Social Innovation.\" Students will be introduced to the role that the Arts and Humanities can play in social innovation and social change, while exploring various mechanisms for achieving impact with a focus on advancing social justice, equity and systems change. This course deepens understandings of nonprofit leadership, entrepreneurship and social innovation by guiding students through the creation and implementation of social change projects and ventures of their choice.",
+        "gen_eds": [
+          "DSHU",
+          "DSSP",
+          "SCIS"
+        ],
+        "description": "The course serves as the core course for the Arts-and-Humanities track in PLCY's minor in \"Nonprofit Leadership and Social Innovation.\" Students will be introduced to the role that the Arts and Humanities can play in social innovation and social change, while exploring various mechanisms for achieving impact with a focus on advancing social justice, equity and systems change. This course deepens understandings of nonprofit leadership, entrepreneurship and social innovation by guiding students through the creation and implementation of social change projects and ventures of their choice.",
         "sections": [
           {
             "sec_code": "0101",
@@ -213146,8 +213380,8 @@
                     ]
                   },
                   "location": [
-                    "SPH",
-                    "1312"
+                    "LEF",
+                    "2205"
                   ]
                 }
               },
@@ -213196,8 +213430,8 @@
                     ]
                   },
                   "location": [
-                    "SPH",
-                    "1312"
+                    "LEF",
+                    "2205"
                   ]
                 }
               },
@@ -213246,8 +213480,8 @@
                     ]
                   },
                   "location": [
-                    "SPH",
-                    "1312"
+                    "LEF",
+                    "2205"
                   ]
                 }
               },
@@ -213296,8 +213530,8 @@
                     ]
                   },
                   "location": [
-                    "SPH",
-                    "1312"
+                    "LEF",
+                    "2205"
                   ]
                 }
               },
@@ -213346,8 +213580,8 @@
                     ]
                   },
                   "location": [
-                    "SPH",
-                    "1312"
+                    "LEF",
+                    "2205"
                   ]
                 }
               },
@@ -213396,8 +213630,8 @@
                     ]
                   },
                   "location": [
-                    "SPH",
-                    "1312"
+                    "LEF",
+                    "2205"
                   ]
                 }
               },
@@ -213457,8 +213691,8 @@
                     ]
                   },
                   "location": [
-                    "SPH",
-                    "1312"
+                    "LEF",
+                    "2205"
                   ]
                 }
               },
@@ -215577,6 +215811,47 @@
         "gen_eds": null,
         "description": "Prerequisite: permission of instructor and department.",
         "sections": null
+      },
+      {
+        "code": "KNES389Y",
+        "name": "Topical Investigations; Applications of community sports-based youth development",
+        "credits": {
+          "Amount": 1
+        },
+        "gen_eds": null,
+        "description": "Class will meet from 11am-1pm on 7 SUNDAYS 2/11, 2/25, 3/10, 3/24, 4/14, 4/28, 5/12<br><br> In this hands-on team-based course, students will volunteer with a local community partner that promotes sports-based positive youth development (SBPYD). These community partners support populations that are traditionally underserved or marginalized and integrate strategies into the sport context to promote positive social outcomes. This course may have non standard meeting times and could require traveling off campus. For additional information and permission to enroll, please contact the Kinesiology department.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Emma Powell"
+            ],
+            "class_meetings": [
+              "OnlineAsync",
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "Su",
+                    "start_time": [
+                      11,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      1,
+                      0,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "SPH",
+                    "2101"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
       },
       {
         "code": "KNES405",
@@ -217811,8 +218086,8 @@
                     ]
                   },
                   "location": [
-                    "PLS",
-                    "1130"
+                    "BPS",
+                    "1243"
                   ]
                 }
               },
@@ -217861,8 +218136,8 @@
                     ]
                   },
                   "location": [
-                    "PLS",
-                    "1130"
+                    "BPS",
+                    "1243"
                   ]
                 }
               },
@@ -217911,8 +218186,8 @@
                     ]
                   },
                   "location": [
-                    "PLS",
-                    "1130"
+                    "BPS",
+                    "1243"
                   ]
                 }
               },
@@ -217961,8 +218236,8 @@
                     ]
                   },
                   "location": [
-                    "PLS",
-                    "1130"
+                    "BPS",
+                    "1243"
                   ]
                 }
               },
@@ -221948,8 +222223,8 @@
                     ]
                   },
                   "location": [
-                    "BPS",
-                    "1236"
+                    "MTH",
+                    "B0429"
                   ]
                 }
               }
@@ -224292,8 +224567,8 @@
                     ]
                   },
                   "location": [
-                    "MTH",
-                    "B0425"
+                    "AJC",
+                    "2132"
                   ]
                 }
               }
@@ -224392,8 +224667,8 @@
                     ]
                   },
                   "location": [
-                    "MTH",
-                    "B0425"
+                    "AJC",
+                    "2132"
                   ]
                 }
               }
@@ -224492,8 +224767,8 @@
                     ]
                   },
                   "location": [
-                    "MTH",
-                    "B0425"
+                    "AJC",
+                    "2132"
                   ]
                 }
               }
@@ -224542,8 +224817,8 @@
                     ]
                   },
                   "location": [
-                    "MTH",
-                    "B0425"
+                    "AJC",
+                    "2132"
                   ]
                 }
               }
@@ -230642,8 +230917,8 @@
                     ]
                   },
                   "location": [
-                    "ATL",
-                    "1109"
+                    "MTH",
+                    "0402"
                   ]
                 }
               }
@@ -230742,8 +231017,8 @@
                     ]
                   },
                   "location": [
-                    "ATL",
-                    "1109"
+                    "MTH",
+                    "0402"
                   ]
                 }
               }
@@ -232058,8 +232333,8 @@
                     ]
                   },
                   "location": [
-                    "MTH",
-                    "0103"
+                    "CSI",
+                    "2117"
                   ]
                 }
               }
@@ -232111,8 +232386,8 @@
                     ]
                   },
                   "location": [
-                    "MTH",
-                    "0304"
+                    "CHM",
+                    "1224"
                   ]
                 }
               }
@@ -232140,37 +232415,8 @@
                     ]
                   },
                   "location": [
-                    "PHY",
-                    "2211"
-                  ]
-                }
-              }
-            ]
-          },
-          {
-            "sec_code": "0401",
-            "instructors": [
-              "Michael Jakobson"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "TuTh",
-                    "start_time": [
-                      9,
-                      30,
-                      "Am"
-                    ],
-                    "end_time": [
-                      10,
-                      45,
-                      "Am"
-                    ]
-                  },
-                  "location": [
-                    "PHY",
-                    "2211"
+                    "HBK",
+                    "0109"
                   ]
                 }
               }
@@ -232227,8 +232473,8 @@
                     ]
                   },
                   "location": [
-                    "PHY",
-                    "2211"
+                    "CHE",
+                    "2118"
                   ]
                 }
               }
@@ -232256,8 +232502,8 @@
                     ]
                   },
                   "location": [
-                    "MTH",
-                    "0401"
+                    "CSI",
+                    "3120"
                   ]
                 }
               }
@@ -232728,8 +232974,8 @@
                     ]
                   },
                   "location": [
-                    "CHM",
-                    "2136"
+                    "MTH",
+                    "0411"
                   ]
                 }
               }
@@ -236249,8 +236495,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Kristen Coleman",
-              "Donald Milton"
+              "Donald Milton",
+              "Kristen Coleman"
             ],
             "class_meetings": [
               {
@@ -237844,8 +238090,8 @@
                     ]
                   },
                   "location": [
-                    "EGR",
-                    "0108"
+                    "ASY",
+                    "3207"
                   ]
                 }
               }
@@ -239059,7 +239305,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Bradford Gowen"
+              "Athanasios Ramadanidis"
             ],
             "class_meetings": [
               {
@@ -239099,7 +239345,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Bradford Gowen"
+              "Michael Blum"
             ],
             "class_meetings": [
               {
@@ -239128,7 +239374,7 @@
           {
             "sec_code": "0201",
             "instructors": [
-              "Yuhe Wang"
+              "Michael Blum"
             ],
             "class_meetings": [
               {
@@ -239157,7 +239403,7 @@
           {
             "sec_code": "0301",
             "instructors": [
-              "Yuhe Wang"
+              "Johnny Shaw"
             ],
             "class_meetings": [
               {
@@ -239277,7 +239523,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Isabella Lee"
+              "Athanasios Ramadanidis"
             ],
             "class_meetings": [
               {
@@ -239317,8 +239563,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "James Stern",
-              "Eric Kutz"
+              "Laura Colgate"
             ],
             "class_meetings": [
               {
@@ -239347,8 +239592,7 @@
           {
             "sec_code": "0102",
             "instructors": [
-              "James Stern",
-              "Eric Kutz"
+              "Laura Colgate"
             ],
             "class_meetings": [
               {
@@ -239446,7 +239690,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Joseph Grimmer"
+              "Joseph Grimmer",
+              "Laura Colgate"
             ],
             "class_meetings": [
               {
@@ -239486,6 +239731,7 @@
           {
             "sec_code": "0101",
             "instructors": [
+              "Laura Colgate",
               "Willie Clark"
             ],
             "class_meetings": [
@@ -242229,7 +242475,7 @@
                   },
                   "location": [
                     "PAC",
-                    "3110A"
+                    "1809"
                   ]
                 }
               }
@@ -242279,7 +242525,7 @@
                   },
                   "location": [
                     "PAC",
-                    "3110A"
+                    "1809"
                   ]
                 }
               }
@@ -242634,46 +242880,6 @@
                   "location": [
                     "PAC",
                     "3164"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "code": "MUSC228",
-        "name": "Introduction to Accompanying for Pianists",
-        "credits": {
-          "Amount": 2
-        },
-        "gen_eds": null,
-        "description": "",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Mai-Linh Pham"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "Tu",
-                    "start_time": [
-                      4,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      6,
-                      0,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "PAC",
-                    "2126"
                   ]
                 }
               }
@@ -243607,7 +243813,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Instructor: TBA"
+              "Jessica McKee"
             ],
             "class_meetings": [
               "Unspecified"
@@ -245187,6 +245393,7 @@
           {
             "sec_code": "0101",
             "instructors": [
+              "Laura Colgate",
               "Rita Sloan"
             ],
             "class_meetings": [
@@ -247365,7 +247572,15 @@
               "Kenneth Slowik"
             ],
             "class_meetings": [
-              "Unspecified"
+              {
+                "InPerson": {
+                  "classtime": null,
+                  "location": [
+                    "PAC",
+                    "2126"
+                  ]
+                }
+              }
             ]
           }
         ]
@@ -250519,8 +250734,8 @@
                     ]
                   },
                   "location": [
-                    "KEY",
-                    "0124"
+                    "JMZ",
+                    "0122"
                   ]
                 }
               },
@@ -252405,8 +252620,8 @@
                     ]
                   },
                   "location": [
-                    "LEF",
-                    "1171"
+                    "BPS",
+                    "1232"
                   ]
                 }
               }
@@ -256789,7 +257004,7 @@
           {
             "sec_code": "0301",
             "instructors": [
-              "Negar Heidarian Boroujeni"
+              "Aria Heidarian"
             ],
             "class_meetings": [
               {
@@ -256860,7 +257075,7 @@
           {
             "sec_code": "0302",
             "instructors": [
-              "Negar Heidarian Boroujeni"
+              "Aria Heidarian"
             ],
             "class_meetings": [
               {
@@ -256931,7 +257146,7 @@
           {
             "sec_code": "0303",
             "instructors": [
-              "Negar Heidarian Boroujeni"
+              "Aria Heidarian"
             ],
             "class_meetings": [
               {
@@ -257002,7 +257217,7 @@
           {
             "sec_code": "0304",
             "instructors": [
-              "Negar Heidarian Boroujeni"
+              "Aria Heidarian"
             ],
             "class_meetings": [
               {
@@ -257073,7 +257288,7 @@
           {
             "sec_code": "0502",
             "instructors": [
-              "Negar Heidarian Boroujeni"
+              "Aria Heidarian"
             ],
             "class_meetings": [
               {
@@ -257144,7 +257359,7 @@
           {
             "sec_code": "0503",
             "instructors": [
-              "Negar Heidarian Boroujeni"
+              "Aria Heidarian"
             ],
             "class_meetings": [
               {
@@ -257215,7 +257430,7 @@
           {
             "sec_code": "SES1",
             "instructors": [
-              "Negar Heidarian Boroujeni"
+              "Aria Heidarian"
             ],
             "class_meetings": [
               {
@@ -259535,7 +259750,7 @@
           {
             "sec_code": "0401",
             "instructors": [
-              "Negar Heidarian Boroujeni"
+              "Aria Heidarian"
             ],
             "class_meetings": [
               {
@@ -259555,7 +259770,7 @@
                   },
                   "location": [
                     "PHY",
-                    "1410"
+                    "1412"
                   ]
                 }
               },
@@ -259585,7 +259800,7 @@
           {
             "sec_code": "0402",
             "instructors": [
-              "Negar Heidarian Boroujeni"
+              "Aria Heidarian"
             ],
             "class_meetings": [
               {
@@ -259605,7 +259820,7 @@
                   },
                   "location": [
                     "PHY",
-                    "1410"
+                    "1412"
                   ]
                 }
               },
@@ -259635,7 +259850,7 @@
           {
             "sec_code": "0403",
             "instructors": [
-              "Negar Heidarian Boroujeni"
+              "Aria Heidarian"
             ],
             "class_meetings": [
               {
@@ -259655,7 +259870,7 @@
                   },
                   "location": [
                     "PHY",
-                    "1410"
+                    "1412"
                   ]
                 }
               },
@@ -259685,7 +259900,7 @@
           {
             "sec_code": "0404",
             "instructors": [
-              "Negar Heidarian Boroujeni"
+              "Aria Heidarian"
             ],
             "class_meetings": [
               {
@@ -259705,7 +259920,7 @@
                   },
                   "location": [
                     "PHY",
-                    "1410"
+                    "1412"
                   ]
                 }
               },
@@ -260154,8 +260369,8 @@
                     ]
                   },
                   "location": [
-                    "MTH",
-                    "B0429"
+                    "PHY",
+                    "2208"
                   ]
                 }
               }
@@ -264378,7 +264593,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Manuel Franco Sevilla"
+              "Peter Shawhan"
             ],
             "class_meetings": [
               {
@@ -266576,7 +266791,7 @@
                     ]
                   },
                   "location": [
-                    "THM",
+                    "TMH",
                     "0102"
                   ]
                 }
@@ -266933,7 +267148,7 @@
                   },
                   "location": [
                     "JMZ",
-                    "2207"
+                    "0125"
                   ]
                 }
               }
@@ -272606,7 +272821,7 @@
                     ]
                   },
                   "location": [
-                    "CHE",
+                    "ATL",
                     "1113"
                   ]
                 }
@@ -272656,7 +272871,7 @@
                     ]
                   },
                   "location": [
-                    "CHE",
+                    "ATL",
                     "1113"
                   ]
                 }
@@ -272706,7 +272921,7 @@
                     ]
                   },
                   "location": [
-                    "CHE",
+                    "ATL",
                     "1113"
                   ]
                 }
@@ -272756,7 +272971,7 @@
                     ]
                   },
                   "location": [
-                    "CHE",
+                    "ATL",
                     "1113"
                   ]
                 }
@@ -276431,7 +276646,7 @@
           {
             "sec_code": "0102",
             "instructors": [
-              "Instructor: TBA"
+              "Christopher Donald"
             ],
             "class_meetings": [
               {
@@ -276711,46 +276926,6 @@
                   "location": [
                     "ASY",
                     "3217"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "code": "RDEV478D",
-        "name": "Special Topics in Real Property Development; The Future of Real Estate",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Jesse Saginor"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "M",
-                    "start_time": [
-                      7,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      9,
-                      40,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "ARC",
-                    "1103"
                   ]
                 }
               }
@@ -278283,16 +278458,6 @@
         "gen_eds": null,
         "description": "",
         "sections": null
-      },
-      {
-        "code": "RELS619B",
-        "name": "Directed Readings in Religous Studies; Islam and the Body",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "",
-        "sections": null
       }
     ]
   },
@@ -279521,13 +279686,13 @@
         ]
       },
       {
-        "code": "SLLC312",
+        "code": "SLLC329",
         "name": "Language House Immersion",
         "credits": {
           "Amount": 1
         },
         "gen_eds": null,
-        "description": "This course provides credit for students participating in the Language House Living-Learning program. It focuses on the further development of skills in the target language and the acquisition of cultural knowledge of the countries and communities where people speak the target language. It requires hands-on immersive linguistic and cultural activities led by a native-speaking mentor and supplements the learning that takes place in the language classroom and in the living-learning environment of the Language House.",
+        "description": "This course provides credit for students participating in the Language House Living-Learning program. It focuses on the further development of skills in the target language and the acquisition of cultural knowledge of the countries and communities where people speak the target language.It requires hands-on immersive linguistic and cultural activities led by a native-speaking mentor and supplements the learning that takes place in the language classroom and in the living-learning environment of the Language House.",
         "sections": [
           {
             "sec_code": "0101",
@@ -279697,8 +279862,8 @@
                     ]
                   },
                   "location": [
-                    "SQH",
-                    "1119"
+                    "ESJ",
+                    "2309"
                   ]
                 }
               }
@@ -280466,7 +280631,7 @@
                   },
                   "location": [
                     "ASY",
-                    "2309"
+                    "2203"
                   ]
                 }
               }
@@ -280588,6 +280753,49 @@
                     "end_time": [
                       2,
                       50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "ASY",
+                    "2309"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "SOCY242",
+        "name": "Sociology of Homelessness",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": [
+          "DSSP"
+        ],
+        "description": "Examines the causes of and solutions for homelessness in society. How social scientists analyze social issues using ethnographic observation, surveys, official statistics, and other research methods. Discusses how policies have responded to the problem of homelessness, and how to evaluate their effectiveness.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Reeve Vanneman",
+              "Amy McLaughlin"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "TuTh",
+                    "start_time": [
+                      11,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      12,
+                      15,
                       "Pm"
                     ]
                   },
@@ -281363,6 +281571,47 @@
         ]
       },
       {
+        "code": "SOCY498X",
+        "name": "Selected Topics in Sociology; The American Working Class",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "The 21st century has brought dramatic changes to the working class in the United States. Today's workers face a very different economy, politics, demography, and culture than the working class of the mid-20th century. This course will review these changes; contrast them with the position of the American middle class; explore gender, racial, and geographic differences within these changes; and look to possible futures ahead.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Reeve Vanneman",
+              "Amy McLaughlin"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "TuTh",
+                    "start_time": [
+                      2,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      3,
+                      15,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "ASY",
+                    "2115"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
         "code": "SOCY498Y",
         "name": "Selected Topics in Sociology; Explaining Social Change: Fact and Fiction in Understanding Why Our World Looks the Way it Does",
         "credits": {
@@ -281711,46 +281960,6 @@
                   "location": [
                     "LEF",
                     "0231"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "code": "SOCY701",
-        "name": "Issues in the Integration of Theory and Method",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "The course is intended solely for advanced doctoral sociology students. The main objective of the course is to develop a dissertation proposal. Consequently, this course may only be taken during or after the semester in which the student completes the specialty (comprehensive) exams.",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Stanley Presser"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "W",
-                    "start_time": [
-                      4,
-                      30,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      7,
-                      0,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "ASY",
-                    "1101"
                   ]
                 }
               }
@@ -284439,8 +284648,8 @@
                     ]
                   },
                   "location": [
-                    "SKN",
-                    "0200"
+                    "ESJ",
+                    "2208"
                   ]
                 }
               },
@@ -284490,8 +284699,8 @@
                     ]
                   },
                   "location": [
-                    "SKN",
-                    "0200"
+                    "ESJ",
+                    "2208"
                   ]
                 }
               },
@@ -284541,8 +284750,8 @@
                     ]
                   },
                   "location": [
-                    "SKN",
-                    "0200"
+                    "ESJ",
+                    "2208"
                   ]
                 }
               },
@@ -284592,8 +284801,8 @@
                     ]
                   },
                   "location": [
-                    "SKN",
-                    "0200"
+                    "ESJ",
+                    "2208"
                   ]
                 }
               },
@@ -284643,8 +284852,8 @@
                     ]
                   },
                   "location": [
-                    "SKN",
-                    "0200"
+                    "ESJ",
+                    "2208"
                   ]
                 }
               },
@@ -284694,8 +284903,8 @@
                     ]
                   },
                   "location": [
-                    "SKN",
-                    "0200"
+                    "ESJ",
+                    "2208"
                   ]
                 }
               },
@@ -284745,8 +284954,8 @@
                     ]
                   },
                   "location": [
-                    "SKN",
-                    "0200"
+                    "ESJ",
+                    "2208"
                   ]
                 }
               },
@@ -284796,8 +285005,8 @@
                     ]
                   },
                   "location": [
-                    "SKN",
-                    "0200"
+                    "ESJ",
+                    "2208"
                   ]
                 }
               },
@@ -288480,8 +288689,8 @@
                     ]
                   },
                   "location": [
-                    "MTH",
-                    "B0429"
+                    "EGR",
+                    "1104"
                   ]
                 }
               }
@@ -289426,8 +289635,8 @@
                     ]
                   },
                   "location": [
-                    "SQH",
-                    "2113"
+                    "LEF",
+                    "2208"
                   ]
                 }
               }
@@ -289495,8 +289704,8 @@
                     ]
                   },
                   "location": [
-                    "MTH",
-                    "B0429"
+                    "EGR",
+                    "1104"
                   ]
                 }
               }
@@ -289818,7 +290027,7 @@
           {
             "sec_code": "PCA1",
             "instructors": [
-              "James Wagner"
+              "Zeynep Suzer Gurtekin"
             ],
             "class_meetings": [
               {
@@ -290592,7 +290801,7 @@
                   },
                   "location": [
                     "LEF",
-                    "2208"
+                    "1208"
                   ]
                 }
               }
@@ -291276,9 +291485,10 @@
           {
             "sec_code": "5501",
             "instructors": [
-              "Jerran Kowalski",
               "Cody Von Ruden",
-              "Luis Garcia"
+              "Luis Garcia",
+              "Scott Monnin",
+              "Jerran Kowalski"
             ],
             "class_meetings": [
               {
@@ -292175,46 +292385,6 @@
         ]
       },
       {
-        "code": "THET408O",
-        "name": "Seminar: Theory and Performance Studies; Techno Orientalism: Race, Technology, and Performance",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "Credit only granted for THET408O or IMDM498F.<br><br> Techno-Orientalism is in collaboration with course JAPN447: Technologies of Japanese Performance. The course aims to weave theory, history, and practice-based creative research together to give students a holistic understanding of performance within the framework of Global Asias. To begin, we will contextualize what is considered to be Global Asias, including diasporas, and its formation through recent history. From this center, we will utilize case studies of traditional theatre as well as the transformations these stories take on with the introduction of new media. With digital media production and an introduction to other emergent media methodologies at the core of the practice component, students will have the opportunity to create an adaptation of their own from our historicized source material. As a result, students will get a holistic perspective of the racial formation and identities within Global Asias, read and write their own adaptations based on the stories sourced from East Asia,and produce a short teleplay based on their collaborative creative research.",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Van Tran Nguyen"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "Th",
-                    "start_time": [
-                      3,
-                      30,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      6,
-                      0,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "PAC",
-                    "1815"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
         "code": "THET408T",
         "name": "Seminar: Theory and Performance Studies; Theatre in the 1960s",
         "credits": {
@@ -292782,46 +292952,6 @@
         "gen_eds": null,
         "description": "",
         "sections": null
-      },
-      {
-        "code": "THET608O",
-        "name": "Seminar: Theory and Performance Studies; Techno Orientalism: Race, Technology, and Performance",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "Techno-Orientalism is in collaboration with course JAPN447: Technologies of Japanese Performance. The course aims to weave theory, history, and practice-based creative research together to give students a holistic understanding of performance within the framework of Global Asias. To begin, we will contextualize what is considered to be Global Asias, including diasporas, and its formation through recent history. From this center, we will utilize case studies of traditional theatre as well as the transformations these stories take on with the introduction of new media. With digital media production and an introduction to other emergent media methodologies at the core of the practice component, students will have the opportunity to create an adaptation of their own from our historicized source material. As a result, students will get a holistic perspective of the racial formation and identities within Global Asias, read and write their own adaptations based on the stories sourced from East Asia, and produce a short teleplay based on their collaborative creative research.",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Van Tran Nguyen"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "Th",
-                    "start_time": [
-                      3,
-                      30,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      6,
-                      0,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "PAC",
-                    "1815"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
       },
       {
         "code": "THET608T",
@@ -294349,8 +294479,8 @@
                     ]
                   },
                   "location": [
-                    "SQH",
-                    "1111"
+                    "ASY",
+                    "3203"
                   ]
                 }
               }
@@ -294963,46 +295093,6 @@
                   "location": [
                     "PHY",
                     "1120"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "code": "TLPL421",
-        "name": "Practices in Secondary School Science Teaching",
-        "credits": {
-          "Amount": 2
-        },
-        "gen_eds": null,
-        "description": "Analyses of student thinking, instructional interpretations, strategies, and techniques in the teaching internship.",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Tranae Johnson"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "W",
-                    "start_time": [
-                      5,
-                      15,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      7,
-                      15,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "SQH",
-                    "1125"
                   ]
                 }
               }
@@ -296082,10 +296172,7 @@
                       "Pm"
                     ]
                   },
-                  "location": [
-                    "LEF",
-                    "1171"
-                  ]
+                  "location": null
                 }
               }
             ]
@@ -296850,46 +296937,6 @@
         ]
       },
       {
-        "code": "TLPL711",
-        "name": "Foundations of Mathematics Education II: Theory and Research on Mathematics Teaching",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "Knowledge of and insights into how mathematics has been and is being taught; theories about how it might be taught. Familiarity with the methods used to do research on teaching and to improve teaching.",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Daniel Chazan"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "M",
-                    "start_time": [
-                      10,
-                      0,
-                      "Am"
-                    ],
-                    "end_time": [
-                      12,
-                      45,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "LEF",
-                    "1201"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
         "code": "TLPL728",
         "name": "Research Seminar in Mathematics and Science Education",
         "credits": {
@@ -297243,46 +297290,6 @@
                   "location": [
                     "EDU",
                     "3233"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "code": "TLPL788X",
-        "name": "Special Topics in Education; Capstone Research and Writing",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Melanie Hardy-Skeberdis"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "M",
-                    "start_time": [
-                      4,
-                      15,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      7,
-                      0,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "EDU",
-                    "3315"
                   ]
                 }
               }
@@ -298341,7 +298348,7 @@
           {
             "sec_code": "0213",
             "instructors": [
-              "TC Lloyd"
+              "Serena Mlawsky"
             ],
             "class_meetings": [
               {
@@ -298537,7 +298544,7 @@
           {
             "sec_code": "0807",
             "instructors": [
-              "Tara Feikes"
+              "Suzanne Ashour-Bailey"
             ],
             "class_meetings": [
               {
@@ -298577,8 +298584,8 @@
                     ]
                   },
                   "location": [
-                    "JMZ",
-                    "0120"
+                    "HBK",
+                    "0109"
                   ]
                 }
               }
@@ -299004,8 +299011,8 @@
                     ]
                   },
                   "location": [
-                    "ARC",
-                    "1127"
+                    "KNI",
+                    "1105"
                   ]
                 }
               }
@@ -299225,7 +299232,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Instructor: TBA"
+              "Riem Elzoghbi"
             ],
             "class_meetings": [
               {
@@ -299373,7 +299380,7 @@
         "code": "URSP688P",
         "name": "Recent Developments in Urban Studies; Creative Placemaking and Placekeeping",
         "credits": {
-          "Amount": 3
+          "Amount": 2
         },
         "gen_eds": null,
         "description": "",
@@ -300660,8 +300667,14 @@
           {
             "sec_code": "0101",
             "instructors": [
+              "Shantala Thompson",
+              "Peter DeCrescenzo",
+              "Jazmin Pichardo",
+              "Brandon Harris",
+              "Laura Widener",
               "Sarah Scriven",
-              "Jazmin Pichardo"
+              "Kiyah McDermid",
+              "Taylor Green"
             ],
             "class_meetings": [
               {
@@ -300700,8 +300713,14 @@
           {
             "sec_code": "0201",
             "instructors": [
+              "Judith Martinez",
+              "Jazmin Pichardo",
+              "Crystal Charity",
+              "Pascal Andebo",
+              "Laura Widener",
               "Sarah Scriven",
-              "Jazmin Pichardo"
+              "Brandon Harris",
+              "Ashley Mena"
             ],
             "class_meetings": [
               {
@@ -302120,7 +302139,7 @@
                   },
                   "location": [
                     "SQH",
-                    "2120"
+                    "1117"
                   ]
                 }
               }
@@ -302171,7 +302190,10 @@
                       "Pm"
                     ]
                   },
-                  "location": null
+                  "location": [
+                    "SQH",
+                    "4116"
+                  ]
                 }
               }
             ]
