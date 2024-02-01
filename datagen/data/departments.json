@@ -2340,7 +2340,7 @@
                   },
                   "location": [
                     "PLS",
-                    "1142"
+                    "1119"
                   ]
                 }
               },
@@ -11402,8 +11402,8 @@
                     ]
                   },
                   "location": [
-                    "EDU",
-                    "2102"
+                    "ARC",
+                    "1101"
                   ]
                 }
               }
@@ -11453,8 +11453,8 @@
                     ]
                   },
                   "location": [
-                    "SQH",
-                    "2113"
+                    "ARC",
+                    "1103"
                   ]
                 }
               }
@@ -34824,7 +34824,7 @@
           {
             "sec_code": "0201",
             "instructors": [
-              "Instructor: TBA"
+              "Justin Reyna"
             ],
             "class_meetings": [
               {
@@ -34842,7 +34842,10 @@
                       "Pm"
                     ]
                   },
-                  "location": null
+                  "location": [
+                    "VMH",
+                    "1335"
+                  ]
                 }
               }
             ]
@@ -41559,7 +41562,6 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Anthony Nearman",
               "Dennis vanEngelsdorp",
               "Cerruti Hooks"
             ],
@@ -41612,9 +41614,8 @@
           {
             "sec_code": "0102",
             "instructors": [
-              "Dennis vanEngelsdorp",
-              "Anthony Nearman",
-              "Cerruti Hooks"
+              "Cerruti Hooks",
+              "Dennis vanEngelsdorp"
             ],
             "class_meetings": [
               {
@@ -55780,7 +55781,7 @@
           {
             "sec_code": "0501",
             "instructors": [
-              "Instructor: TBA"
+              "Richard McMahon"
             ],
             "class_meetings": [
               {
@@ -57344,7 +57345,7 @@
               "Paulo Prochno"
             ],
             "class_meetings": [
-              "Unspecified"
+              "OnlineAsync"
             ]
           }
         ]
@@ -57364,7 +57365,7 @@
               "Paulo Prochno"
             ],
             "class_meetings": [
-              "Unspecified"
+              "OnlineAsync"
             ]
           }
         ]
@@ -58418,7 +58419,7 @@
                   },
                   "location": [
                     "VMH",
-                    "1520"
+                    "3330H"
                   ]
                 }
               }
@@ -109186,8 +109187,8 @@
                     ]
                   },
                   "location": [
-                    "KEY",
-                    "0124"
+                    "EDU",
+                    "2102"
                   ]
                 }
               },
@@ -109216,8 +109217,8 @@
                     ]
                   },
                   "location": [
-                    "KEY",
-                    "0124"
+                    "EDU",
+                    "2102"
                   ]
                 }
               },
@@ -112266,6 +112267,30 @@
         "gen_eds": null,
         "description": "Intervention with infants and young children with disabilities. Focus on moderate and severe disabilities.",
         "sections": [
+          {
+            "sec_code": "PUR1",
+            "instructors": [
+              "Jennifer Amilivia"
+            ],
+            "class_meetings": [
+              {
+                "OnlineSync": {
+                  "days": "M",
+                  "start_time": [
+                    5,
+                    30,
+                    "Pm"
+                  ],
+                  "end_time": [
+                    7,
+                    45,
+                    "Pm"
+                  ]
+                }
+              },
+              "OnlineAsync"
+            ]
+          },
           {
             "sec_code": "PVD1",
             "instructors": [
@@ -118437,8 +118462,8 @@
                     ]
                   },
                   "location": [
-                    "PLS",
-                    "1172"
+                    "KEB",
+                    "2111"
                   ]
                 }
               }
@@ -119378,8 +119403,8 @@
                     ]
                   },
                   "location": [
-                    "PLS",
-                    "1172"
+                    "KEB",
+                    "2111"
                   ]
                 }
               }
@@ -131036,8 +131061,8 @@
                     ]
                   },
                   "location": [
-                    "CBD",
-                    "1140"
+                    "ESJ",
+                    "B0320"
                   ]
                 }
               }
@@ -163144,10 +163169,31 @@
           {
             "sec_code": "0108",
             "instructors": [
-              "Instructor: TBA"
+              "Philip DeShong"
             ],
             "class_meetings": [
-              "Unspecified"
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "W",
+                    "start_time": [
+                      4,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      4,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "CHE",
+                    "4507"
+                  ]
+                }
+              },
+              "OnlineAsync"
             ]
           },
           {
@@ -163171,10 +163217,45 @@
           {
             "sec_code": "0111",
             "instructors": [
-              "Instructor: TBA"
+              "Johan Larsson"
             ],
             "class_meetings": [
-              "Unspecified"
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "Th",
+                    "start_time": [
+                      4,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      4,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "EGR",
+                    "2162"
+                  ]
+                }
+              },
+              {
+                "OnlineSync": {
+                  "days": "Tu",
+                  "start_time": [
+                    6,
+                    0,
+                    "Pm"
+                  ],
+                  "end_time": [
+                    6,
+                    50,
+                    "Pm"
+                  ]
+                }
+              }
             ]
           },
           {
@@ -163389,11 +163470,48 @@
           {
             "sec_code": "0103",
             "instructors": [
-              "Arnaud Trouve",
-              "Fernando Raffan Montoya"
+              "Arnaud Trouve"
             ],
             "class_meetings": [
-              "Unspecified"
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "Th",
+                    "start_time": [
+                      11,
+                      30,
+                      "Am"
+                    ],
+                    "end_time": [
+                      12,
+                      20,
+                      "Pm"
+                    ]
+                  },
+                  "location": null
+                }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "M",
+                    "start_time": [
+                      7,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      7,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "JMP",
+                    "3216"
+                  ]
+                }
+              }
             ]
           },
           {
@@ -163541,7 +163659,42 @@
               "Huang Chiao Huang "
             ],
             "class_meetings": [
-              "Unspecified"
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "F",
+                    "start_time": [
+                      4,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      4,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "AJC",
+                    "4104"
+                  ]
+                }
+              },
+              {
+                "OnlineSync": {
+                  "days": "W",
+                  "start_time": [
+                    6,
+                    0,
+                    "Pm"
+                  ],
+                  "end_time": [
+                    6,
+                    50,
+                    "Pm"
+                  ]
+                }
+              }
             ]
           },
           {
@@ -163813,7 +163966,36 @@
               "David Kriesberg"
             ],
             "class_meetings": [
-              "Unspecified"
+              {
+                "OnlineSync": {
+                  "days": "W",
+                  "start_time": [
+                    5,
+                    0,
+                    "Pm"
+                  ],
+                  "end_time": [
+                    5,
+                    50,
+                    "Pm"
+                  ]
+                }
+              },
+              {
+                "OnlineSync": {
+                  "days": "M",
+                  "start_time": [
+                    5,
+                    0,
+                    "Pm"
+                  ],
+                  "end_time": [
+                    5,
+                    50,
+                    "Pm"
+                  ]
+                }
+              }
             ]
           },
           {
@@ -163949,7 +164131,42 @@
               "Elizabeth Aparicio"
             ],
             "class_meetings": [
-              "Unspecified"
+              {
+                "OnlineSync": {
+                  "days": "M",
+                  "start_time": [
+                    9,
+                    0,
+                    "Am"
+                  ],
+                  "end_time": [
+                    9,
+                    50,
+                    "Am"
+                  ]
+                }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "Th",
+                    "start_time": [
+                      5,
+                      30,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      6,
+                      20,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "HBK",
+                    "0108"
+                  ]
+                }
+              }
             ]
           },
           {
@@ -177148,8 +177365,8 @@
                     ]
                   },
                   "location": [
-                    "ASY",
-                    "3211"
+                    "SQH",
+                    "1125"
                   ]
                 }
               }
@@ -181485,8 +181702,8 @@
                     ]
                   },
                   "location": [
-                    "KNI",
-                    "1105"
+                    "KEY",
+                    "0100"
                   ]
                 }
               }
@@ -189297,26 +189514,6 @@
         ]
       },
       {
-        "code": "HLTH609",
-        "name": "Public Health Journal Club",
-        "credits": {
-          "Amount": 1
-        },
-        "gen_eds": null,
-        "description": "",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Dina Borzekowski"
-            ],
-            "class_meetings": [
-              "Unspecified"
-            ]
-          }
-        ]
-      },
-      {
         "code": "HLTH625",
         "name": "Community Assessment through Qualitative Methods",
         "credits": {
@@ -196377,7 +196574,7 @@
           {
             "sec_code": "0301",
             "instructors": [
-              "Instructor: TBA"
+              "Jordon Steele"
             ],
             "class_meetings": [
               "OnlineAsync",
@@ -196407,7 +196604,7 @@
           {
             "sec_code": "0302",
             "instructors": [
-              "Instructor: TBA"
+              "Jordon Steele"
             ],
             "class_meetings": [
               "OnlineAsync",
@@ -196437,7 +196634,7 @@
           {
             "sec_code": "0303",
             "instructors": [
-              "Instructor: TBA"
+              "Jordon Steele"
             ],
             "class_meetings": [
               "OnlineAsync",
@@ -196847,8 +197044,8 @@
                     ]
                   },
                   "location": [
-                    "PLS",
-                    "1130"
+                    "BPS",
+                    "1250"
                   ]
                 }
               }
@@ -200053,7 +200250,7 @@
                   },
                   "location": [
                     "BLD4",
-                    "5312"
+                    "4335"
                   ]
                 }
               }
@@ -200318,8 +200515,8 @@
                     ]
                   },
                   "location": [
-                    "HBK",
-                    "0103"
+                    "ARC",
+                    "1103"
                   ]
                 }
               }
@@ -202559,40 +202756,6 @@
                 }
               },
               "OnlineAsync"
-            ]
-          }
-        ]
-      },
-      {
-        "code": "INST702",
-        "name": "Advanced Usability Testing",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "Usability test design, implementation and analysis for computer and mobile devices; special attention will be paid to remote testing. Students will learn the complex process of coordinating and facilitating a usability test and how to synthesize test data into reports appropriate for various audiences.",
-        "sections": [
-          {
-            "sec_code": "IM02",
-            "instructors": [
-              "Tom Brinck"
-            ],
-            "class_meetings": [
-              {
-                "OnlineSync": {
-                  "days": "Th",
-                  "start_time": [
-                    2,
-                    0,
-                    "Pm"
-                  ],
-                  "end_time": [
-                    4,
-                    45,
-                    "Pm"
-                  ]
-                }
-              }
             ]
           }
         ]
@@ -233243,8 +233406,8 @@
                     ]
                   },
                   "location": [
-                    "MTH",
-                    "B0427"
+                    "PHY",
+                    "2211"
                   ]
                 }
               }
@@ -247101,7 +247264,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "David Neely"
+              "Michael Votta"
             ],
             "class_meetings": [
               {
@@ -256769,7 +256932,7 @@
                   },
                   "location": [
                     "PHY",
-                    "0405"
+                    "1201"
                   ]
                 }
               }
@@ -265737,7 +265900,28 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "TuTh",
+                    "days": "Tu",
+                    "start_time": [
+                      2,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      3,
+                      15,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "AJC",
+                    "2134"
+                  ]
+                }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "Th",
                     "start_time": [
                       2,
                       0,
@@ -296890,8 +297074,8 @@
                     ]
                   },
                   "location": [
-                    "ASY",
-                    "3217"
+                    "EDU",
+                    "3233"
                   ]
                 }
               }
@@ -298496,35 +298680,6 @@
                   "location": [
                     "EDU",
                     "1315"
-                  ]
-                }
-              }
-            ]
-          },
-          {
-            "sec_code": "0104",
-            "instructors": [
-              "Kendyl Oliver"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "Tu",
-                    "start_time": [
-                      11,
-                      0,
-                      "Am"
-                    ],
-                    "end_time": [
-                      12,
-                      15,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "SPH",
-                    "0227"
                   ]
                 }
               }
