@@ -76727,17 +76727,7 @@
         },
         "gen_eds": null,
         "description": "",
-        "sections": [
-          {
-            "sec_code": "1901",
-            "instructors": [
-              "Amy D'Agati"
-            ],
-            "class_meetings": [
-              "Unspecified"
-            ]
-          }
-        ]
+        "sections": null
       },
       {
         "code": "CHSE489",
@@ -76747,26 +76737,7 @@
         },
         "gen_eds": null,
         "description": "",
-        "sections": [
-          {
-            "sec_code": "1901",
-            "instructors": [
-              "Amy D'Agati"
-            ],
-            "class_meetings": [
-              "Unspecified"
-            ]
-          },
-          {
-            "sec_code": "3201",
-            "instructors": [
-              "Stacie Brownrigg"
-            ],
-            "class_meetings": [
-              "Unspecified"
-            ]
-          }
-        ]
+        "sections": null
       },
       {
         "code": "CHSE498",
@@ -76779,26 +76750,7 @@
         },
         "gen_eds": null,
         "description": "",
-        "sections": [
-          {
-            "sec_code": "1901",
-            "instructors": [
-              "Amy D'Agati"
-            ],
-            "class_meetings": [
-              "Unspecified"
-            ]
-          },
-          {
-            "sec_code": "2401",
-            "instructors": [
-              "Meredith Gramlich"
-            ],
-            "class_meetings": [
-              "Unspecified"
-            ]
-          }
-        ]
+        "sections": null
       }
     ]
   },
@@ -98809,7 +98761,7 @@
           {
             "sec_code": "0301",
             "instructors": [
-              "Instructor: TBA"
+              "Ama Law"
             ],
             "class_meetings": [
               "Unspecified"
@@ -99055,6 +99007,29 @@
                   ]
                 }
               }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "DANC499",
+        "name": "Practicum in Choreography, Production and Performance IV",
+        "credits": {
+          "Range": [
+            1,
+            6
+          ]
+        },
+        "gen_eds": null,
+        "description": "",
+        "sections": [
+          {
+            "sec_code": "0501",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              "Unspecified"
             ]
           }
         ]
@@ -100331,8 +100306,8 @@
                     ]
                   },
                   "location": [
-                    "HBK",
-                    "0125"
+                    "PHY",
+                    "2211"
                   ]
                 }
               }
@@ -107844,7 +107819,8 @@
                     "1215"
                   ]
                 }
-              }
+              },
+              "OnlineAsync"
             ]
           }
         ]
@@ -124735,8 +124711,8 @@
                     ]
                   },
                   "location": [
-                    "AJC",
-                    "2121"
+                    "KEB",
+                    "1110"
                   ]
                 }
               },
@@ -124785,8 +124761,8 @@
                     ]
                   },
                   "location": [
-                    "AJC",
-                    "2121"
+                    "KEB",
+                    "1110"
                   ]
                 }
               },
@@ -134693,7 +134669,7 @@
                   },
                   "location": [
                     "TWS",
-                    "1321"
+                    "3132"
                   ]
                 }
               }
@@ -163001,19 +162977,95 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Instructor: TBA"
+              "Heng Huang"
             ],
             "class_meetings": [
-              "Unspecified"
+              {
+                "OnlineSync": {
+                  "days": "M",
+                  "start_time": [
+                    3,
+                    0,
+                    "Pm"
+                  ],
+                  "end_time": [
+                    3,
+                    50,
+                    "Pm"
+                  ]
+                }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "Tu",
+                    "start_time": [
+                      5,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      5,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "ESJ",
+                    "B0322"
+                  ]
+                }
+              }
             ]
           },
           {
             "sec_code": "0102",
             "instructors": [
-              "Instructor: TBA"
+              "Birthe Kjellerup Shirtliff"
             ],
             "class_meetings": [
-              "Unspecified"
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "Th",
+                    "start_time": [
+                      4,
+                      30,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      5,
+                      20,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "EGR",
+                    "1179"
+                  ]
+                }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "Th",
+                    "start_time": [
+                      5,
+                      30,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      6,
+                      20,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "EGR",
+                    "1179"
+                  ]
+                }
+              }
             ]
           },
           {
@@ -163199,10 +163251,39 @@
           {
             "sec_code": "0109",
             "instructors": [
-              "Instructor: TBA"
+              "Veronica Kang"
             ],
             "class_meetings": [
-              "Unspecified"
+              {
+                "OnlineSync": {
+                  "days": "F",
+                  "start_time": [
+                    3,
+                    0,
+                    "Pm"
+                  ],
+                  "end_time": [
+                    3,
+                    50,
+                    "Pm"
+                  ]
+                }
+              },
+              {
+                "OnlineSync": {
+                  "days": "Sa",
+                  "start_time": [
+                    1,
+                    0,
+                    "Pm"
+                  ],
+                  "end_time": [
+                    1,
+                    50,
+                    "Pm"
+                  ]
+                }
+              }
             ]
           },
           {
@@ -163470,7 +163551,7 @@
           {
             "sec_code": "0103",
             "instructors": [
-              "Arnaud Trouve"
+              "Fernando Raffan Montoya"
             ],
             "class_meetings": [
               {
@@ -163641,7 +163722,36 @@
               "Brantley Hall"
             ],
             "class_meetings": [
-              "Unspecified"
+              {
+                "OnlineSync": {
+                  "days": "M",
+                  "start_time": [
+                    8,
+                    0,
+                    "Pm"
+                  ],
+                  "end_time": [
+                    8,
+                    50,
+                    "Pm"
+                  ]
+                }
+              },
+              {
+                "OnlineSync": {
+                  "days": "F",
+                  "start_time": [
+                    3,
+                    0,
+                    "Pm"
+                  ],
+                  "end_time": [
+                    3,
+                    50,
+                    "Pm"
+                  ]
+                }
+              }
             ]
           },
           {
@@ -163797,7 +163907,48 @@
               "Daniel Stein"
             ],
             "class_meetings": [
-              "Unspecified"
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "Th",
+                    "start_time": [
+                      5,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      5,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "MCB",
+                    "1123"
+                  ]
+                }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "Th",
+                    "start_time": [
+                      4,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      4,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "MCB",
+                    "1123"
+                  ]
+                }
+              }
             ]
           },
           {
@@ -164233,7 +164384,7 @@
                   ]
                 }
               },
-              "Unspecified"
+              "OnlineAsync"
             ]
           }
         ]
@@ -177292,7 +177443,7 @@
                   ]
                 }
               },
-              "Unspecified"
+              "OnlineAsync"
             ]
           }
         ]
@@ -177365,8 +177516,8 @@
                     ]
                   },
                   "location": [
-                    "SQH",
-                    "1125"
+                    "ASY",
+                    "3211"
                   ]
                 }
               }
@@ -192283,6 +192434,7 @@
           {
             "sec_code": "0101",
             "instructors": [
+              "Brooke Smith",
               "Mira Azarm"
             ],
             "class_meetings": [
@@ -203872,8 +204024,8 @@
                     ]
                   },
                   "location": [
-                    "CHE",
-                    "2116"
+                    "HBK",
+                    "0103"
                   ]
                 }
               }
@@ -203988,8 +204140,8 @@
                     ]
                   },
                   "location": [
-                    "CHE",
-                    "2116"
+                    "HBK",
+                    "0103"
                   ]
                 }
               }
@@ -205763,7 +205915,25 @@
         "description": "An analysis of the information, values and underlying messages conveyed via television, newspapers, the internet, magazines, radio and film. Examines the accuracy of those messages and explores how media shape views of politics, culture and society.",
         "sections": [
           {
-            "sec_code": "0101",
+            "sec_code": "0201",
+            "instructors": [
+              "Susan Moeller"
+            ],
+            "class_meetings": [
+              "OnlineAsync"
+            ]
+          },
+          {
+            "sec_code": "0301",
+            "instructors": [
+              "Susan Moeller"
+            ],
+            "class_meetings": [
+              "OnlineAsync"
+            ]
+          },
+          {
+            "sec_code": "0401",
             "instructors": [
               "Susan Moeller"
             ],
@@ -218776,8 +218946,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Byoung-Suk Kweon",
-              "Boyoung Park"
+              "Byoung-Suk Kweon"
             ],
             "class_meetings": [
               {
@@ -237007,7 +237176,7 @@
                   ]
                 }
               },
-              "Unspecified"
+              "OnlineAsync"
             ]
           }
         ]
@@ -243311,7 +243480,7 @@
           {
             "sec_code": "0301",
             "instructors": [
-              "Tim Powell"
+              "Hart Guonjian-Pettit"
             ],
             "class_meetings": [
               {
@@ -275356,7 +275525,7 @@
                   },
                   "location": [
                     "HBK",
-                    "0105"
+                    "0109"
                   ]
                 }
               },
@@ -275406,7 +275575,7 @@
                   },
                   "location": [
                     "HBK",
-                    "0105"
+                    "0109"
                   ]
                 }
               },
@@ -286517,8 +286686,8 @@
                     ]
                   },
                   "location": [
-                    "HBK",
-                    "0125"
+                    "PHY",
+                    "2211"
                   ]
                 }
               }
@@ -291540,35 +291709,6 @@
                   "location": [
                     "KNI",
                     "1103"
-                  ]
-                }
-              }
-            ]
-          },
-          {
-            "sec_code": "0105",
-            "instructors": [
-              "Patrick Saunders"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "MWF",
-                    "start_time": [
-                      1,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      1,
-                      50,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "SQH",
-                    "2120"
                   ]
                 }
               }
@@ -296682,10 +296822,7 @@
                       "Pm"
                     ]
                   },
-                  "location": [
-                    "ASY",
-                    "3215"
-                  ]
+                  "location": null
                 }
               }
             ]
@@ -299452,7 +299589,7 @@
                   ]
                 }
               },
-              "Unspecified"
+              "OnlineAsync"
             ]
           }
         ]
