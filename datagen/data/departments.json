@@ -14847,6 +14847,15 @@
                 }
               }
             ]
+          },
+          {
+            "sec_code": "0201",
+            "instructors": [
+              "Jessica Krenek"
+            ],
+            "class_meetings": [
+              "OnlineAsync"
+            ]
           }
         ]
       },
@@ -23599,6 +23608,46 @@
         ]
       },
       {
+        "code": "BDBA808F",
+        "name": "Special Topics in Information Systems; FOUNDATIONS OF AI",
+        "credits": {
+          "Amount": 2
+        },
+        "gen_eds": null,
+        "description": " Cross-listed with BUSM758R  Credit granted for BUSM758R and BDBA808F",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Balaji Padmanabhan"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "TuTh",
+                    "start_time": [
+                      10,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      11,
+                      50,
+                      "Am"
+                    ]
+                  },
+                  "location": [
+                    "VMH",
+                    "1336"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
         "code": "BDBA808X",
         "name": "Special Topics in Information Systems; Data Mining and Predictive Analytics",
         "credits": {
@@ -31002,8 +31051,8 @@
                     ]
                   },
                   "location": [
-                    "BLD2",
-                    "3032"
+                    "BLD3",
+                    "2230"
                   ]
                 }
               }
@@ -31031,8 +31080,8 @@
                     ]
                   },
                   "location": [
-                    "BLD2",
-                    "3032"
+                    "BLD3",
+                    "2230"
                   ]
                 }
               }
@@ -33352,8 +33401,8 @@
                     ]
                   },
                   "location": [
-                    "BLD2",
-                    "3052"
+                    "BLD3",
+                    "4230"
                   ]
                 }
               }
@@ -37284,7 +37333,7 @@
                   },
                   "location": [
                     "BLD2",
-                    "2062"
+                    "3022"
                   ]
                 }
               }
@@ -37381,8 +37430,8 @@
                     ]
                   },
                   "location": [
-                    "TYD",
-                    "1132"
+                    "VMH",
+                    "3505"
                   ]
                 }
               }
@@ -37410,8 +37459,8 @@
                     ]
                   },
                   "location": [
-                    "TWS",
-                    "0223"
+                    "VMH",
+                    "3505"
                   ]
                 }
               }
@@ -37440,7 +37489,7 @@
                   },
                   "location": [
                     "BLD2",
-                    "2052"
+                    "3012"
                   ]
                 }
               }
@@ -38871,8 +38920,8 @@
                     ]
                   },
                   "location": [
-                    "BLD2",
-                    "3052"
+                    "BLD3",
+                    "4230"
                   ]
                 }
               }
@@ -38900,8 +38949,8 @@
                     ]
                   },
                   "location": [
-                    "BLD2",
-                    "3052"
+                    "BLD3",
+                    "4230"
                   ]
                 }
               }
@@ -45560,8 +45609,8 @@
                     ]
                   },
                   "location": [
-                    "BPS",
-                    "1232"
+                    "HBK",
+                    "0302H"
                   ]
                 }
               },
@@ -48099,8 +48148,8 @@
                     ]
                   },
                   "location": [
-                    "TWS",
-                    "0310"
+                    "ESJ",
+                    "2208"
                   ]
                 }
               }
@@ -58434,7 +58483,7 @@
           "Amount": 2
         },
         "gen_eds": null,
-        "description": "",
+        "description": "Cross-listed with BDBA808F Credit granted for BUSM758R and BDBA808F",
         "sections": [
           {
             "sec_code": "0101",
@@ -86738,7 +86787,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Max Ehrlich"
+              "Max Ehrlich",
+              "Sujeong Kim"
             ],
             "class_meetings": [
               {
@@ -106579,6 +106629,7 @@
           {
             "sec_code": "0101",
             "instructors": [
+              "Romy Stancofski",
               "Bridget Moran"
             ],
             "class_meetings": [
@@ -124260,8 +124311,8 @@
                     ]
                   },
                   "location": [
-                    "ATL",
-                    "1106"
+                    "PLS",
+                    "1162"
                   ]
                 }
               }
@@ -151250,8 +151301,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Mikael Lindvall",
-              "Anumeet Nepaul"
+              "Anumeet Nepaul",
+              "Mikael Lindvall"
             ],
             "class_meetings": [
               {
@@ -151280,8 +151331,8 @@
           {
             "sec_code": "SW01",
             "instructors": [
-              "Mikael Lindvall",
-              "Anumeet Nepaul"
+              "Anumeet Nepaul",
+              "Mikael Lindvall"
             ],
             "class_meetings": [
               "OnlineAsync"
@@ -196549,8 +196600,8 @@
           {
             "sec_code": "0326",
             "instructors": [
-              "Donal Heidenblad",
               "Aric Bills",
+              "Donal Heidenblad",
               "Zahra Farhadi"
             ],
             "class_meetings": [
@@ -196573,6 +196624,16 @@
             "sec_code": "0366",
             "instructors": [
               "Jessica Vitak",
+              "Donal Heidenblad"
+            ],
+            "class_meetings": [
+              "Unspecified"
+            ]
+          },
+          {
+            "sec_code": "0402",
+            "instructors": [
+              "Galina Reitz",
               "Donal Heidenblad"
             ],
             "class_meetings": [
@@ -232805,8 +232866,8 @@
                     ]
                   },
                   "location": [
-                    "CHE",
-                    "2118"
+                    "AJC",
+                    "2121"
                   ]
                 }
               }
@@ -235692,44 +235753,6 @@
                     "start_time": [
                       1,
                       0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      2,
-                      50,
-                      "Pm"
-                    ]
-                  },
-                  "location": null
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "code": "MEES622",
-        "name": "Sustainability Science: quantitative and systems approach",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "Modern sustainability science goes beyond single-resource management and integrates biophysical and socio-economic considerations of sustainability. This course is designed to help provide students with a historical background, critical thinking approaches, and analytical tools to address sustainability from a scientific perspective.",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Xin Zhang",
-              "Eric Davidson"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "TuTh",
-                    "start_time": [
-                      1,
-                      30,
                       "Pm"
                     ],
                     "end_time": [
@@ -250051,8 +250074,8 @@
                     ]
                   },
                   "location": [
-                    "ARC",
-                    "1105"
+                    "MMH",
+                    "3112"
                   ]
                 }
               }
@@ -263474,47 +263497,6 @@
         "sections": null
       },
       {
-        "code": "PHYS399I",
-        "name": "Special Problems in Physics; Diversity, Equity and Inclusion in STEM Seminar",
-        "credits": {
-          "Amount": 1
-        },
-        "gen_eds": null,
-        "description": "",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Thomas Gleason",
-              "Donna Hammer"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "W",
-                    "start_time": [
-                      4,
-                      30,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      5,
-                      45,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "PHY",
-                    "4222"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
         "code": "PHYS401",
         "name": "Quantum Physics I",
         "credits": {
@@ -272595,8 +272577,8 @@
                     ]
                   },
                   "location": [
-                    "KEY",
-                    "0125"
+                    "BPS",
+                    "1236"
                   ]
                 }
               }
@@ -300962,11 +300944,12 @@
               "Shantala Thompson",
               "Peter DeCrescenzo",
               "Jazmin Pichardo",
-              "Brandon Harris",
-              "Laura Widener",
+              "Taylor Green",
+              "Tait Brooks",
               "Sarah Scriven",
               "Kiyah McDermid",
-              "Taylor Green"
+              "Brandon Harris",
+              "Laura Widener"
             ],
             "class_meetings": [
               {
@@ -301008,11 +300991,12 @@
               "Judith Martinez",
               "Jazmin Pichardo",
               "Crystal Charity",
-              "Pascal Andebo",
-              "Laura Widener",
+              "Ashley Mena",
+              "Tait Brooks",
               "Sarah Scriven",
               "Brandon Harris",
-              "Ashley Mena"
+              "Pascal Andebo",
+              "Laura Widener"
             ],
             "class_meetings": [
               {
