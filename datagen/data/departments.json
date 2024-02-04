@@ -86787,7 +86787,6 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Max Ehrlich",
               "Sujeong Kim"
             ],
             "class_meetings": [
@@ -97429,8 +97428,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Susannah Washburn",
-              "Kelly Brower"
+              "Susannah Washburn"
             ],
             "class_meetings": [
               "Unspecified"
@@ -106680,35 +106678,6 @@
                   "location": [
                     "JMZ",
                     "2125"
-                  ]
-                }
-              }
-            ]
-          },
-          {
-            "sec_code": "0301",
-            "instructors": [
-              "Romy Stancofski"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "MW",
-                    "start_time": [
-                      3,
-                      30,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      4,
-                      45,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "KNI",
-                    "1206"
                   ]
                 }
               }
@@ -164142,15 +164111,15 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "W",
+                    "days": "M",
                     "start_time": [
-                      5,
-                      30,
+                      6,
+                      0,
                       "Pm"
                     ],
                     "end_time": [
                       6,
-                      20,
+                      50,
                       "Pm"
                     ]
                   },
@@ -197869,8 +197838,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Vedat Diker",
-              "Pamela Duffy"
+              "Pamela Duffy",
+              "Vedat Diker"
             ],
             "class_meetings": [
               {
@@ -197921,8 +197890,8 @@
           {
             "sec_code": "0102",
             "instructors": [
-              "Vedat Diker",
-              "Pamela Duffy"
+              "Pamela Duffy",
+              "Vedat Diker"
             ],
             "class_meetings": [
               {
@@ -201303,8 +201272,8 @@
                     ]
                   },
                   "location": [
-                    "MCB",
-                    "1207"
+                    "EGR",
+                    "0108"
                   ]
                 }
               }
@@ -201399,8 +201368,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Pamela Duffy",
-              "Vedat Diker"
+              "Vedat Diker",
+              "Pamela Duffy"
             ],
             "class_meetings": [
               {
@@ -203073,8 +203042,8 @@
                     ]
                   },
                   "location": [
-                    "MCB",
-                    "1207"
+                    "EGR",
+                    "0108"
                   ]
                 }
               }
@@ -237093,7 +237062,6 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Amy Sapkota",
               "Suhana Chattopadhyay"
             ],
             "class_meetings": [
@@ -243445,7 +243413,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Tim Powell"
+              "Mark Williams"
             ],
             "class_meetings": [
               {
@@ -245966,7 +245934,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Tim Powell"
+              "Mark Williams"
             ],
             "class_meetings": [
               {
@@ -246457,7 +246425,7 @@
           {
             "sec_code": "0301",
             "instructors": [
-              "William Dunn"
+              "Mark Williams"
             ],
             "class_meetings": [
               "Unspecified"
@@ -258847,6 +258815,77 @@
             ]
           },
           {
+            "sec_code": "0110",
+            "instructors": [
+              "Matt Severson"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "MWF",
+                    "start_time": [
+                      10,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      10,
+                      50,
+                      "Am"
+                    ]
+                  },
+                  "location": [
+                    "PHY",
+                    "1412"
+                  ]
+                }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "Th",
+                    "start_time": [
+                      8,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      9,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "PHY",
+                    "3312"
+                  ]
+                }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "W",
+                    "start_time": [
+                      8,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      8,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "PHY",
+                    "3312"
+                  ]
+                }
+              }
+            ]
+          },
+          {
             "sec_code": "0201",
             "instructors": [
               "Matt Severson"
@@ -259184,6 +259223,77 @@
                     ],
                     "end_time": [
                       7,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "PHY",
+                    "3312"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "sec_code": "0210",
+            "instructors": [
+              "Matt Severson"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "TuTh",
+                    "start_time": [
+                      12,
+                      30,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      1,
+                      45,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "ESJ",
+                    "2208"
+                  ]
+                }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "Th",
+                    "start_time": [
+                      8,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      8,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "PHY",
+                    "3312"
+                  ]
+                }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "W",
+                    "start_time": [
+                      8,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      8,
                       50,
                       "Pm"
                     ]
@@ -267373,8 +267483,8 @@
                     ]
                   },
                   "location": [
-                    "WDS",
-                    "0104"
+                    "TMH",
+                    "0225"
                   ]
                 }
               }
