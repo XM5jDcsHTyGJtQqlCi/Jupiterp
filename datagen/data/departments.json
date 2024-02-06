@@ -13980,7 +13980,7 @@
                   },
                   "location": [
                     "SYM",
-                    "0215"
+                    "0115"
                   ]
                 }
               },
@@ -14001,7 +14001,7 @@
                   },
                   "location": [
                     "SYM",
-                    "0215"
+                    "0115"
                   ]
                 }
               }
@@ -52943,50 +52943,6 @@
         ]
       },
       {
-        "code": "BSOS201",
-        "name": "Ensuring your Financial Future Through Stock Investing",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": [
-          "DSHS",
-          "DSSP",
-          "SCIS"
-        ],
-        "description": "Introduces students to investing and trading, with special emphasis on the field of technical analysis.  Planning for one's financial future is a critical skill for all students. Students will learn how to evaluate companies using the investors.com website and the TC2000 stock charting program.  Students will develop an idea of the risks and benefits of investing, establishing a savings strategy, opening an IRA, and strategically planning for future financial security.  In addition to readings, lectures,  and online videos, students will participate in virtual stock market trading exercises and manage a virtual account.",
-        "sections": [
-          {
-            "sec_code": "FC01",
-            "instructors": [
-              "Instructor: TBA"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "F",
-                    "start_time": [
-                      1,
-                      30,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      4,
-                      30,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "ESJ",
-                    "2204"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
         "code": "BSOS233",
         "name": "Data Science for the Social Sciences",
         "credits": {
@@ -54958,7 +54914,7 @@
           {
             "sec_code": "0501",
             "instructors": [
-              "Instructor: TBA"
+              "David Loshin"
             ],
             "class_meetings": [
               {
@@ -54987,7 +54943,7 @@
           {
             "sec_code": "0502",
             "instructors": [
-              "Instructor: TBA"
+              "David Loshin"
             ],
             "class_meetings": [
               {
@@ -55653,7 +55609,27 @@
               "Sarah Kroncke"
             ],
             "class_meetings": [
-              "Unspecified"
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "TuTh",
+                    "start_time": [
+                      10,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      11,
+                      50,
+                      "Am"
+                    ]
+                  },
+                  "location": [
+                    "VMH",
+                    "1333"
+                  ]
+                }
+              }
             ]
           }
         ]
@@ -86787,6 +86763,7 @@
           {
             "sec_code": "0101",
             "instructors": [
+              "Max Ehrlich",
               "Sujeong Kim"
             ],
             "class_meetings": [
@@ -86816,6 +86793,7 @@
           {
             "sec_code": "0201",
             "instructors": [
+              "Sujeong Kim",
               "Max Ehrlich"
             ],
             "class_meetings": [
@@ -118477,35 +118455,6 @@
         "description": "Fundamental concepts and techniques for project acquisition and procurement are presented. Students are introduced to the PMBOK Guide six-step procurement process and expected to develop an in-depth understanding of project evaluation, planning, financing, contracting, negotiation, and procurement execution. It will also cover emerging methods, principles, and practices in infrastructure project procurement, including Public-Private Partnerships, Carbon project procurement, and Clean Development Mechanism.",
         "sections": [
           {
-            "sec_code": "0101",
-            "instructors": [
-              "Qingbin Cui"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "W",
-                    "start_time": [
-                      1,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      3,
-                      40,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "JMP",
-                    "2222"
-                  ]
-                }
-              }
-            ]
-          },
-          {
             "sec_code": "PM01",
             "instructors": [
               "Qingbin Cui"
@@ -123586,8 +123535,8 @@
                     ]
                   },
                   "location": [
-                    "ATL",
-                    "2352"
+                    "PLS",
+                    "1158"
                   ]
                 }
               }
@@ -163780,7 +163729,36 @@
               "Allan Doctor"
             ],
             "class_meetings": [
-              "Unspecified"
+              {
+                "OnlineSync": {
+                  "days": "M",
+                  "start_time": [
+                    8,
+                    0,
+                    "Am"
+                  ],
+                  "end_time": [
+                    8,
+                    50,
+                    "Am"
+                  ]
+                }
+              },
+              {
+                "OnlineSync": {
+                  "days": "F",
+                  "start_time": [
+                    8,
+                    0,
+                    "Am"
+                  ],
+                  "end_time": [
+                    8,
+                    50,
+                    "Am"
+                  ]
+                }
+              }
             ]
           },
           {
@@ -164113,12 +164091,12 @@
                   "classtime": {
                     "days": "M",
                     "start_time": [
-                      6,
+                      5,
                       0,
                       "Pm"
                     ],
                     "end_time": [
-                      6,
+                      5,
                       50,
                       "Pm"
                     ]
@@ -164293,7 +164271,48 @@
               "Po-Yen Chen"
             ],
             "class_meetings": [
-              "Unspecified"
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "M",
+                    "start_time": [
+                      5,
+                      30,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      6,
+                      20,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "HBK",
+                    "0108"
+                  ]
+                }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "M",
+                    "start_time": [
+                      6,
+                      30,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      7,
+                      20,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "HBK",
+                    "0108"
+                  ]
+                }
+              }
             ]
           },
           {
@@ -191154,8 +191173,8 @@
                     ]
                   },
                   "location": [
-                    "LEF",
-                    "1222"
+                    "TLF",
+                    "1103"
                   ]
                 }
               }
@@ -201014,7 +201033,7 @@
           "Amount": 1
         },
         "gen_eds": null,
-        "description": "",
+        "description": "Students will examine the relationship between knitting, algorithms, and coding through the investigation and practice of knitting stitches, the design of knitting patterns, and textile creation independent of current technology and time. An algorithm is a precise rule (or set of rules) specifying how to solve some problem (thefreedictionary.com <a href=\"https://thefreedictionary.com\"></a>.Coding allows us to express and implement algorithms. In this course, we will explore the concepts of computational thinking, algorithms, and coding using the medium of knitting, creating fiber arts that reflect an understanding of the importance of algorithms and their use in problem-solving. We will capture that understanding and translate algorithms into knitting patterns, culminating in a project to create fiber art employing designs developed in the course.",
         "sections": [
           {
             "sec_code": "0101",
@@ -204187,17 +204206,7 @@
         },
         "gen_eds": null,
         "description": "",
-        "sections": [
-          {
-            "sec_code": "0182",
-            "instructors": [
-              "Paul Jaeger"
-            ],
-            "class_meetings": [
-              "Unspecified"
-            ]
-          }
-        ]
+        "sections": null
       },
       {
         "code": "INST828",
@@ -239124,7 +239133,10 @@
                       "Pm"
                     ]
                   },
-                  "location": null
+                  "location": [
+                    "PAC",
+                    "2160"
+                  ]
                 }
               }
             ]
@@ -252364,8 +252376,8 @@
                     ]
                   },
                   "location": [
-                    "EDU",
-                    "1315"
+                    "HBK",
+                    "1112"
                   ]
                 }
               }
@@ -289664,8 +289676,8 @@
                     ]
                   },
                   "location": [
-                    "JMP",
-                    "2202"
+                    "CSI",
+                    "2117"
                   ]
                 }
               }
@@ -292796,6 +292808,29 @@
                   ]
                 }
               }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "THET399",
+        "name": "Independent Study",
+        "credits": {
+          "Range": [
+            1,
+            3
+          ]
+        },
+        "gen_eds": null,
+        "description": "",
+        "sections": [
+          {
+            "sec_code": "1401",
+            "instructors": [
+              "Caitlin Marshall"
+            ],
+            "class_meetings": [
+              "Unspecified"
             ]
           }
         ]
@@ -299516,7 +299551,7 @@
                   },
                   "location": [
                     "ARC",
-                    "1119"
+                    "1123"
                   ]
                 }
               }
@@ -302133,48 +302168,6 @@
                   "location": [
                     "SQH",
                     "1121"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "code": "WGSS291",
-        "name": "Racialized Gender and Rebel Media",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": [
-          "DSSP"
-        ],
-        "description": "An introduction to the interdisciplinary field of women's studies and an exploration of the ways in which media has been used as a platform for racial justice, feminist activism, and cultural transformation, with a principal focus on the expressions of women of color. The goals of the course are to explore how  different forms of media shape the stories which circulate about race, femininities, masculinities, ethnicities, sexualities, religiosity, power and difference, and to examine how  various media formats been used to disrupt dominant stories, to tell new stories, and to create differing understandings of citizenship.",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Will Mosley"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "TuTh",
-                    "start_time": [
-                      2,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      3,
-                      15,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "TWS",
-                    "0201"
                   ]
                 }
               }
