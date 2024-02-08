@@ -37529,7 +37529,7 @@
                   },
                   "location": [
                     "TWS",
-                    "0205"
+                    "0214"
                   ]
                 }
               }
@@ -53067,6 +53067,7 @@
           {
             "sec_code": "0101",
             "instructors": [
+              "Francis Lavoe",
               "Brian Kim"
             ],
             "class_meetings": [
@@ -60529,8 +60530,8 @@
                     ]
                   },
                   "location": [
-                    "ARM",
-                    "0135"
+                    "SKN",
+                    "0200"
                   ]
                 }
               },
@@ -60579,8 +60580,8 @@
                     ]
                   },
                   "location": [
-                    "ARM",
-                    "0135"
+                    "SKN",
+                    "0200"
                   ]
                 }
               },
@@ -60629,8 +60630,8 @@
                     ]
                   },
                   "location": [
-                    "ARM",
-                    "0135"
+                    "SKN",
+                    "0200"
                   ]
                 }
               },
@@ -60679,8 +60680,8 @@
                     ]
                   },
                   "location": [
-                    "ARM",
-                    "0135"
+                    "SKN",
+                    "0200"
                   ]
                 }
               },
@@ -60729,8 +60730,8 @@
                     ]
                   },
                   "location": [
-                    "ARM",
-                    "0135"
+                    "SKN",
+                    "0200"
                   ]
                 }
               },
@@ -60779,8 +60780,8 @@
                     ]
                   },
                   "location": [
-                    "ARM",
-                    "0135"
+                    "SKN",
+                    "0200"
                   ]
                 }
               },
@@ -60829,8 +60830,8 @@
                     ]
                   },
                   "location": [
-                    "ARM",
-                    "0135"
+                    "SKN",
+                    "0200"
                   ]
                 }
               },
@@ -60879,8 +60880,8 @@
                     ]
                   },
                   "location": [
-                    "ARM",
-                    "0135"
+                    "SKN",
+                    "0200"
                   ]
                 }
               },
@@ -60929,8 +60930,8 @@
                     ]
                   },
                   "location": [
-                    "ARM",
-                    "0131"
+                    "SKN",
+                    "0200"
                   ]
                 }
               },
@@ -60979,8 +60980,8 @@
                     ]
                   },
                   "location": [
-                    "ARM",
-                    "0131"
+                    "SKN",
+                    "0200"
                   ]
                 }
               },
@@ -61029,8 +61030,8 @@
                     ]
                   },
                   "location": [
-                    "ARM",
-                    "0131"
+                    "SKN",
+                    "0200"
                   ]
                 }
               },
@@ -61079,8 +61080,8 @@
                     ]
                   },
                   "location": [
-                    "ARM",
-                    "0131"
+                    "SKN",
+                    "0200"
                   ]
                 }
               },
@@ -61129,8 +61130,8 @@
                     ]
                   },
                   "location": [
-                    "ARM",
-                    "0131"
+                    "SKN",
+                    "0200"
                   ]
                 }
               },
@@ -61179,8 +61180,8 @@
                     ]
                   },
                   "location": [
-                    "ARM",
-                    "0131"
+                    "SKN",
+                    "0200"
                   ]
                 }
               },
@@ -61229,8 +61230,8 @@
                     ]
                   },
                   "location": [
-                    "ARM",
-                    "0131"
+                    "SKN",
+                    "0200"
                   ]
                 }
               },
@@ -61279,8 +61280,8 @@
                     ]
                   },
                   "location": [
-                    "ARM",
-                    "0131"
+                    "SKN",
+                    "0200"
                   ]
                 }
               },
@@ -88708,10 +88709,7 @@
         "code": "CMSC818R",
         "name": "Advanced Topics in Computer Systems",
         "credits": {
-          "Range": [
-            1,
-            3
-          ]
+          "Amount": 3
         },
         "gen_eds": null,
         "description": "",
@@ -118557,7 +118555,7 @@
                   },
                   "location": [
                     "AJC",
-                    "2134"
+                    "2119"
                   ]
                 }
               }
@@ -168318,8 +168316,8 @@
                     ]
                   },
                   "location": [
-                    "WDS",
-                    "1127"
+                    "PLS",
+                    "1158"
                   ]
                 }
               },
@@ -175233,6 +175231,8 @@
           {
             "sec_code": "0101",
             "instructors": [
+              "Margaret Pearson",
+              "Kathleen Cunningham",
               "Jennifer Hadden"
             ],
             "class_meetings": [
@@ -195761,7 +195761,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Diana Bridgett"
+              "Diana Bridgett",
+              "Dustin Smith"
             ],
             "class_meetings": [
               {
@@ -195811,7 +195812,8 @@
           {
             "sec_code": "0102",
             "instructors": [
-              "Diana Bridgett"
+              "Diana Bridgett",
+              "Dustin Smith"
             ],
             "class_meetings": [
               {
@@ -195861,6 +195863,7 @@
           {
             "sec_code": "0103",
             "instructors": [
+              "Dustin Smith",
               "Diana Bridgett"
             ],
             "class_meetings": [
