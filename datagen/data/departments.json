@@ -853,7 +853,7 @@
                     ]
                   },
                   "location": [
-                    "NNC",
+                    "NCC",
                     "0130"
                   ]
                 }
@@ -10263,10 +10263,7 @@
                       "Pm"
                     ]
                   },
-                  "location": [
-                    "ATL",
-                    "2400"
-                  ]
+                  "location": null
                 }
               }
             ]
@@ -13798,48 +13795,6 @@
                   "location": [
                     "ATL",
                     "1113"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "code": "AREC466",
-        "name": "Transportation Engineering, Economics, and Policy",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "The transportation system moves people and goods around the world, but transportation has downsides: harming local air quality, contributing to climate change, causing traffic accidents, and wasting people's time on congested roads. Mitigating these downsides will require new policies, new technologies, and new decisions by households and businesses. Focusing on the US transportation system, students will apply an integrated economics, policy, and engineering perspective to analyze transportation's most pressing challenges. Students are expected to have some background in one of the three disciplines--economics, engineering, or policy--but not all three. The beginning of the semester will include tutorials for students without much economics or engineering background.",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Anna Alberini",
-              "Joshua Linn",
-              "Cinzia Cirillo"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "TuTh",
-                    "start_time": [
-                      11,
-                      0,
-                      "Am"
-                    ],
-                    "end_time": [
-                      12,
-                      15,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "ATL",
-                    "1114"
                   ]
                 }
               }
@@ -106404,10 +106359,7 @@
                       "Pm"
                     ]
                   },
-                  "location": [
-                    "TYD",
-                    "0111"
-                  ]
+                  "location": null
                 }
               }
             ]
@@ -108022,10 +107974,7 @@
                       "Pm"
                     ]
                   },
-                  "location": [
-                    "EDU",
-                    "3236"
-                  ]
+                  "location": null
                 }
               }
             ]
@@ -130749,10 +130698,7 @@
                       "Pm"
                     ]
                   },
-                  "location": [
-                    "JMP",
-                    "1202"
-                  ]
+                  "location": null
                 }
               },
               "OnlineAsync"
@@ -131475,10 +131421,7 @@
                       "Pm"
                     ]
                   },
-                  "location": [
-                    "MTH",
-                    "0401"
-                  ]
+                  "location": null
                 }
               }
             ]
@@ -158766,10 +158709,7 @@
                       "Pm"
                     ]
                   },
-                  "location": [
-                    "ATL",
-                    "1434"
-                  ]
+                  "location": null
                 }
               }
             ]
@@ -187321,10 +187261,7 @@
                       "Pm"
                     ]
                   },
-                  "location": [
-                    "ATL",
-                    "1106"
-                  ]
+                  "location": null
                 }
               }
             ]
@@ -192788,6 +192725,7 @@
           {
             "sec_code": "0101",
             "instructors": [
+              "Ian McDermott",
               "Evan Golub"
             ],
             "class_meetings": [
@@ -197860,8 +197798,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Pamela Duffy",
-              "Vedat Diker"
+              "Vedat Diker",
+              "Pamela Duffy"
             ],
             "class_meetings": [
               {
@@ -197912,8 +197850,8 @@
           {
             "sec_code": "0102",
             "instructors": [
-              "Pamela Duffy",
-              "Vedat Diker"
+              "Vedat Diker",
+              "Pamela Duffy"
             ],
             "class_meetings": [
               {
@@ -197964,8 +197902,8 @@
           {
             "sec_code": "0103",
             "instructors": [
-              "Vedat Diker",
-              "Pamela Duffy"
+              "Pamela Duffy",
+              "Vedat Diker"
             ],
             "class_meetings": [
               {
@@ -201715,7 +201653,7 @@
           {
             "sec_code": "ESG1",
             "instructors": [
-              "Instructor: TBA"
+              "Timothy Suh"
             ],
             "class_meetings": [
               {
@@ -250419,10 +250357,7 @@
                       "Pm"
                     ]
                   },
-                  "location": [
-                    "JMZ",
-                    "2120"
-                  ]
+                  "location": null
                 }
               }
             ]
@@ -256894,7 +256829,7 @@
                   },
                   "location": [
                     "PHY",
-                    "0405"
+                    "1219"
                   ]
                 }
               }
@@ -277813,10 +277748,7 @@
                       "Pm"
                     ]
                   },
-                  "location": [
-                    "ARC",
-                    "1127"
-                  ]
+                  "location": null
                 }
               }
             ]
@@ -280276,10 +280208,7 @@
                       "Am"
                     ]
                   },
-                  "location": [
-                    "JMZ",
-                    "1103"
-                  ]
+                  "location": null
                 }
               }
             ]
@@ -285489,46 +285418,6 @@
                   "location": [
                     "SPH",
                     "0307"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "code": "SPHL246",
-        "name": "Terp Restoration",
-        "credits": {
-          "Amount": 1
-        },
-        "gen_eds": null,
-        "description": "This lab course is designed to assist students in improving academic strategies, learning time management practices, interacting with the faculty and greater campus community, and developing professional career aspirations. The focus will be on an exploration of the academic environment, campus resources, self-discovery tools, and skill development. Utilizing an interactive experience through facilitated discussion that develops positive relationships, students will actively explore academic opportunities offered through the School of Public Health and the University of Maryland.",
-        "sections": [
-          {
-            "sec_code": "0201",
-            "instructors": [
-              "Renee Stokes"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "Tu",
-                    "start_time": [
-                      11,
-                      0,
-                      "Am"
-                    ],
-                    "end_time": [
-                      12,
-                      15,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "SPH",
-                    "0116B"
                   ]
                 }
               }
@@ -293790,7 +293679,8 @@
           {
             "sec_code": "5501",
             "instructors": [
-              "Misha Kachman"
+              "Misha Kachman",
+              "Amith Chandrashaker"
             ],
             "class_meetings": [
               {
