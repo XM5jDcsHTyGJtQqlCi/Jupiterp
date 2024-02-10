@@ -67296,7 +67296,10 @@
         "credits": {
           "Amount": 3
         },
-        "gen_eds": null,
+        "gen_eds": [
+          "DSNL",
+          "DSNS"
+        ],
         "description": "The nature and composition of matter, solutions, chemical reactions, equilibria, and electrochemistry, with applications to various fields of engineering.",
         "sections": [
           {
@@ -96992,8 +96995,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Erin Thomson",
-              "Beth Parent"
+              "Erin Thomson"
             ],
             "class_meetings": [
               {
@@ -121401,8 +121403,8 @@
                     ]
                   },
                   "location": [
-                    "ATL",
-                    "2352"
+                    "EGR",
+                    "1102"
                   ]
                 }
               }
@@ -147068,8 +147070,8 @@
                     ]
                   },
                   "location": [
-                    "KEY",
-                    "0102"
+                    "HBK",
+                    "0103"
                   ]
                 }
               }
@@ -164100,7 +164102,42 @@
               "Ray Sedwick"
             ],
             "class_meetings": [
-              "Unspecified"
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "Th",
+                    "start_time": [
+                      9,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      9,
+                      50,
+                      "Am"
+                    ]
+                  },
+                  "location": [
+                    "EGR",
+                    "3164"
+                  ]
+                }
+              },
+              {
+                "OnlineSync": {
+                  "days": "Th",
+                  "start_time": [
+                    10,
+                    0,
+                    "Am"
+                  ],
+                  "end_time": [
+                    10,
+                    50,
+                    "Am"
+                  ]
+                }
+              }
             ]
           },
           {
@@ -164303,7 +164340,48 @@
               "Ryan Sochol"
             ],
             "class_meetings": [
-              "Unspecified"
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "M",
+                    "start_time": [
+                      10,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      10,
+                      50,
+                      "Am"
+                    ]
+                  },
+                  "location": [
+                    "EGR",
+                    "2162"
+                  ]
+                }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "Tu",
+                    "start_time": [
+                      7,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      7,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "EGR",
+                    "3102"
+                  ]
+                }
+              }
             ]
           },
           {
@@ -173094,7 +173172,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Candace Turitto"
+              "Candace Turitto",
+              "Neil Lund"
             ],
             "class_meetings": [
               {
@@ -175097,6 +175176,7 @@
           {
             "sec_code": "PCA1",
             "instructors": [
+              "Richard Engstrom",
               "Candace Turitto"
             ],
             "class_meetings": [
@@ -201457,7 +201537,7 @@
           {
             "sec_code": "ESG1",
             "instructors": [
-              "Instructor: TBA"
+              "Faisal Quader"
             ],
             "class_meetings": [
               {
@@ -203401,7 +203481,7 @@
           {
             "sec_code": "IM01",
             "instructors": [
-              "Vanessa Frías-Martínez"
+              "Vanessa Frías Martínez"
             ],
             "class_meetings": [
               "OnlineAsync"
@@ -249524,8 +249604,8 @@
           {
             "sec_code": "0110",
             "instructors": [
-              "Hee-Jung Song",
-              "Margaret Slavin"
+              "Margaret Slavin",
+              "Hee-Jung Song"
             ],
             "class_meetings": [
               {
@@ -267543,7 +267623,7 @@
                   },
                   "location": [
                     "JMZ",
-                    "0125"
+                    "2207"
                   ]
                 }
               }
@@ -290706,12 +290786,12 @@
                 "OnlineSync": {
                   "days": "Tu",
                   "start_time": [
-                    12,
+                    11,
                     0,
-                    "Pm"
+                    "Am"
                   ],
                   "end_time": [
-                    1,
+                    12,
                     0,
                     "Pm"
                   ]
@@ -291742,6 +291822,7 @@
           {
             "sec_code": "0107",
             "instructors": [
+              "Patrick Crowley",
               "Eran Eads"
             ],
             "class_meetings": [
