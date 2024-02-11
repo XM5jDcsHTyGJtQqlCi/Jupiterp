@@ -21814,7 +21814,7 @@
           "DSNS",
           "SCIS"
         ],
-        "description": "How can we defend our planet against a possible asteroid impact? Collisions in Space will evaluate the threat of asteroid impacts with the Earth using knowledge of asteroid characteristics and orbits. The merits of possible defense plans will be discussed, as well as the budgetary and political concerns associated with implementing any such plan. Appropriate for non-science majors.",
+        "description": "Should we defend our planet against potential asteroid impacts? Collisions in Space will evaluate the threat of asteroid impacts with the Earth using knowledge of asteroid characteristics and orbits. The merits of possible defense plans will be discussed, as well as the budgetary and political concerns associated with implementing any such plan. Appropriate for non-science majors.",
         "sections": [
           {
             "sec_code": "0101",
@@ -112288,7 +112288,7 @@
       },
       {
         "code": "EDSP678C",
-        "name": "Seminar in Special Education; Professional Development, Supervision and Evaluation of     Instruction in Special Education",
+        "name": "Seminar in Special Education; Professional Development, Supervision and Evaluation of Instruction in Special Education",
         "credits": {
           "Amount": 3
         },
@@ -139050,7 +139050,7 @@
       },
       {
         "code": "ENGL378W",
-        "name": "Special Topics in English; Deep Time: Memory, Media, and Ecological Imagination in the  Americas",
+        "name": "Special Topics in English; Deep Time: Memory, Media, and Ecological Imagination in the Americas",
         "credits": {
           "Amount": 3
         },
@@ -150846,7 +150846,7 @@
       },
       {
         "code": "ENME808M",
-        "name": "Advanced Topics in Mechanical Engineering; De-Carbonization of Building Systems through Energy Audit,  Renewable Energy, and Electrification",
+        "name": "Advanced Topics in Mechanical Engineering; De-Carbonization of Building Systems through Energy Audit,Renewable Energy, and Electrification",
         "credits": {
           "Amount": 3
         },
@@ -157046,7 +157046,7 @@
       },
       {
         "code": "ENTS689F",
-        "name": "Special Topics in Telecommunications; .Fundamental of Wireless LANs",
+        "name": "Special Topics in Telecommunications; Fundamental of Wireless LANs",
         "credits": {
           "Amount": 3
         },
@@ -201363,7 +201363,7 @@
       },
       {
         "code": "INST408I",
-        "name": "Special Topics in Information Science; .                                                           Introduction to Cyber Intelligence",
+        "name": "Special Topics in Information Science; Introduction to Cyber Intelligence",
         "credits": {
           "Amount": 3
         },
@@ -277087,7 +277087,7 @@
           "Amount": 3
         },
         "gen_eds": null,
-        "description": "An introduction to the basic principles of real estate development: How real estate and communities get built and how value is created. The emphasis is on entrepreneurship  and an experiential   learning approach to the entrepreneurial real estate development process, principles, and practice.",
+        "description": "An introduction to the basic principles of real estate development: How real estate and communities get built and how value is created. The emphasis is on entrepreneurship and an experiential learning approach to the entrepreneurial real estate development process, principles, and practice.",
         "sections": [
           {
             "sec_code": "0101",
@@ -277156,7 +277156,7 @@
           "Amount": 3
         },
         "gen_eds": null,
-        "description": "Presents foundational knowledge about real property, contracts, administrative and constitutional law, and ethical principals and reasoning skills.",
+        "description": "Provides students with the chance to explore various legal topics related to real estate, including government regulation, rights of property owners, financing real estate purchases, protections for certain classes of people, elements of a real estate contract, title, insurance, taxation, rights of landlords and tenants, premises liability, urban planning, land use regulation, and environmental issues.",
         "sections": [
           {
             "sec_code": "0101",
@@ -280394,7 +280394,7 @@
         "gen_eds": [
           "DSHS"
         ],
-        "description": "The fundamental concepts and principles of sociology. Includes consideration of culture, patterns of social interaction, norms, values, social institutions, stratification, and social change.",
+        "description": "Introduces fundamental concepts and theories of sociology. Guided by C. Wright Mills' \"sociological imagination,\" the course promotes critical thinking; challenges conventional assumptions about culture politics, history, and psychology; and equips students with theoretical approaches and research methods to analyze various sociological topics, including family, work, education, religion, social movements, and issues related to class, gender, race, and ethnic inequalities.",
         "sections": [
           {
             "sec_code": "0101",
@@ -280569,7 +280569,7 @@
         "gen_eds": [
           "DSHS"
         ],
-        "description": "An examination of contemporary social problems through sociological perspectives; ways in which social problems are part of the organization of society; a detailed study of selected social problems including social conflict and social inequality.",
+        "description": "Embark on an exploration of contemporary social issues and unravel the intricate ways in which these challenges are woven into the fabric of society. Develop a comprehensive understanding of societal organization and partake in a detailed study of selected social problems, with a specific emphasis on issues like social conflict and inequality. This course provides an insightful journey into the nuanced interplay between societal structure and prevalent challenges, fostering a heightened awareness of the dynamics shaping our social landscape.",
         "sections": [
           {
             "sec_code": "0101",
@@ -280797,7 +280797,7 @@
         "gen_eds": [
           "DSSP"
         ],
-        "description": "The underlying logic, major strategies, specific techniques and skills of sociological research. Research design, measurement, data collection, sampling, field research experiments, surveys, index and scale construction, data analysis, interpretation and report writing.",
+        "description": "We will examine why social research is needed, explore some of the main quantitative and qualitative techniques to conduct sociological research, and discover how to understand and critically evaluate sociological research on pressing social problems. Students will also learn to use specialized software to analyze and interpret quantitative data in the computer lab.",
         "sections": [
           {
             "sec_code": "0101",
@@ -281003,7 +281003,7 @@
           "Amount": 3
         },
         "gen_eds": null,
-        "description": "Development of the science of sociology; historical backgrounds; recent theories of society. Required of all sociology majors.",
+        "description": "Examines major trends in the history and development of sociological thought, including theories of inequality, the self, institutions, and more. With each theorist students will learn what sociologists assume and focus on when studying societies.",
         "sections": [
           {
             "sec_code": "0101",
@@ -281159,7 +281159,7 @@
         "gen_eds": [
           "DSHS"
         ],
-        "description": "Theoretical perspectives and their applications. Socialization through the life course, the self-concept, attitudes, emotion, attribution, interpersonal relations, group processes, deviance, and social change.",
+        "description": "Why do people do that? Sitting at the nexus of sociology and psychology, this course surveys the various ways in which sociologists have answered this question. We investigate individuals-for example, how they develop and understand themselves in relation to others, how they choose to present themselves to the world, and how they form thoughts and opinions. And we study larger units of analyses, from small groups to the broader society. Topics covered include socialization, identity formation, social influence, group processes, how social processes shape individual behavior, and how human behavior shapes society.",
         "sections": [
           {
             "sec_code": "0101",
@@ -281202,7 +281202,7 @@
           "DSHS",
           "DVUP"
         ],
-        "description": "The dynamics of inequality: its social production, politics, future, and ideological bases. Utopian communities, efforts to eliminate inequality.",
+        "description": "A broad-based overview of inequality in contemporary U.S. society, focusing on measuring patterns and trends over time. A series of learning modules familiarizes students with how inequality unfolds in relation to social stratification processes along the lines of race, gender, education and social class, income and wealth, and health.",
         "sections": [
           {
             "sec_code": "0101",
@@ -294569,7 +294569,7 @@
           "DSHS",
           "SCIS"
         ],
-        "description": "While a movement toward educational alternatives was underway in the US prior to the Covid 19 pandemic, school shutdowns led to a tremendous increase in numbers of families seeking these alternatives. Some families who began homeschooling or unschooling during the pandemic are continuing, despite the reopening of schools. In this course, we explore distance learning, unschooling, homeschooling and other alternative forms of education for children through reviewing research, readings, and videos, and by conducting in person and zoom interviews with parents, teachers and students of each of these education approaches. We address questions such as, How can an understanding of unschooling, homeschooling, distance schooling and other alternative learning experiences help educators improve their practices? What effects might these various alternatives have on children, families, communities, and society? What new alternatives to education are people using, and what innovations might be next?",
+        "description": "Our current factory-model schools, where students are segregated by age, spend most of their day sitting still and keeping quiet, are increasingly difficult to justify in an age of collaboration and creativity. In this course, we compare learning in schools to how children learn out of schools. Families are increasingly turning to homeschooling and unschooling to provide their children with a different sort of childhood, one where children experience far more autonomy and respect. We explore various models of alternative forms of education for children through reviewing research, readings, and videos, and by conducting in-person and zoom interviews with parents, teachers and students of each of these education approaches. We address questions such as, How can an understanding of alternative learning experiences help us reimagine schools? What new alternatives to education are people using, and what innovations might be next, as we reimagine childhood for the next generation?",
         "sections": [
           {
             "sec_code": "0101",
@@ -295937,7 +295937,10 @@
         "code": "TLPL478B",
         "name": "Professional Seminar in Education; Professional Seminar in Education: Social Studies",
         "credits": {
-          "Amount": 2
+          "Range": [
+            2,
+            3
+          ]
         },
         "gen_eds": null,
         "description": "",
