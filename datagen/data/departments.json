@@ -105466,33 +105466,6 @@
                 }
               }
             ]
-          },
-          {
-            "sec_code": "PR01",
-            "instructors": [
-              "Joonkyu Choi"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "M",
-                    "start_time": [
-                      6,
-                      45,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      9,
-                      30,
-                      "Pm"
-                    ]
-                  },
-                  "location": null
-                }
-              },
-              "OnlineAsync"
-            ]
           }
         ]
       },
@@ -105755,44 +105728,6 @@
                   ]
                 }
               }
-            ]
-          }
-        ]
-      },
-      {
-        "code": "ECON687",
-        "name": "Economics Applications of R Programming",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "Builds on the data analysis and econometric skills learned in the Empirical analysis sequence of ECON 643, 644, and 645. The STATA skills acquired in that sequence, such as basic data manipulation and econometric estimation, will be extended to the R programming language. The fundamentals of more advanced scientific programming--objects, data structures, loops, functions, simulation, parallel computing--will be introduced with applications to economics and the social sciences. Additional emphasis is placed on good coding practices and tools for version control and collaboration such as Git and R Markdown.",
-        "sections": [
-          {
-            "sec_code": "PR01",
-            "instructors": [
-              "Christian Krestel"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "Th",
-                    "start_time": [
-                      6,
-                      45,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      9,
-                      30,
-                      "Pm"
-                    ]
-                  },
-                  "location": null
-                }
-              },
-              "OnlineAsync"
             ]
           }
         ]
@@ -113660,6 +113595,7 @@
           {
             "sec_code": "0101",
             "instructors": [
+              "Mary Bowden",
               "Daniel Grammer",
               "Jeremy Kuznetsov"
             ],
@@ -118813,7 +118749,7 @@
           {
             "sec_code": "PM01",
             "instructors": [
-              "John Johnson"
+              "Jocelyn Davis"
             ],
             "class_meetings": [
               "OnlineAsync"
@@ -143752,7 +143688,7 @@
                   },
                   "location": [
                     "TWS",
-                    "3134"
+                    "3136"
                   ]
                 }
               }
@@ -151162,8 +151098,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Anumeet Nepaul",
-              "Mikael Lindvall"
+              "Mikael Lindvall",
+              "Anumeet Nepaul"
             ],
             "class_meetings": [
               {
@@ -151192,8 +151128,8 @@
           {
             "sec_code": "SW01",
             "instructors": [
-              "Anumeet Nepaul",
-              "Mikael Lindvall"
+              "Mikael Lindvall",
+              "Anumeet Nepaul"
             ],
             "class_meetings": [
               "OnlineAsync"
@@ -157069,7 +157005,7 @@
                       "Pm"
                     ],
                     "end_time": [
-                      2,
+                      4,
                       45,
                       "Pm"
                     ]
@@ -203481,7 +203417,7 @@
           {
             "sec_code": "IM01",
             "instructors": [
-              "Vanessa Frías Martínez"
+              "Vanessa Frias Martinez"
             ],
             "class_meetings": [
               "OnlineAsync"
@@ -262866,7 +262802,7 @@
           "Amount": 2
         },
         "gen_eds": null,
-        "description": "Methods and rationale of experimental physics. Intended for physics majors and science and engineering students who desire a more rigorous approach. Experiments chosen from the areas of mechanics (from PHYS171), gas laws, and heats. Theory and applications of error analysis.",
+        "description": "A first course for physics majors and interested engineering students introducing the methods of experimental science. Students learn to identify various statistical data distributions, carry out rigorous uncertainty analysis, and test whether a given theoretical model adequately describes the observed phenomena. These concepts are applied to sophisticated physical systems that exhibit complex behavior and can yield remarkably precise and accurate results.  Experiments are chosen from the areas of mechanics and waves.",
         "sections": [
           {
             "sec_code": "0101",
