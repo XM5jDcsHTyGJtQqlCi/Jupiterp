@@ -33769,7 +33769,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Erin Saddler"
+              "Erin Saddler",
+              "Laura Labovich"
             ],
             "class_meetings": [
               {
@@ -33918,8 +33919,8 @@
           {
             "sec_code": "0601",
             "instructors": [
-              "Erin Saddler",
-              "Adam VanWagner"
+              "Adam VanWagner",
+              "Erin Saddler"
             ],
             "class_meetings": [
               {
@@ -34020,7 +34021,7 @@
             "sec_code": "FP03",
             "instructors": [
               "Erin Saddler",
-              "Courtney Bigger"
+              "Christopher Danna"
             ],
             "class_meetings": [
               {
@@ -53621,8 +53622,8 @@
           {
             "sec_code": "0501",
             "instructors": [
-              "David Hilton",
-              "Ariel Ramirez"
+              "Ariel Ramirez",
+              "David Hilton"
             ],
             "class_meetings": [
               {
@@ -62384,79 +62385,6 @@
                   "location": [
                     "BPS",
                     "1232"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "code": "CCJS225",
-        "name": "Responses to Violence",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": [
-          "DSHS",
-          "DSSP",
-          "SCIS"
-        ],
-        "description": "Conflict is unfortunately resolved through violence in a number of settings. It ranges from interpersonal to international in its scope. This course investigates the strengths and weakness of a number of resolutions to reducing violence over the course of history using both state centered and informal control.",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Brooklynn Hitchens"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "TuTh",
-                    "start_time": [
-                      11,
-                      0,
-                      "Am"
-                    ],
-                    "end_time": [
-                      12,
-                      15,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "ARC",
-                    "1105"
-                  ]
-                }
-              }
-            ]
-          },
-          {
-            "sec_code": "0401",
-            "instructors": [
-              "Brooklynn Hitchens"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "TuTh",
-                    "start_time": [
-                      12,
-                      30,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      1,
-                      45,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "TYD",
-                    "1101"
                   ]
                 }
               }
@@ -109691,7 +109619,7 @@
           {
             "sec_code": "0201",
             "instructors": [
-              "Victoria Alexander Terry"
+              "Victoria Terry"
             ],
             "class_meetings": [
               {
@@ -133067,7 +132995,7 @@
                   },
                   "location": [
                     "KEY",
-                    "0123"
+                    "0102"
                   ]
                 }
               }
@@ -179363,7 +179291,7 @@
                   },
                   "location": [
                     "SQH",
-                    "1125"
+                    "1123"
                   ]
                 }
               },
