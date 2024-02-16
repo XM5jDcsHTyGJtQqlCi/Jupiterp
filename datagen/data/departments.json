@@ -15160,6 +15160,7 @@
             "sec_code": "0101",
             "instructors": [
               "Steven Cicchetto",
+              "Desirae Martins",
               "Nathan Rabe"
             ],
             "class_meetings": [
@@ -109619,7 +109620,7 @@
           {
             "sec_code": "0201",
             "instructors": [
-              "Victoria Terry"
+              "Victoria Alexander Terry"
             ],
             "class_meetings": [
               {
@@ -147098,8 +147099,8 @@
                     ]
                   },
                   "location": [
-                    "ARC",
-                    "1105"
+                    "EGR",
+                    "1102"
                   ]
                 }
               }
@@ -167661,7 +167662,7 @@
           "DSNS",
           "SCIS"
         ],
-        "description": "Examination of evidence used to reconstruct critical events in the history of life by looking at case studies of significant evolutionary origins, transitions, and extinctions; addressing the role of paleontology in human society, including science education, conservation, and the media.",
+        "description": "What good is the fossil record? What relevance or insights might the remains of ancient living things have for our modern world? This course examines how the record of ancient life was made, and how we use diverse scientific techniques to reveal the information it contains. We will look at how the various inhabitants of our planet changed through time, and how different ecosystems such as reefs, forests, and grasslands were assembled. We will see how our own species came to be, and of our spread across the world from our ancestral home in Africa. We'll examine how the fossil record contains evidence of climate changes and extinction events far exceeding what we are currently experiencing, and how we can use these as warnings for our future. We'll address who are the owners and stakeholders in the evidence of the fossil world. Students will learn how to read and interpret the primary scientific literature, and how to present scientific information to others through various media.",
         "sections": [
           {
             "sec_code": "0101",
@@ -222485,6 +222486,35 @@
                 }
               }
             ]
+          },
+          {
+            "sec_code": "1201",
+            "instructors": [
+              "Debra Franklin"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "MTuWThF",
+                    "start_time": [
+                      12,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      12,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "PHY",
+                    "4222"
+                  ]
+                }
+              }
+            ]
           }
         ]
       },
@@ -222998,6 +223028,64 @@
                 }
               }
             ]
+          },
+          {
+            "sec_code": "1101",
+            "instructors": [
+              "Steven Sax"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "MTuWThF",
+                    "start_time": [
+                      10,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      10,
+                      50,
+                      "Am"
+                    ]
+                  },
+                  "location": [
+                    "MTH",
+                    "0402"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "sec_code": "1201",
+            "instructors": [
+              "Steven Sax"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "MTuWThF",
+                    "start_time": [
+                      12,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      12,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "MTH",
+                    "0402"
+                  ]
+                }
+              }
+            ]
           }
         ]
       },
@@ -223307,6 +223395,64 @@
                   "location": [
                     "PHY",
                     "4207"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "sec_code": "1101",
+            "instructors": [
+              "Ben Bezejouh"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "MTuWThF",
+                    "start_time": [
+                      10,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      10,
+                      50,
+                      "Am"
+                    ]
+                  },
+                  "location": [
+                    "ATL",
+                    "1109"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "sec_code": "1201",
+            "instructors": [
+              "Ben Bezejouh"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "MTuWThF",
+                    "start_time": [
+                      12,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      12,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "ATL",
+                    "1109"
                   ]
                 }
               }
@@ -265917,8 +266063,8 @@
                     ]
                   },
                   "location": [
-                    "KEY",
-                    "0103"
+                    "ESJ",
+                    "1309"
                   ]
                 }
               }
