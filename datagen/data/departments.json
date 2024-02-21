@@ -3952,7 +3952,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Asim Ali"
+              "Jamila Moore-Pewu"
             ],
             "class_meetings": [
               {
@@ -3995,7 +3995,7 @@
           {
             "sec_code": "0401",
             "instructors": [
-              "Instructor: TBA"
+              "Asim Ali"
             ],
             "class_meetings": [
               "Unspecified"
@@ -12411,8 +12411,8 @@
                     ]
                   },
                   "location": [
-                    "ASY",
-                    "3215"
+                    "ARC",
+                    "1123"
                   ]
                 }
               }
@@ -12886,8 +12886,8 @@
                     ]
                   },
                   "location": [
-                    "ASY",
-                    "3215"
+                    "ARC",
+                    "1123"
                   ]
                 }
               }
@@ -14495,7 +14495,10 @@
                       "Pm"
                     ]
                   },
-                  "location": null
+                  "location": [
+                    "PAC",
+                    "1809"
+                  ]
                 }
               }
             ]
@@ -17157,21 +17160,21 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "F",
+                    "days": "W",
                     "start_time": [
-                      9,
+                      12,
                       0,
-                      "Am"
+                      "Pm"
                     ],
                     "end_time": [
-                      9,
+                      12,
                       50,
-                      "Am"
+                      "Pm"
                     ]
                   },
                   "location": [
-                    "SQH",
-                    "2120"
+                    "ASY",
+                    "3211"
                   ]
                 }
               }
@@ -17207,21 +17210,21 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "F",
+                    "days": "W",
                     "start_time": [
-                      10,
+                      1,
                       0,
-                      "Am"
+                      "Pm"
                     ],
                     "end_time": [
-                      10,
+                      1,
                       50,
-                      "Am"
+                      "Pm"
                     ]
                   },
                   "location": [
-                    "SQH",
-                    "1103"
+                    "ASY",
+                    "3211"
                   ]
                 }
               }
@@ -22785,7 +22788,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Thaddeus Komacek"
+              "Douglas Hamilton"
             ],
             "class_meetings": [
               {
@@ -22919,20 +22922,17 @@
                   "classtime": {
                     "days": "MW",
                     "start_time": [
-                      11,
+                      2,
                       0,
-                      "Am"
+                      "Pm"
                     ],
                     "end_time": [
-                      12,
+                      3,
                       15,
                       "Pm"
                     ]
                   },
-                  "location": [
-                    "ATL",
-                    "1113"
-                  ]
+                  "location": null
                 }
               }
             ]
@@ -23137,7 +23137,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Instructor: TBA"
+              "Christopher Reynolds"
             ],
             "class_meetings": [
               {
@@ -23732,6 +23732,67 @@
                   "location": [
                     "CHM",
                     "1228"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "BCHM477",
+        "name": "Biomolecular Measurement and Data Analysis",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "Covers a range of classic and modern biochemical assays and techniques as well as introducing data science approaches to \"omics\" data. Upon successful completion of this course, students should have the necessary preparation and experience to collaborate productively with research scientists in industrial, clinical or academic contexts.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "MW",
+                    "start_time": [
+                      3,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      3,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "PLS",
+                    "1111"
+                  ]
+                }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "Th",
+                    "start_time": [
+                      2,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      4,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "ESJ",
+                    "1324"
                   ]
                 }
               }
@@ -35112,7 +35173,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "John Bono"
+              "Woei-jyh Lee"
             ],
             "class_meetings": [
               {
@@ -35262,7 +35323,7 @@
           {
             "sec_code": "0401",
             "instructors": [
-              "Woei-jyh Lee"
+              "John Bono"
             ],
             "class_meetings": [
               {
@@ -64440,6 +64501,46 @@
         ]
       },
       {
+        "code": "CHBE473",
+        "name": "Electrochemical Energy Engineering",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "The lecture will start from the basic electrochemical thermodynamics and kinetics, with emphasis on electrochemical techniques, fundamental principle and performance of batteries, and supercapacitors.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Paul Albertus"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "TuTh",
+                    "start_time": [
+                      3,
+                      30,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      4,
+                      45,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "PLS",
+                    "1140"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
         "code": "CHBE474",
         "name": "Biopharmaceutical Process Development and Manufacturing",
         "credits": {
@@ -64472,6 +64573,46 @@
                   "location": [
                     "EGR",
                     "3111"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "CHBE490",
+        "name": "Polymer Science",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "The elements of the polymer chemistry and industrial polymerization, polymer structures and physics, thermodynamics of polymer solutions, polymer processing methods, and engineering applications of polymers.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "MW",
+                    "start_time": [
+                      10,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      11,
+                      15,
+                      "Am"
+                    ]
+                  },
+                  "location": [
+                    "CHE",
+                    "2145"
                   ]
                 }
               }
@@ -64764,6 +64905,83 @@
                     "AJC",
                     "2119"
                   ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "CHBE673",
+        "name": "Electrochemical Energy Engineering",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "Basic electrochemical thermodynamics and kinetics, with emphasis on electrochemical techniques, fundamental principle and performance of batteries, and supercapacitors.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Paul Albertus"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "TuTh",
+                    "start_time": [
+                      3,
+                      30,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      4,
+                      45,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "PLS",
+                    "1140"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "CHBE690",
+        "name": "Polymer Reaction Engineering",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "Advanced topics in polymerization kinetics, reactor design and analysis; addition and step-growth polymerization; homogeneous and heterogeneous polymerization; photopolymerization; reactor dynamics; optimal operation and control of industrial polymerization reactors.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "MW",
+                    "start_time": [
+                      10,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      11,
+                      15,
+                      "Am"
+                    ]
+                  },
+                  "location": null
                 }
               }
             ]
@@ -67216,7 +67434,7 @@
           {
             "sec_code": "1121",
             "instructors": [
-              "Christiana Guest"
+              "Instructor: TBA"
             ],
             "class_meetings": [
               {
@@ -67245,7 +67463,7 @@
           {
             "sec_code": "1132",
             "instructors": [
-              "Christiana Guest"
+              "Instructor: TBA"
             ],
             "class_meetings": [
               {
@@ -67274,7 +67492,7 @@
           {
             "sec_code": "1133",
             "instructors": [
-              "Christiana Guest"
+              "Instructor: TBA"
             ],
             "class_meetings": [
               {
@@ -67303,7 +67521,7 @@
           {
             "sec_code": "1213",
             "instructors": [
-              "Christiana Guest"
+              "Instructor: TBA"
             ],
             "class_meetings": [
               {
@@ -67332,7 +67550,7 @@
           {
             "sec_code": "1231",
             "instructors": [
-              "Christiana Guest"
+              "Instructor: TBA"
             ],
             "class_meetings": [
               {
@@ -67361,7 +67579,7 @@
           {
             "sec_code": "1323",
             "instructors": [
-              "Christiana Guest"
+              "Instructor: TBA"
             ],
             "class_meetings": [
               {
@@ -67390,7 +67608,7 @@
           {
             "sec_code": "1421",
             "instructors": [
-              "Christiana Guest"
+              "Instructor: TBA"
             ],
             "class_meetings": [
               {
@@ -67419,7 +67637,7 @@
           {
             "sec_code": "1433",
             "instructors": [
-              "Christiana Guest"
+              "Instructor: TBA"
             ],
             "class_meetings": [
               {
@@ -67448,7 +67666,7 @@
           {
             "sec_code": "1521",
             "instructors": [
-              "Christiana Guest"
+              "Instructor: TBA"
             ],
             "class_meetings": [
               {
@@ -75762,6 +75980,46 @@
                   "location": [
                     "CHM",
                     "2201"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "CHEM480",
+        "name": "Principles of Physical Chemistry",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "Covers elementary thermodynamics, principles of kinetics and catalysis and selected topics in molecular quantum mechanics, spectroscopy and statistical mechanics. Topics will emphasize core subjects along with applications to biosciences, materials science, environmental science and related areas.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "MWF",
+                    "start_time": [
+                      1,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      1,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "PLS",
+                    "1162"
                   ]
                 }
               }
@@ -96847,7 +97105,7 @@
           {
             "sec_code": "0201",
             "instructors": [
-              "Kevin Clark"
+              "Instructor: TBA"
             ],
             "class_meetings": [
               {
@@ -96928,8 +97186,7 @@
           {
             "sec_code": "5501",
             "instructors": [
-              "Ama Law",
-              "Alvin Mayes"
+              "Instructor: TBA"
             ],
             "class_meetings": [
               {
@@ -97549,7 +97806,7 @@
           {
             "sec_code": "5501",
             "instructors": [
-              "Ama Law"
+              "Instructor: TBA"
             ],
             "class_meetings": [
               {
@@ -97877,7 +98134,7 @@
           {
             "sec_code": "5501",
             "instructors": [
-              "Kate Ladenheim"
+              "Instructor: TBA"
             ],
             "class_meetings": [
               {
@@ -97968,7 +98225,7 @@
           {
             "sec_code": "5501",
             "instructors": [
-              "Kendra Portier"
+              "Instructor: TBA"
             ],
             "class_meetings": [
               {
@@ -106241,7 +106498,7 @@
           {
             "sec_code": "0201",
             "instructors": [
-              "Instructor: TBA"
+              "Gavkhar Abdurokhmonova"
             ],
             "class_meetings": [
               {
@@ -106270,7 +106527,7 @@
           {
             "sec_code": "0301",
             "instructors": [
-              "Instructor: TBA"
+              "Teresa Garcia"
             ],
             "class_meetings": [
               {
@@ -106412,7 +106669,7 @@
           {
             "sec_code": "0201",
             "instructors": [
-              "Instructor: TBA"
+              "Margaret Logan"
             ],
             "class_meetings": [
               {
@@ -106525,7 +106782,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Instructor: TBA"
+              "Lisa Davis"
             ],
             "class_meetings": [
               {
@@ -106575,7 +106832,7 @@
           {
             "sec_code": "0102",
             "instructors": [
-              "Instructor: TBA"
+              "Lisa Davis"
             ],
             "class_meetings": [
               {
@@ -106622,7 +106879,7 @@
           {
             "sec_code": "0103",
             "instructors": [
-              "Instructor: TBA"
+              "Lisa Davis"
             ],
             "class_meetings": [
               {
@@ -106669,7 +106926,7 @@
           {
             "sec_code": "0104",
             "instructors": [
-              "Instructor: TBA"
+              "Lisa Davis"
             ],
             "class_meetings": [
               {
@@ -106885,7 +107142,7 @@
           {
             "sec_code": "0201",
             "instructors": [
-              "Instructor: TBA"
+              "Alina Maki"
             ],
             "class_meetings": [
               {
@@ -107007,7 +107264,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Rachel Ghosh"
+              "Instructor: TBA"
             ],
             "class_meetings": [
               {
@@ -107036,7 +107293,7 @@
           {
             "sec_code": "0201",
             "instructors": [
-              "Rachel Ghosh"
+              "Instructor: TBA"
             ],
             "class_meetings": [
               {
@@ -107393,7 +107650,7 @@
           {
             "sec_code": "0201",
             "instructors": [
-              "Instructor: TBA"
+              "Michaela Brooks"
             ],
             "class_meetings": [
               {
@@ -107635,7 +107892,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Instructor: TBA"
+              "Geetha Ramani"
             ],
             "class_meetings": [
               {
@@ -107704,7 +107961,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Instructor: TBA"
+              "John Robertson"
             ],
             "class_meetings": [
               {
@@ -107784,7 +108041,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Daphne Williams"
+              "Instructor: TBA"
             ],
             "class_meetings": [
               {
@@ -108368,7 +108625,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Instructor: TBA"
+              "Richard Prather"
             ],
             "class_meetings": [
               {
@@ -109307,7 +109564,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Gregory Hancock"
+              "Jeffrey Harring"
             ],
             "class_meetings": [
               {
@@ -137251,6 +137508,46 @@
         ]
       },
       {
+        "code": "ENGL368N",
+        "name": "Special Topics in African American, African, and African Diaspora Literatures; Race, Health and Narrative",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "GerShun Avilez"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "TuTh",
+                    "start_time": [
+                      9,
+                      30,
+                      "Am"
+                    ],
+                    "end_time": [
+                      10,
+                      45,
+                      "Am"
+                    ]
+                  },
+                  "location": [
+                    "TWS",
+                    "1105"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
         "code": "ENGL368O",
         "name": "Special Topics in African American, African, and African Diaspora Literatures; Black Existentialism",
         "credits": {
@@ -137445,46 +137742,6 @@
                   "location": [
                     "TWS",
                     "0214"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "code": "ENGL379F",
-        "name": "Special Topics in Literature; Race, Health and Narrative",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "GerShun Avilez"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "TuTh",
-                    "start_time": [
-                      9,
-                      30,
-                      "Am"
-                    ],
-                    "end_time": [
-                      10,
-                      45,
-                      "Am"
-                    ]
-                  },
-                  "location": [
-                    "TWS",
-                    "1105"
                   ]
                 }
               }
@@ -142434,21 +142691,21 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "TuTh",
+                    "days": "Th",
                     "start_time": [
-                      2,
-                      0,
+                      6,
+                      30,
                       "Pm"
                     ],
                     "end_time": [
-                      3,
-                      15,
+                      9,
+                      0,
                       "Pm"
                     ]
                   },
                   "location": [
-                    "HBK",
-                    "1112"
+                    "TWS",
+                    "3132"
                   ]
                 }
               }
@@ -143819,46 +144076,6 @@
         ]
       },
       {
-        "code": "ENMA436",
-        "name": "Introduction to Quantum Materials and Devices",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "Quantum materials and devices are an emerging field in materials engineering and physics which offer new approaches to electronics and photonics. This course serves as an introduction to quantum materials and their applications in quantum technologies. It will teach concepts needed to understand the quantum mechanical properties of materials and connect their fundamental properties to quantum device applications. Topics will include low-dimensional materials, strongly correlated electron systems, topology in solids, and light-matter interactions",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "You Zhou"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "TuTh",
-                    "start_time": [
-                      2,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      3,
-                      15,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "CHE",
-                    "2145"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
         "code": "ENMA437",
         "name": "Machine Learning for Materials Science",
         "credits": {
@@ -144374,46 +144591,6 @@
                   "location": [
                     "CHE",
                     "2116"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "code": "ENMA636",
-        "name": "Introduction to Quantum Materials and Devices",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "Quantum materials and devices are an emerging field in materials engineering and physics which offer new approaches to electronics and photonics. This course serves as an introduction to quantum materials and their applications in quantum technologies. It will teach concepts needed to understand the quantum mechanical properties of materials and connect their fundamental properties to quantum device applications. Topics will include low-dimensional materials, strongly correlated electron systems, topology in solids, and light-matter interactions.",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "You Zhou"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "TuTh",
-                    "start_time": [
-                      2,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      3,
-                      15,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "CHE",
-                    "2145"
                   ]
                 }
               }
@@ -159578,7 +159755,6 @@
               "Manouchehr Mokhtari"
             ],
             "class_meetings": [
-              "OnlineAsync",
               "OnlineAsync"
             ]
           }
@@ -167928,7 +168104,7 @@
           {
             "sec_code": "0201",
             "instructors": [
-              "John Scott"
+              "Instructor: TBA"
             ],
             "class_meetings": [
               {
@@ -172316,7 +172492,7 @@
           "Amount": 3
         },
         "gen_eds": null,
-        "description": "",
+        "description": "Cross-listed with IRSL329C. Credit only granted for ISRL329C or GVPT368D.<br><br> This course will address the main issues in Israeli politics and society by focusing on the role of Zionism in the Jewish state, the institutional foundations of Israeli democracy, the main political parties and blocs and their different ideological principles and visions, as well as the main social groups, movements, and institutions that comprise Israeli civil society.",
         "sections": [
           {
             "sec_code": "0101",
@@ -172390,7 +172566,7 @@
           "Amount": 3
         },
         "gen_eds": null,
-        "description": "Cross-listed with ISRL349D and HIST328F. Credit only granted for ISRL349D, HIST328F, or GVPT368I.",
+        "description": "Cross-listed with ISRL349D and HIST328F. Credit only granted for ISRL349D, HIST328F, or GVPT368I.<br><br> Israel has been moving towards the political Right during the last 30 years, as became obvious in its last election in November 2022. This course explores the history of that movement, beginning before Israel became a state, but focusing primarily on 1967 to the present. No previous knowledge of Israeli history required. Contact the instructor for more information.",
         "sections": [
           {
             "sec_code": "0101",
@@ -172623,7 +172799,7 @@
                   },
                   "location": [
                     "TYD",
-                    "0101"
+                    "1108"
                   ]
                 }
               }
@@ -172698,7 +172874,7 @@
           "Amount": 3
         },
         "gen_eds": null,
-        "description": "",
+        "description": "Restriction: Must be in Government &amp; Politics program or Government &amp; Politics: International Relations program.<br><br> Southeast Asia, home to three major religious cultures and various regime types, is one of the most politically and socially diverse regions of the world. While the region is unique for its diversity, its states face challenges that are common in other parts of the world including globalization; adjusting to the new geopolitical landscape of rising global powers; and external pressure to improve the standards of human rights, the environment and democracy. Given this dynamic political context, this course is designed to give students a greater understanding of the problems and prospects of the region, as well as the ability to assess its efforts to adapt to the changing regional and international environment.",
         "sections": [
           {
             "sec_code": "0101",
@@ -173083,7 +173259,7 @@
                   },
                   "location": [
                     "TYD",
-                    "1108"
+                    "0101"
                   ]
                 }
               }
@@ -173419,7 +173595,7 @@
           "Amount": 3
         },
         "gen_eds": null,
-        "description": "",
+        "description": "Prerequisite: GVPT280 or GVPT282. Restriction: Must be in Government &amp; Politics program or Government &amp; Politics: International Relations program.<br><br> This course examines revolution as a means of political and social change. In the first part of the course, we will examine competing theories about the causes, processes, actors and outcomes of revolution. In the second part of the course, we will apply these theories and approaches to case studies of contemporary revolutions from the 19th century to thepresent.",
         "sections": [
           {
             "sec_code": "0101",
@@ -173619,7 +173795,7 @@
           "Amount": 3
         },
         "gen_eds": null,
-        "description": "",
+        "description": "Prerequisite: GVPT170 Restriction: Must be in Government &amp; Politics program or Government &amp; Politics: International Relations program.<br><br> This class will explore American Presidential elections. While noting the current campaign unfolding around us, we are interested in the process, not just the events of 2024. We examine the institutions that structure candidates' and voters' behavior and how they have developed historically. We also look at American Presidential elections in comparative perspective, noting electoral arrangements in other countries.",
         "sections": [
           {
             "sec_code": "0101",
@@ -173659,7 +173835,7 @@
           "Amount": 3
         },
         "gen_eds": null,
-        "description": "",
+        "description": "Prerequisite: GVPT170 Restriction: Must be in Government &amp; Politics program or Government &amp; Politics: International Relations program.<br><br> This class will explore American Presidential elections. While noting the current campaign unfolding around us, we are interested in the process, not just the events of 2024. We examine the institutions that structure candidates' and voters' behavior and how they have developed historically. We also look at American Presidential elections in comparative perspective, noting electoral arrangements in other countries.",
         "sections": [
           {
             "sec_code": "0101",
@@ -175533,7 +175709,7 @@
                   "classtime": {
                     "days": "Th",
                     "start_time": [
-                      2,
+                      4,
                       0,
                       "Pm"
                     ],
@@ -184411,7 +184587,7 @@
           "Amount": 3
         },
         "gen_eds": null,
-        "description": "Cross-listed with ISRL349D and GVPT368I. Credit only granted for ISRL349D, HIST328F, or GVPT368I.",
+        "description": "Cross-listed with ISRL349D and GVPT368I. Credit only granted for ISRL349D, HIST328F, or GVPT368I.<br><br> Israel has been moving towards the political Right during the last 30 years, as became obvious in its last election in November 2022. This course explores the history of that movement, beginning before Israel became a state, but focusing primarily on 1967 to the present. No previous knowledge of Israeli history required. Contact the instructor for more information.",
         "sections": [
           {
             "sec_code": "0101",
@@ -184645,6 +184821,46 @@
         ]
       },
       {
+        "code": "HIST329I",
+        "name": "Special Topics in History; Colonial America and the Caribbean, 1492-1804",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "MW",
+                    "start_time": [
+                      3,
+                      30,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      4,
+                      45,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "KEY",
+                    "0126"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
         "code": "HIST329O",
         "name": "Special Topics in History; Ideologies, Parties, and Social Movements in the Modern Middle East",
         "credits": {
@@ -184830,9 +185046,9 @@
                       "Am"
                     ],
                     "end_time": [
-                      11,
-                      50,
-                      "Am"
+                      12,
+                      15,
+                      "Pm"
                     ]
                   },
                   "location": [
@@ -199846,19 +200062,19 @@
                   "classtime": {
                     "days": "MWF",
                     "start_time": [
-                      1,
+                      10,
                       0,
-                      "Pm"
+                      "Am"
                     ],
                     "end_time": [
-                      1,
+                      10,
                       50,
-                      "Pm"
+                      "Am"
                     ]
                   },
                   "location": [
                     "CCC",
-                    "1100"
+                    "1205"
                   ]
                 }
               }
@@ -205830,26 +206046,7 @@
         },
         "gen_eds": null,
         "description": "",
-        "sections": [
-          {
-            "sec_code": "0110",
-            "instructors": [
-              "Instructor: TBA"
-            ],
-            "class_meetings": [
-              "OnlineAsync"
-            ]
-          },
-          {
-            "sec_code": "0247",
-            "instructors": [
-              "Instructor: TBA"
-            ],
-            "class_meetings": [
-              "Unspecified"
-            ]
-          }
-        ]
+        "sections": null
       },
       {
         "code": "INST811",
@@ -205896,35 +206093,7 @@
         },
         "gen_eds": null,
         "description": "",
-        "sections": [
-          {
-            "sec_code": "0131",
-            "instructors": [
-              "Instructor: TBA"
-            ],
-            "class_meetings": [
-              "Unspecified"
-            ]
-          },
-          {
-            "sec_code": "0150",
-            "instructors": [
-              "Instructor: TBA"
-            ],
-            "class_meetings": [
-              "Unspecified"
-            ]
-          },
-          {
-            "sec_code": "0166",
-            "instructors": [
-              "Instructor: TBA"
-            ],
-            "class_meetings": [
-              "Unspecified"
-            ]
-          }
-        ]
+        "sections": null
       },
       {
         "code": "INST828",
@@ -206184,7 +206353,7 @@
           "Amount": 3
         },
         "gen_eds": null,
-        "description": "This course will address the main issues in Israeli politics and society by focusing on the role of Zionism in the Jewish state, the institutional foundations of Israeli democracy, the main political parties and blocs and their different ideological principles and visions, as well as the main social groups, movements, and institutions that comprise Israeli civil society.",
+        "description": "Cross-listed with GVPT368D. Credit only granted for ISRL329C or GVPT368D.<br><br> This course will address the main issues in Israeli politics and society by focusing on the role of Zionism in the Jewish state, the institutional foundations of Israeli democracy, the main political parties and blocs and their different ideological principles and visions, as well as the main social groups, movements, and institutions that comprise Israeli civil society.",
         "sections": [
           {
             "sec_code": "0101",
@@ -206266,7 +206435,7 @@
           "Amount": 3
         },
         "gen_eds": null,
-        "description": "Cross-listed with HIST328F and GVPT368I. Credit only granted for ISRL349D, HIST328F, or GVPT368I.",
+        "description": "Cross-listed with HIST328F and GVPT368I. Credit only granted for ISRL349D, HIST328F, or GVPT368I.<br><br> Israel has been moving towards the political Right during the last 30 years, as became obvious in its last election in November 2022. This course explores the history of that movement, beginning before Israel became a state, but focusing primarily on 1967 to the present. No previous knowledge of Israeli history required. Contact the instructor for more information.",
         "sections": [
           {
             "sec_code": "0101",
@@ -221332,8 +221501,8 @@
                     ]
                   },
                   "location": [
-                    "JMZ",
-                    "1226"
+                    "MMH",
+                    "1218"
                   ]
                 }
               }
@@ -226517,7 +226686,7 @@
           {
             "sec_code": "0411",
             "instructors": [
-              "Peter Dillery"
+              "Instructor: TBA"
             ],
             "class_meetings": [
               {
@@ -226567,7 +226736,7 @@
           {
             "sec_code": "0421",
             "instructors": [
-              "Peter Dillery"
+              "Instructor: TBA"
             ],
             "class_meetings": [
               {
@@ -226617,7 +226786,7 @@
           {
             "sec_code": "0431",
             "instructors": [
-              "Peter Dillery"
+              "Instructor: TBA"
             ],
             "class_meetings": [
               {
@@ -226667,7 +226836,7 @@
           {
             "sec_code": "0441",
             "instructors": [
-              "Peter Dillery"
+              "Instructor: TBA"
             ],
             "class_meetings": [
               {
@@ -227171,27 +227340,27 @@
           {
             "sec_code": "0211",
             "instructors": [
-              "Instructor: TBA"
+              "Kendall Williams"
             ],
             "class_meetings": [
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "TuTh",
+                    "days": "MWF",
                     "start_time": [
-                      2,
+                      10,
                       0,
-                      "Pm"
+                      "Am"
                     ],
                     "end_time": [
-                      3,
-                      15,
-                      "Pm"
+                      10,
+                      50,
+                      "Am"
                     ]
                   },
                   "location": [
-                    "ARM",
-                    "0135"
+                    "SHM",
+                    "2102"
                   ]
                 }
               },
@@ -227221,27 +227390,27 @@
           {
             "sec_code": "0221",
             "instructors": [
-              "Instructor: TBA"
+              "Kendall Williams"
             ],
             "class_meetings": [
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "TuTh",
+                    "days": "MWF",
                     "start_time": [
-                      2,
+                      10,
                       0,
-                      "Pm"
+                      "Am"
                     ],
                     "end_time": [
-                      3,
-                      15,
-                      "Pm"
+                      10,
+                      50,
+                      "Am"
                     ]
                   },
                   "location": [
-                    "ARM",
-                    "0135"
+                    "SHM",
+                    "2102"
                   ]
                 }
               },
@@ -227271,27 +227440,27 @@
           {
             "sec_code": "0231",
             "instructors": [
-              "Instructor: TBA"
+              "Kendall Williams"
             ],
             "class_meetings": [
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "TuTh",
+                    "days": "MWF",
                     "start_time": [
-                      2,
+                      10,
                       0,
-                      "Pm"
+                      "Am"
                     ],
                     "end_time": [
-                      3,
-                      15,
-                      "Pm"
+                      10,
+                      50,
+                      "Am"
                     ]
                   },
                   "location": [
-                    "ARM",
-                    "0135"
+                    "SHM",
+                    "2102"
                   ]
                 }
               },
@@ -227332,7 +227501,7 @@
           {
             "sec_code": "0111",
             "instructors": [
-              "Instructor: TBA"
+              "Abror Pirnapasov"
             ],
             "class_meetings": [
               {
@@ -227382,7 +227551,7 @@
           {
             "sec_code": "0121",
             "instructors": [
-              "Instructor: TBA"
+              "Abror Pirnapasov"
             ],
             "class_meetings": [
               {
@@ -227432,7 +227601,7 @@
           {
             "sec_code": "0131",
             "instructors": [
-              "Instructor: TBA"
+              "Abror Pirnapasov"
             ],
             "class_meetings": [
               {
@@ -227482,7 +227651,7 @@
           {
             "sec_code": "0141",
             "instructors": [
-              "Instructor: TBA"
+              "Abror Pirnapasov"
             ],
             "class_meetings": [
               {
@@ -228046,7 +228215,7 @@
           {
             "sec_code": "0311",
             "instructors": [
-              "James Conway"
+              "Dong Quan Nguyen"
             ],
             "class_meetings": [
               {
@@ -228096,7 +228265,7 @@
           {
             "sec_code": "0313",
             "instructors": [
-              "James Conway"
+              "Dong Quan Nguyen"
             ],
             "class_meetings": [
               {
@@ -228146,7 +228315,7 @@
           {
             "sec_code": "0321",
             "instructors": [
-              "James Conway"
+              "Dong Quan Nguyen"
             ],
             "class_meetings": [
               {
@@ -228196,7 +228365,7 @@
           {
             "sec_code": "0323",
             "instructors": [
-              "James Conway"
+              "Dong Quan Nguyen"
             ],
             "class_meetings": [
               {
@@ -228246,7 +228415,7 @@
           {
             "sec_code": "0331",
             "instructors": [
-              "James Conway"
+              "Dong Quan Nguyen"
             ],
             "class_meetings": [
               {
@@ -229360,7 +229529,7 @@
           {
             "sec_code": "0201",
             "instructors": [
-              "Kendall Williams"
+              "Instructor: TBA"
             ],
             "class_meetings": [
               {
@@ -230369,7 +230538,7 @@
           {
             "sec_code": "0201",
             "instructors": [
-              "Instructor: TBA"
+              "Peter Dillery"
             ],
             "class_meetings": [
               {
@@ -231839,7 +232008,7 @@
           {
             "sec_code": "0311",
             "instructors": [
-              "Instructor: TBA"
+              "James Conway"
             ],
             "class_meetings": [
               {
@@ -231889,7 +232058,7 @@
           {
             "sec_code": "0321",
             "instructors": [
-              "Instructor: TBA"
+              "James Conway"
             ],
             "class_meetings": [
               {
@@ -231939,7 +232108,7 @@
           {
             "sec_code": "0331",
             "instructors": [
-              "Instructor: TBA"
+              "James Conway"
             ],
             "class_meetings": [
               {
@@ -231989,7 +232158,7 @@
           {
             "sec_code": "0341",
             "instructors": [
-              "Instructor: TBA"
+              "James Conway"
             ],
             "class_meetings": [
               {
@@ -238039,46 +238208,6 @@
             ],
             "class_meetings": [
               "Unspecified"
-            ]
-          }
-        ]
-      },
-      {
-        "code": "MITH498C",
-        "name": "Special Topics in Applied Digital Humanities; Digital Narratives: Representation and Resistance",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "Cross-listed with THET408C. Credit only granted for THET408C or MITH498C.",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Van Tran Nguyen"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "TuTh",
-                    "start_time": [
-                      11,
-                      0,
-                      "Am"
-                    ],
-                    "end_time": [
-                      12,
-                      15,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "ARC",
-                    "1125"
-                  ]
-                }
-              }
             ]
           }
         ]
@@ -269303,6 +269432,70 @@
         ]
       },
       {
+        "code": "PLSC115",
+        "name": "How Safe is Your Salad? The Microbiological Safety of Fresh produce",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": [
+          "DSNS",
+          "SCIS"
+        ],
+        "description": "As food is produced in larger quantities and made to travel longer distances, keeping our food safe in this day and age is an ever growing challenge. This course will focus on the question of what it takes to grow and maintain safe fruits and vegetables, as food travels along the path from the farm to your fork. Food safety of fresh produce will be discussed from the public health, agricultural, economical and policy perspectives.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Shirley Micallef"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "Tu",
+                    "start_time": [
+                      11,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      12,
+                      15,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "PLS",
+                    "1130"
+                  ]
+                }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "Th",
+                    "start_time": [
+                      11,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      12,
+                      15,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "PLS",
+                    "1153"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
         "code": "PLSC201",
         "name": "Plant Structure and Function",
         "credits": {
@@ -272401,46 +272594,6 @@
         ]
       },
       {
-        "code": "PSYC210",
-        "name": "Personality and Temperament: Developmental Origins, Brain Bases, and Clinical Implications",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "What is known about what makes each of us unique? How do these differences contribute to enduring differences in health &amp; wealth? We will review recent research in humans and non-humans aimed at understanding the psychological &amp; biological mechanisms underlying stable individual differences in personality. We will discuss the phylogenetic and ontogenetic origins of temperament, measurement issues, fundamental dimensions of personality across the lifespan, neurobiological substrates of temperament/personality, mechanisms contributing to stability and change, implications for psychopathology, &amp; broader implications for public/macroeconomic policy.",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Instructor: TBA"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "TuTh",
-                    "start_time": [
-                      11,
-                      0,
-                      "Am"
-                    ],
-                    "end_time": [
-                      12,
-                      15,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "ATL",
-                    "1113"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
         "code": "PSYC221",
         "name": "Social Psychology",
         "credits": {
@@ -274064,19 +274217,19 @@
                   "classtime": {
                     "days": "TuTh",
                     "start_time": [
-                      8,
+                      2,
                       0,
-                      "Am"
+                      "Pm"
                     ],
                     "end_time": [
-                      9,
+                      3,
                       15,
-                      "Am"
+                      "Pm"
                     ]
                   },
                   "location": [
-                    "ATL",
-                    "2324"
+                    "SHM",
+                    "2102"
                   ]
                 }
               }
@@ -274094,7 +274247,38 @@
           "DSHS"
         ],
         "description": "What are the psychological implications of racism, sexism, homophobia and other structures of inequality in the United States? How do socio-cultural privilege and oppression influence individual and group thoughts, feelings, and behaviors? This course will take a current events focus to understanding multicultural and social justice issues in psychology with an emphasis on self-reflection, mental health, cross-cultural communication, and strategies for social change.",
-        "sections": null
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Monica Kearney"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "MW",
+                    "start_time": [
+                      10,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      10,
+                      50,
+                      "Am"
+                    ]
+                  },
+                  "location": [
+                    "BPS",
+                    "1250"
+                  ]
+                }
+              },
+              "OnlineAsync"
+            ]
+          }
+        ]
       },
       {
         "code": "PSYC355",
@@ -278712,6 +278896,46 @@
                   "location": [
                     "KEY",
                     "0103"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "RELS341",
+        "name": "Europe in the High Middle Ages: 1000-1500",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "Medieval civilization in the 11th through 15th centuries. Emphasis on cultural and political developments of the high Middle Ages with study of the principal sources of medieval thought and learning, art and architecture, and political theory prior to the Renaissance.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Janna Bianchini"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "MW",
+                    "start_time": [
+                      2,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      3,
+                      15,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "JMZ",
+                    "0122"
                   ]
                 }
               }
@@ -284201,46 +284425,6 @@
                   "location": [
                     "JMZ",
                     "2123"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "code": "SPAN478P",
-        "name": "Special Topics in United States Latino Cultures; Critical Language Pedagogy for Social Justice",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Jose Magro"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "W",
-                    "start_time": [
-                      5,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      7,
-                      30,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "JMZ",
-                    "2207"
                   ]
                 }
               }
@@ -290365,64 +290549,6 @@
         "description": "",
         "sections": [
           {
-            "sec_code": "0102",
-            "instructors": [
-              "Instructor: TBA"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "TuTh",
-                    "start_time": [
-                      12,
-                      30,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      1,
-                      45,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "PAC",
-                    "1809"
-                  ]
-                }
-              }
-            ]
-          },
-          {
-            "sec_code": "0104",
-            "instructors": [
-              "Instructor: TBA"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "TuTh",
-                    "start_time": [
-                      12,
-                      30,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      1,
-                      45,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "PAC",
-                    "1809"
-                  ]
-                }
-              }
-            ]
-          },
-          {
             "sec_code": "0105",
             "instructors": [
               "Instructor: TBA"
@@ -291145,12 +291271,12 @@
                     "days": "MW",
                     "start_time": [
                       3,
-                      0,
+                      30,
                       "Pm"
                     ],
                     "end_time": [
-                      4,
-                      50,
+                      5,
+                      20,
                       "Pm"
                     ]
                   },
@@ -291718,6 +291844,41 @@
         ]
       },
       {
+        "code": "THET328O",
+        "name": "Special Topics in Intermediate Theatre and Performance; Movement for the Actor",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "Students must pay a $25 lab fee.<br><br> Students in this course will develop and refine their movement skills specifically for stage performance. Through a study of Viewpoints, Mask Work, Animal Work, Clown, Mime, and Laban Techniques students develop methods of artistic expression using their whole body. Students will also discover new connections to dialogue through movement and improve the condition of their instrument (body).",
+        "sections": [
+          {
+            "sec_code": "5501",
+            "instructors": [
+              "Robert Smith"
+            ],
+            "class_meetings": [
+              {
+                "OnlineSync": {
+                  "days": "MW",
+                  "start_time": [
+                    1,
+                    30,
+                    "Pm"
+                  ],
+                  "end_time": [
+                    3,
+                    20,
+                    "Pm"
+                  ]
+                }
+              },
+              "Unspecified"
+            ]
+          }
+        ]
+      },
+      {
         "code": "THET330",
         "name": "Play Directing I",
         "credits": {
@@ -291794,47 +291955,6 @@
                   ]
                 }
               }
-            ]
-          }
-        ]
-      },
-      {
-        "code": "THET351",
-        "name": "Musical Theatre I",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "An introduction for students interested in developing their skills with musical theatre, specifically the work of the actor interpreting songs and text in musicals. With a primary focus on American Musical Theatre repertoire, students will prepare and present various solo, duet, and group numbers.",
-        "sections": [
-          {
-            "sec_code": "5501",
-            "instructors": [
-              "Instructor: TBA"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "Tu",
-                    "start_time": [
-                      9,
-                      0,
-                      "Am"
-                    ],
-                    "end_time": [
-                      11,
-                      50,
-                      "Am"
-                    ]
-                  },
-                  "location": [
-                    "PAC",
-                    "2740"
-                  ]
-                }
-              },
-              "OnlineAsync"
             ]
           }
         ]
@@ -292409,46 +292529,6 @@
         ]
       },
       {
-        "code": "THET408C",
-        "name": "Seminar: Theory and Performance Studies; Digital Narratives: Representation and Resistance",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "Cross-listed with MITH498C. Credit only granted for THET408C or MITH498C.",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Van Tran Nguyen"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "TuTh",
-                    "start_time": [
-                      11,
-                      0,
-                      "Am"
-                    ],
-                    "end_time": [
-                      12,
-                      15,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "ARC",
-                    "1125"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
         "code": "THET408E",
         "name": "Seminar: Theory and Performance Studies; Technology &amp; Performance in Global Asias",
         "credits": {
@@ -292730,8 +292810,8 @@
         ]
       },
       {
-        "code": "THET489C",
-        "name": "Special Topics in Theatre History from 1800 to Present; Shakespeare's Comedies and Romances",
+        "code": "THET489L",
+        "name": "Special Topics in Theatre History from 1800 to Present; LGBTQ Theatre",
         "credits": {
           "Amount": 3
         },
@@ -292741,7 +292821,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Instructor: TBA"
+              "Carla Della Gatta"
             ],
             "class_meetings": [
               {
@@ -292749,19 +292829,19 @@
                   "classtime": {
                     "days": "TuTh",
                     "start_time": [
-                      2,
+                      11,
                       0,
-                      "Pm"
+                      "Am"
                     ],
                     "end_time": [
-                      3,
+                      12,
                       15,
                       "Pm"
                     ]
                   },
                   "location": [
-                    "PAC",
-                    "1815"
+                    "ARC",
+                    "1123"
                   ]
                 }
               }
@@ -292784,7 +292864,7 @@
       },
       {
         "code": "THET499B",
-        "name": "Independent Study; Figure Drawing",
+        "name": "Independent Study; Figure Drawing for Theatre Design",
         "credits": {
           "Amount": 3
         },
@@ -292840,15 +292920,15 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "W",
+                    "days": "TuTh",
                     "start_time": [
-                      4,
+                      2,
                       0,
                       "Pm"
                     ],
                     "end_time": [
-                      6,
-                      30,
+                      3,
+                      15,
                       "Pm"
                     ]
                   },
@@ -292972,10 +293052,7 @@
                       "Am"
                     ]
                   },
-                  "location": [
-                    "PAC",
-                    "3736"
-                  ]
+                  "location": null
                 }
               },
               "OnlineAsync"
@@ -293161,86 +293238,6 @@
         "sections": null
       },
       {
-        "code": "THET669B",
-        "name": "Independent Study; Studio Art for Scenic Designers",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "Students mus pa a $25 lab fee.",
-        "sections": [
-          {
-            "sec_code": "5501",
-            "instructors": [
-              "Misha Kachman"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "W",
-                    "start_time": [
-                      9,
-                      0,
-                      "Am"
-                    ],
-                    "end_time": [
-                      11,
-                      50,
-                      "Am"
-                    ]
-                  },
-                  "location": [
-                    "PAC",
-                    "2733"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "code": "THET669F",
-        "name": "Independent Study; Figure Drawing",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "",
-        "sections": [
-          {
-            "sec_code": "5501",
-            "instructors": [
-              "Susan O'Neill"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "F",
-                    "start_time": [
-                      9,
-                      0,
-                      "Am"
-                    ],
-                    "end_time": [
-                      11,
-                      50,
-                      "Am"
-                    ]
-                  },
-                  "location": [
-                    "PAC",
-                    "3736"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
         "code": "THET669I",
         "name": "Independent Study; Sound Design",
         "credits": {
@@ -293376,15 +293373,15 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "W",
+                    "days": "TuTh",
                     "start_time": [
-                      4,
+                      2,
                       0,
                       "Pm"
                     ],
                     "end_time": [
-                      6,
-                      30,
+                      3,
+                      15,
                       "Pm"
                     ]
                   },
@@ -296686,7 +296683,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Jennifer Turner"
+              "Instructor: TBA"
             ],
             "class_meetings": [
               {
