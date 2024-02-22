@@ -1363,7 +1363,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Instructor: TBA"
+              "Madeline Hsu"
             ],
             "class_meetings": [
               {
@@ -5528,6 +5528,46 @@
         ]
       },
       {
+        "code": "ANSC371",
+        "name": "Sustainable Agriculture and Environment in Nicaragua: Seminar",
+        "credits": {
+          "Amount": 1
+        },
+        "gen_eds": null,
+        "description": "Nicaragua is rebuilding its agricultural economy to address multiple goals including reducing poverty, improving food security, as well as decreasing impacts from climate change and decreasing greenhouse gas emissions.  The historical, political and social context will be discussed and perspectives will be provided from representatives from diverse groups including farm workers, farm owners, women, and indigenous peoples. Students will see differences between the US and Nicaragua, and in turn, will identify structures that cause those differences.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Richard Kohn"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "M",
+                    "start_time": [
+                      4,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      5,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "ANS",
+                    "0402"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
         "code": "ANSC388",
         "name": "Honors Thesis Research",
         "credits": {
@@ -6955,8 +6995,8 @@
                     ]
                   },
                   "location": [
-                    "LEF",
-                    "1220"
+                    "PLS",
+                    "1130"
                   ]
                 }
               },
@@ -7005,8 +7045,8 @@
                     ]
                   },
                   "location": [
-                    "KNI",
-                    "1206"
+                    "PLS",
+                    "1130"
                   ]
                 }
               },
@@ -7055,8 +7095,8 @@
                     ]
                   },
                   "location": [
-                    "ASY",
-                    "3217"
+                    "PLS",
+                    "1130"
                   ]
                 }
               },
@@ -7588,13 +7628,13 @@
         ]
       },
       {
-        "code": "ANTH422",
-        "name": "Human-Plant-(Human &amp; Bioactive Plant) Interaction",
+        "code": "ANTH425",
+        "name": "Molecular Anthropology",
         "credits": {
           "Amount": 3
         },
         "gen_eds": null,
-        "description": "This seminar course will discuss the evolutionary, historical, cultural, and ecological aspects of coevolution with respect to humans and their interactions with specific bioactive plants. Case studies of human- plant-(pathogen) interactions will be discussed as well as an inclusive survey of anthropologically important phytochemicals. The seminar incorporates human-plant-(pathogen) interactions into models of human evolution and ecology.",
+        "description": "Teaches about the use of genetic approaches in both modern and ancient, studies, to better understand human evolution, adaptation, diversity, and animal, and plant domestication. DNA provides insight into the history of populations,, global migrations and demographic events, and how we as a species have, adapted to changing environments and the burdens of disease.",
         "sections": [
           {
             "sec_code": "0101",
@@ -8010,6 +8050,46 @@
         ]
       },
       {
+        "code": "ANTH625",
+        "name": "Molecular Anthropology",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "Teaches about the use of genetic approaches in both modern and ancient, studies, to better understand human evolution, adaptation, diversity, and animal, and plant domestication. DNA provides insight into the history of populations,, global migrations and demographic events, and how we as a species have, adapted to changing environments and the burdens of disease.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Miguel Vilar"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "TuTh",
+                    "start_time": [
+                      2,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      3,
+                      15,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "WDS",
+                    "0104"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
         "code": "ANTH633",
         "name": "Archaeology of Slavery: Classical, Caribbean and North American Contexts",
         "credits": {
@@ -8293,7 +8373,7 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "Tu",
+                    "days": "W",
                     "start_time": [
                       11,
                       0,
@@ -8306,8 +8386,8 @@
                     ]
                   },
                   "location": [
-                    "WDS",
-                    "1131"
+                    "TYD",
+                    "1101"
                   ]
                 }
               }
@@ -22788,6 +22868,7 @@
           {
             "sec_code": "0101",
             "instructors": [
+              "Thaddeus Komacek",
               "Douglas Hamilton"
             ],
             "class_meetings": [
@@ -23569,12 +23650,12 @@
                     "days": "M",
                     "start_time": [
                       6,
-                      30,
+                      0,
                       "Pm"
                     ],
                     "end_time": [
-                      9,
-                      30,
+                      8,
+                      50,
                       "Pm"
                     ]
                   },
@@ -27754,7 +27835,7 @@
         "description": "Restricted to Smith School's Smith Start (FPFF) students.",
         "sections": [
           {
-            "sec_code": "FP01",
+            "sec_code": "0101",
             "instructors": [
               "Leland Gardner"
             ],
@@ -27762,7 +27843,7 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "MW",
+                    "days": "M",
                     "start_time": [
                       8,
                       0,
@@ -27779,11 +27860,29 @@
                     "1307"
                   ]
                 }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "W",
+                    "start_time": [
+                      8,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      9,
+                      15,
+                      "Am"
+                    ]
+                  },
+                  "location": null
+                }
               }
             ]
           },
           {
-            "sec_code": "FP02",
+            "sec_code": "0201",
             "instructors": [
               "Leland Gardner"
             ],
@@ -27791,7 +27890,7 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "MW",
+                    "days": "M",
                     "start_time": [
                       9,
                       30,
@@ -27808,19 +27907,37 @@
                     "1307"
                   ]
                 }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "W",
+                    "start_time": [
+                      9,
+                      30,
+                      "Am"
+                    ],
+                    "end_time": [
+                      10,
+                      45,
+                      "Am"
+                    ]
+                  },
+                  "location": null
+                }
               }
             ]
           },
           {
-            "sec_code": "FP03",
+            "sec_code": "0301",
             "instructors": [
-              "Justin Reyna"
+              "Leland Gardner"
             ],
             "class_meetings": [
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "MW",
+                    "days": "M",
                     "start_time": [
                       12,
                       30,
@@ -27837,11 +27954,29 @@
                     "1418"
                   ]
                 }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "W",
+                    "start_time": [
+                      12,
+                      30,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      1,
+                      45,
+                      "Pm"
+                    ]
+                  },
+                  "location": null
+                }
               }
             ]
           },
           {
-            "sec_code": "FP04",
+            "sec_code": "0401",
             "instructors": [
               "Jeffrey Mund"
             ],
@@ -27888,7 +28023,7 @@
             ]
           },
           {
-            "sec_code": "FP05",
+            "sec_code": "0501",
             "instructors": [
               "Jeffrey Mund"
             ],
@@ -27935,7 +28070,7 @@
             ]
           },
           {
-            "sec_code": "FP06",
+            "sec_code": "0601",
             "instructors": [
               "Jeffrey Mund"
             ],
@@ -27982,7 +28117,7 @@
             ]
           },
           {
-            "sec_code": "FP07",
+            "sec_code": "0701",
             "instructors": [
               "Jeffrey Mund"
             ],
@@ -28029,7 +28164,7 @@
             ]
           },
           {
-            "sec_code": "FP08",
+            "sec_code": "0801",
             "instructors": [
               "Jeffrey Mund"
             ],
@@ -28076,7 +28211,7 @@
             ]
           },
           {
-            "sec_code": "FP09",
+            "sec_code": "0901",
             "instructors": [
               "Jeffrey Mund"
             ],
@@ -28123,7 +28258,7 @@
             ]
           },
           {
-            "sec_code": "FP10",
+            "sec_code": "1001",
             "instructors": [
               "Geoffrey Milsom"
             ],
@@ -28131,7 +28266,7 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "MW",
+                    "days": "W",
                     "start_time": [
                       9,
                       30,
@@ -28147,6 +28282,24 @@
                     "VMH",
                     "1311"
                   ]
+                }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "M",
+                    "start_time": [
+                      9,
+                      30,
+                      "Am"
+                    ],
+                    "end_time": [
+                      10,
+                      45,
+                      "Am"
+                    ]
+                  },
+                  "location": null
                 }
               }
             ]
@@ -28313,7 +28466,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Instructor: TBA"
+              "Oliver Schlake"
             ],
             "class_meetings": [
               {
@@ -28342,7 +28495,7 @@
           {
             "sec_code": "0201",
             "instructors": [
-              "Instructor: TBA"
+              "Oliver Schlake"
             ],
             "class_meetings": [
               {
@@ -64552,7 +64705,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Instructor: TBA"
+              "Deborah Goldberg"
             ],
             "class_meetings": [
               {
@@ -64571,8 +64724,8 @@
                     ]
                   },
                   "location": [
-                    "EGR",
-                    "3111"
+                    "AJC",
+                    "2119"
                   ]
                 }
               }
@@ -66403,12 +66556,12 @@
                     "days": "M",
                     "start_time": [
                       6,
-                      30,
+                      0,
                       "Pm"
                     ],
                     "end_time": [
-                      9,
-                      30,
+                      8,
+                      50,
                       "Pm"
                     ]
                   },
@@ -66424,12 +66577,12 @@
                     "days": "W",
                     "start_time": [
                       6,
-                      30,
+                      0,
                       "Pm"
                     ],
                     "end_time": [
-                      7,
-                      20,
+                      6,
+                      50,
                       "Pm"
                     ]
                   },
@@ -67403,12 +67556,12 @@
                     "days": "W",
                     "start_time": [
                       7,
-                      30,
+                      0,
                       "Pm"
                     ],
                     "end_time": [
-                      10,
-                      30,
+                      9,
+                      50,
                       "Pm"
                     ]
                   },
@@ -70669,12 +70822,12 @@
                     "days": "M",
                     "start_time": [
                       6,
-                      30,
+                      0,
                       "Pm"
                     ],
                     "end_time": [
-                      9,
-                      30,
+                      8,
+                      50,
                       "Pm"
                     ]
                   },
@@ -70690,12 +70843,12 @@
                     "days": "W",
                     "start_time": [
                       6,
-                      30,
+                      0,
                       "Pm"
                     ],
                     "end_time": [
-                      7,
-                      20,
+                      6,
+                      50,
                       "Pm"
                     ]
                   },
@@ -71658,12 +71811,12 @@
                     "days": "W",
                     "start_time": [
                       7,
-                      30,
+                      0,
                       "Pm"
                     ],
                     "end_time": [
-                      10,
-                      30,
+                      9,
+                      50,
                       "Pm"
                     ]
                   },
@@ -72598,12 +72751,12 @@
                     "days": "M",
                     "start_time": [
                       6,
-                      30,
+                      0,
                       "Pm"
                     ],
                     "end_time": [
-                      9,
-                      30,
+                      8,
+                      50,
                       "Pm"
                     ]
                   },
@@ -72619,12 +72772,12 @@
                     "days": "W",
                     "start_time": [
                       6,
-                      30,
+                      0,
                       "Pm"
                     ],
                     "end_time": [
-                      7,
-                      20,
+                      6,
+                      50,
                       "Pm"
                     ]
                   },
@@ -73587,12 +73740,12 @@
                     "days": "W",
                     "start_time": [
                       7,
-                      30,
+                      0,
                       "Pm"
                     ],
                     "end_time": [
-                      10,
-                      30,
+                      9,
+                      50,
                       "Pm"
                     ]
                   },
@@ -75403,13 +75556,13 @@
                   "classtime": {
                     "days": "W",
                     "start_time": [
-                      7,
-                      30,
+                      6,
+                      0,
                       "Pm"
                     ],
                     "end_time": [
-                      10,
-                      30,
+                      6,
+                      50,
                       "Pm"
                     ]
                   },
@@ -78424,7 +78577,7 @@
           "Amount": 3
         },
         "gen_eds": null,
-        "description": "This practice-based course offers an introduction to the foundational skills, techniques, and principles of filmmaking. Prior film or video production experience is not necessary.",
+        "description": "Priority given to Cinema and Media Studies majors<br><br> This practice-based course offers an introduction to the foundational skills, techniques, and principles of filmmaking. Prior film or video production experience is not necessary.",
         "sections": [
           {
             "sec_code": "0101",
@@ -80149,8 +80302,8 @@
                     ]
                   },
                   "location": [
-                    "TWS",
-                    "0207"
+                    "AJC",
+                    "2132"
                   ]
                 }
               }
@@ -89011,7 +89164,7 @@
           ]
         },
         "gen_eds": null,
-        "description": "",
+        "description": "An individualized course designed to allow a student or students to pursue a selected topic not taught as a part of the regular course offerings under the supervision of a Computer Science faculty member. Credit according to work completed.",
         "sections": null
       },
       {
@@ -89064,7 +89217,7 @@
           ]
         },
         "gen_eds": null,
-        "description": "",
+        "description": "Students are provided with an opportunity to participate in a computer science research project under the guidance of a faculty advisor. Format varies. Students and supervising faculty member will agree to a research plan which must be approved by the department. As part of each research plan, students should produce a final paper delineating their contribution to the field.",
         "sections": null
       },
       {
@@ -94179,6 +94332,86 @@
             ],
             "class_meetings": [
               "Unspecified"
+            ]
+          }
+        ]
+      },
+      {
+        "code": "COMM425",
+        "name": "Negotiation and Conflict Management",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "Role of communication in shaping negotiation and conflict processes and outcomes.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Lauren Edelstein"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "TuTh",
+                    "start_time": [
+                      5,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      6,
+                      15,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "PLS",
+                    "1117"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "COMM426",
+        "name": "Conflict Management",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "Role of communication in managing conflict processes.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Lauren Edelstein"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "TuTh",
+                    "start_time": [
+                      3,
+                      30,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      4,
+                      45,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "PLS",
+                    "1117"
+                  ]
+                }
+              }
             ]
           }
         ]
@@ -107719,35 +107952,6 @@
         "description": "Theoretical approaches to and empirical studies of physical, psychological and social development from conception to puberty. Implications for home, school and community.",
         "sections": [
           {
-            "sec_code": "0101",
-            "instructors": [
-              "Melanie Killen"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "Tu",
-                    "start_time": [
-                      1,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      3,
-                      45,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "EDU",
-                    "3233"
-                  ]
-                }
-              }
-            ]
-          },
-          {
             "sec_code": "0201",
             "instructors": [
               "Instructor: TBA"
@@ -108348,86 +108552,6 @@
         ]
       },
       {
-        "code": "EDHD488B",
-        "name": "Special Topics in Human Development; Honors Seminar",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Melanie Killen"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "Th",
-                    "start_time": [
-                      1,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      3,
-                      45,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "EDU",
-                    "3233"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "code": "EDHD488C",
-        "name": "Special Topics in Human Development; Development of Achievement Motivation",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Patricia Alexander"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "W",
-                    "start_time": [
-                      4,
-                      15,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      7,
-                      0,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "EDU",
-                    "1107"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
         "code": "EDHD489",
         "name": "Field Experiences in Human Development",
         "credits": {
@@ -108639,7 +108763,7 @@
                     ],
                     "end_time": [
                       12,
-                      14,
+                      15,
                       "Pm"
                     ]
                   },
@@ -109795,7 +109919,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Jennifer Amilivia"
+              "Instructor: TBA"
             ],
             "class_meetings": [
               {
@@ -110214,7 +110338,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Susan De La Paz"
+              "Katryna Andrusik"
             ],
             "class_meetings": [
               {
@@ -110557,8 +110681,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Yang Fu",
-              "Tvisha Vyas"
+              "Cameron Butler"
             ],
             "class_meetings": [
               {
@@ -110587,7 +110710,8 @@
           {
             "sec_code": "0301",
             "instructors": [
-              "Trisha Vyas"
+              "Trisha Vyas",
+              "Yang Fu"
             ],
             "class_meetings": [
               {
@@ -111574,150 +111698,6 @@
                 }
               },
               "Unspecified"
-            ]
-          }
-        ]
-      },
-      {
-        "code": "EDUC740",
-        "name": "Managing Educational Organizations in a Diverse Society",
-        "credits": {
-          "Amount": 4
-        },
-        "gen_eds": null,
-        "description": "Contemporary social and cultural influences that impact on the management of schools and school systems in a diverse society.  The effects on schools and school systems of changes in the economy, family structure, demographics and technology will be examined.",
-        "sections": [
-          {
-            "sec_code": "PXG1",
-            "instructors": [
-              "LaTonya Williams",
-              "Pamela Shetley"
-            ],
-            "class_meetings": [
-              {
-                "OnlineSync": {
-                  "days": "F",
-                  "start_time": [
-                    4,
-                    0,
-                    "Pm"
-                  ],
-                  "end_time": [
-                    9,
-                    0,
-                    "Pm"
-                  ]
-                }
-              },
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "Sa",
-                    "start_time": [
-                      8,
-                      30,
-                      "Am"
-                    ],
-                    "end_time": [
-                      4,
-                      0,
-                      "Pm"
-                    ]
-                  },
-                  "location": null
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "code": "EDUC747",
-        "name": "Advanced Seminar on Instructional Improvement for School Leaders",
-        "credits": {
-          "Amount": 4
-        },
-        "gen_eds": null,
-        "description": "Course addresses current issues, research, trends, and problems in the areas of instructional improvement and the responsibilities of school-based administrators in improving student learning.",
-        "sections": [
-          {
-            "sec_code": "PXG1",
-            "instructors": [
-              "Christine Neumerski"
-            ],
-            "class_meetings": [
-              {
-                "OnlineSync": {
-                  "days": "F",
-                  "start_time": [
-                    4,
-                    0,
-                    "Pm"
-                  ],
-                  "end_time": [
-                    9,
-                    0,
-                    "Pm"
-                  ]
-                }
-              },
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "Sa",
-                    "start_time": [
-                      8,
-                      30,
-                      "Am"
-                    ],
-                    "end_time": [
-                      4,
-                      0,
-                      "Pm"
-                    ]
-                  },
-                  "location": null
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "code": "EDUC767",
-        "name": "Seminar on School District Leadership",
-        "credits": {
-          "Amount": 4
-        },
-        "gen_eds": null,
-        "description": "Examination of theory and research related to school district leadership with focus on improvement sciences. Course uses improvement science model to understand organizational, political, community, instructional problems of practice.",
-        "sections": [
-          {
-            "sec_code": "PXH1",
-            "instructors": [
-              "Jean Snell",
-              "Melissa Kanney"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "Tu",
-                    "start_time": [
-                      5,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      8,
-                      15,
-                      "Pm"
-                    ]
-                  },
-                  "location": null
-                }
-              },
-              "OnlineAsync"
             ]
           }
         ]
@@ -115385,7 +115365,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Allison Reilly"
+              "Instructor: TBA"
             ],
             "class_meetings": [
               {
@@ -115414,7 +115394,7 @@
           {
             "sec_code": "0201",
             "instructors": [
-              "Michelle Bensi"
+              "Instructor: TBA"
             ],
             "class_meetings": [
               {
@@ -118453,7 +118433,27 @@
                   ]
                 }
               },
-              "Unspecified"
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "MW",
+                    "start_time": [
+                      12,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      1,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "AVW",
+                    "1334"
+                  ]
+                }
+              }
             ]
           }
         ]
@@ -119980,14 +119980,14 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "F",
+                    "days": "W",
                     "start_time": [
-                      1,
+                      3,
                       0,
                       "Pm"
                     ],
                     "end_time": [
-                      2,
+                      4,
                       50,
                       "Pm"
                     ]
@@ -120001,14 +120001,14 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "F",
+                    "days": "W",
                     "start_time": [
-                      12,
+                      2,
                       0,
                       "Pm"
                     ],
                     "end_time": [
-                      12,
+                      2,
                       50,
                       "Pm"
                     ]
@@ -123022,21 +123022,21 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "MW",
+                    "days": "TuTh",
                     "start_time": [
-                      11,
-                      0,
-                      "Am"
+                      3,
+                      30,
+                      "Pm"
                     ],
                     "end_time": [
-                      12,
-                      15,
+                      4,
+                      45,
                       "Pm"
                     ]
                   },
                   "location": [
-                    "EGR",
-                    "0108"
+                    "AJC",
+                    "2132"
                   ]
                 }
               },
@@ -124272,7 +124272,7 @@
           "Amount": 3
         },
         "gen_eds": null,
-        "description": "",
+        "description": "Prerequisite: ENEE245 and ENEE350.<br><br> A sequel to ENEE245, using design tools (including Verilog) taught in ENEE245.",
         "sections": [
           {
             "sec_code": "0101",
@@ -124818,7 +124818,7 @@
           "Amount": 3
         },
         "gen_eds": null,
-        "description": "",
+        "description": "Prerequisite: ENEE382.<br><br> The goals of this course are to survey the field of microwave engineering, investigate the current applications of microwave systems, and understand the basic operating principles of the most common sources and components",
         "sections": [
           {
             "sec_code": "0101",
@@ -125404,6 +125404,46 @@
                   "location": [
                     "EGR",
                     "1110"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "ENEE651",
+        "name": "Parallel Algorithms",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "A presentation of the theory of parallel computers and parallel processing. Models of parallel processing and the relationships between these models. Techniques for the design and analysis of efficient parallel algorithms including parallel prefix, searching, sorting, graph problems, and algebraic problems. Theoretical limits of parallelism.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Uzi Vishkin"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "TuTh",
+                    "start_time": [
+                      5,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      6,
+                      15,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "CSI",
+                    "3120"
                   ]
                 }
               }
@@ -137439,7 +137479,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Instructor: TBA"
+              "Lara Payne"
             ],
             "class_meetings": [
               {
@@ -137554,7 +137594,7 @@
           "Amount": 3
         },
         "gen_eds": null,
-        "description": "",
+        "description": "Cross-listed with PHIL338E and PHPE308C. Credit only granted for ENGL368O, PHIL338E, or PHPE308C.",
         "sections": [
           {
             "sec_code": "0101",
@@ -148073,7 +148113,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Instructor: TBA"
+              "Nikhil Chopra"
             ],
             "class_meetings": [
               {
@@ -148123,7 +148163,7 @@
           {
             "sec_code": "0102",
             "instructors": [
-              "Instructor: TBA"
+              "Nikhil Chopra"
             ],
             "class_meetings": [
               {
@@ -173108,13 +173148,13 @@
         ]
       },
       {
-        "code": "GVPT439C",
-        "name": "Seminar in Public Law; Current Issues in the Supreme Court",
+        "code": "GVPT439B",
+        "name": "Seminar in Public Law; First Amendment: Free Speech, Religion, and the Constitution",
         "credits": {
           "Amount": 3
         },
         "gen_eds": null,
-        "description": "Prerequisite: GVPT331 or GVPT202. Recommended prerequisite:  GVPT431 or GVPT 432.<br><br> Restriction: Must be in Government &amp; Politics program or Government &amp; Politics: International Relations programs. Credit only granted for GVPT439C or MLAW358c.<br><br> This course will focus on the role of the Supreme Court in interpreting and applying the Constitution.",
+        "description": "Restriction: Must be in Government &amp; Politics program or Government &amp; Politics: International Relations program. Prerequisite: GVPT431 or GVPT432. Credit only granted for GVPT439B or MLAW358F.<br><br> The purpose of this course is to explore the various facets of the First Amendment. Why protect speech and the practice of religion? Are these \"special?\" What is speech? What is religion? Do rights to speech and religion trump other rights? In this course, we will examine various \"types\" of speech and their relationship to the First Amendment as well as the religion provisions of the First Amendment: the Free Exercise Clause and the Establishment Clause.",
         "sections": [
           {
             "sec_code": "0101",
@@ -173168,12 +173208,12 @@
                     "days": "MW",
                     "start_time": [
                       3,
-                      0,
+                      30,
                       "Pm"
                     ],
                     "end_time": [
                       4,
-                      15,
+                      45,
                       "Pm"
                     ]
                   },
@@ -173208,12 +173248,12 @@
                     "days": "MW",
                     "start_time": [
                       3,
-                      0,
+                      30,
                       "Pm"
                     ],
                     "end_time": [
                       4,
-                      15,
+                      45,
                       "Pm"
                     ]
                   },
@@ -173835,7 +173875,7 @@
           "Amount": 3
         },
         "gen_eds": null,
-        "description": "Prerequisite: GVPT170 Restriction: Must be in Government &amp; Politics program or Government &amp; Politics: International Relations program.<br><br> This class will explore American Presidential elections. While noting the current campaign unfolding around us, we are interested in the process, not just the events of 2024. We examine the institutions that structure candidates' and voters' behavior and how they have developed historically. We also look at American Presidential elections in comparative perspective, noting electoral arrangements in other countries.",
+        "description": "Prerequisite: GVPT170 Restriction: Must be in Government &amp; Politics program or Government &amp; Politics: International Relations program.",
         "sections": [
           {
             "sec_code": "0101",
@@ -180249,7 +180289,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Instructor: TBA"
+              "Jeremy Simmons"
             ],
             "class_meetings": [
               {
@@ -180299,7 +180339,7 @@
           {
             "sec_code": "0102",
             "instructors": [
-              "Instructor: TBA"
+              "Jeremy Simmons"
             ],
             "class_meetings": [
               {
@@ -180349,7 +180389,7 @@
           {
             "sec_code": "0103",
             "instructors": [
-              "Instructor: TBA"
+              "Jeremy Simmons"
             ],
             "class_meetings": [
               {
@@ -182104,7 +182144,7 @@
           {
             "sec_code": "FC01",
             "instructors": [
-              "Instructor: TBA"
+              "Howard Smead"
             ],
             "class_meetings": [
               {
@@ -183317,7 +183357,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Instructor: TBA"
+              "Madeline Hsu"
             ],
             "class_meetings": [
               {
@@ -185875,7 +185915,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Instructor: TBA"
+              "David Sicilia"
             ],
             "class_meetings": [
               {
@@ -191120,21 +191160,92 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "TuTh",
+                    "days": "MW",
                     "start_time": [
-                      12,
-                      30,
+                      2,
+                      0,
                       "Pm"
                     ],
                     "end_time": [
-                      1,
-                      45,
+                      2,
+                      50,
                       "Pm"
                     ]
                   },
                   "location": [
-                    "TWS",
-                    "1310"
+                    "HJP",
+                    "2242"
+                  ]
+                }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "F",
+                    "start_time": [
+                      1,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      1,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "EDU",
+                    "1107"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "sec_code": "0102",
+            "instructors": [
+              "Kim Coles"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "MW",
+                    "start_time": [
+                      2,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      2,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "HJP",
+                    "2242"
+                  ]
+                }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "F",
+                    "start_time": [
+                      2,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      2,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "EDU",
+                    "1107"
                   ]
                 }
               }
@@ -201305,8 +201416,8 @@
                     ]
                   },
                   "location": [
-                    "CSI",
-                    "1115"
+                    "JMZ",
+                    "0220"
                   ]
                 }
               },
@@ -201355,8 +201466,8 @@
                     ]
                   },
                   "location": [
-                    "CSI",
-                    "1115"
+                    "JMZ",
+                    "0220"
                   ]
                 }
               },
@@ -201405,8 +201516,8 @@
                     ]
                   },
                   "location": [
-                    "CSI",
-                    "1115"
+                    "JMZ",
+                    "0220"
                   ]
                 }
               },
@@ -201455,8 +201566,8 @@
                     ]
                   },
                   "location": [
-                    "CSI",
-                    "1115"
+                    "JMZ",
+                    "0220"
                   ]
                 }
               },
@@ -201505,8 +201616,8 @@
                     ]
                   },
                   "location": [
-                    "CSI",
-                    "1115"
+                    "JMZ",
+                    "0220"
                   ]
                 }
               },
@@ -201746,50 +201857,6 @@
             ]
           },
           {
-            "sec_code": "0104",
-            "instructors": [
-              "Instructor: TBA"
-            ],
-            "class_meetings": [
-              {
-                "OnlineSync": {
-                  "days": "MW",
-                  "start_time": [
-                    9,
-                    0,
-                    "Am"
-                  ],
-                  "end_time": [
-                    9,
-                    50,
-                    "Am"
-                  ]
-                }
-              },
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "F",
-                    "start_time": [
-                      11,
-                      0,
-                      "Am"
-                    ],
-                    "end_time": [
-                      11,
-                      50,
-                      "Am"
-                    ]
-                  },
-                  "location": [
-                    "HBK",
-                    "0302H"
-                  ]
-                }
-              }
-            ]
-          },
-          {
             "sec_code": "0201",
             "instructors": [
               "Instructor: TBA"
@@ -201922,50 +201989,6 @@
             ]
           },
           {
-            "sec_code": "0204",
-            "instructors": [
-              "Instructor: TBA"
-            ],
-            "class_meetings": [
-              {
-                "OnlineSync": {
-                  "days": "MW",
-                  "start_time": [
-                    1,
-                    0,
-                    "Pm"
-                  ],
-                  "end_time": [
-                    1,
-                    50,
-                    "Pm"
-                  ]
-                }
-              },
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "F",
-                    "start_time": [
-                      3,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      3,
-                      50,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "HBK",
-                    "0302H"
-                  ]
-                }
-              }
-            ]
-          },
-          {
             "sec_code": "0301",
             "instructors": [
               "Instructor: TBA"
@@ -201989,7 +202012,7 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "F",
+                    "days": "Th",
                     "start_time": [
                       8,
                       0,
@@ -202003,7 +202026,7 @@
                   },
                   "location": [
                     "HBK",
-                    "0302J"
+                    "0302H"
                   ]
                 }
               }
@@ -202033,7 +202056,7 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "F",
+                    "days": "Th",
                     "start_time": [
                       9,
                       0,
@@ -202047,7 +202070,7 @@
                   },
                   "location": [
                     "HBK",
-                    "0302J"
+                    "0302H"
                   ]
                 }
               }
@@ -202077,7 +202100,7 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "F",
+                    "days": "Th",
                     "start_time": [
                       10,
                       0,
@@ -202091,21 +202114,241 @@
                   },
                   "location": [
                     "HBK",
-                    "0302J"
+                    "0302H"
                   ]
                 }
               }
             ]
           },
           {
-            "sec_code": "0304",
+            "sec_code": "ESG1",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              "OnlineAsync"
+            ]
+          }
+        ]
+      },
+      {
+        "code": "INST352",
+        "name": "Information User Needs and Assessment",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "Focuses on use of information by individuals, including the theories, concepts, and principles of information, information behavior and mental models. Methods for determining information behavior and user needs, including accessibility issues will be examined and strategies for using information technology to support individual users and their specific needs will be explored.",
+        "sections": [
+          {
+            "sec_code": "0201",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "MW",
+                    "start_time": [
+                      9,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      9,
+                      50,
+                      "Am"
+                    ]
+                  },
+                  "location": [
+                    "ESJ",
+                    "0224"
+                  ]
+                }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "F",
+                    "start_time": [
+                      9,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      9,
+                      50,
+                      "Am"
+                    ]
+                  },
+                  "location": [
+                    "EGR",
+                    "1104"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "sec_code": "0202",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "MW",
+                    "start_time": [
+                      9,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      9,
+                      50,
+                      "Am"
+                    ]
+                  },
+                  "location": [
+                    "ESJ",
+                    "0224"
+                  ]
+                }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "F",
+                    "start_time": [
+                      10,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      10,
+                      50,
+                      "Am"
+                    ]
+                  },
+                  "location": [
+                    "EGR",
+                    "1104"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "sec_code": "0203",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "MW",
+                    "start_time": [
+                      9,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      9,
+                      50,
+                      "Am"
+                    ]
+                  },
+                  "location": [
+                    "ESJ",
+                    "0224"
+                  ]
+                }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "F",
+                    "start_time": [
+                      11,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      11,
+                      50,
+                      "Am"
+                    ]
+                  },
+                  "location": [
+                    "EGR",
+                    "1104"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "sec_code": "0204",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "MW",
+                    "start_time": [
+                      9,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      9,
+                      50,
+                      "Am"
+                    ]
+                  },
+                  "location": [
+                    "ESJ",
+                    "0224"
+                  ]
+                }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "F",
+                    "start_time": [
+                      12,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      12,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "EGR",
+                    "1104"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "sec_code": "0301",
             "instructors": [
               "Instructor: TBA"
             ],
             "class_meetings": [
               {
                 "OnlineSync": {
-                  "days": "MW",
+                  "days": "TuTh",
                   "start_time": [
                     1,
                     0,
@@ -202134,151 +202377,15 @@
                     ]
                   },
                   "location": [
-                    "HBK",
-                    "0302J"
-                  ]
-                }
-              }
-            ]
-          },
-          {
-            "sec_code": "ESG1",
-            "instructors": [
-              "Instructor: TBA"
-            ],
-            "class_meetings": [
-              "OnlineAsync"
-            ]
-          }
-        ]
-      },
-      {
-        "code": "INST352",
-        "name": "Information User Needs and Assessment",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "Focuses on use of information by individuals, including the theories, concepts, and principles of information, information behavior and mental models. Methods for determining information behavior and user needs, including accessibility issues will be examined and strategies for using information technology to support individual users and their specific needs will be explored.",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Instructor: TBA"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "MWF",
-                    "start_time": [
-                      2,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      2,
-                      50,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "SPH",
-                    "1303"
-                  ]
-                }
-              }
-            ]
-          },
-          {
-            "sec_code": "0102",
-            "instructors": [
-              "Instructor: TBA"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "MWF",
-                    "start_time": [
-                      9,
-                      0,
-                      "Am"
-                    ],
-                    "end_time": [
-                      9,
-                      50,
-                      "Am"
-                    ]
-                  },
-                  "location": [
                     "CCC",
-                    "1100"
+                    "1200"
                   ]
                 }
               }
             ]
           },
           {
-            "sec_code": "0103",
-            "instructors": [
-              "Instructor: TBA"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "TuTh",
-                    "start_time": [
-                      2,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      3,
-                      15,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "CHE",
-                    "2110"
-                  ]
-                }
-              }
-            ]
-          },
-          {
-            "sec_code": "0104",
-            "instructors": [
-              "Instructor: TBA"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "TuTh",
-                    "start_time": [
-                      9,
-                      30,
-                      "Am"
-                    ],
-                    "end_time": [
-                      10,
-                      45,
-                      "Am"
-                    ]
-                  },
-                  "location": [
-                    "ESJ",
-                    "1215"
-                  ]
-                }
-              }
-            ]
-          },
-          {
-            "sec_code": "0201",
+            "sec_code": "0302",
             "instructors": [
               "Instructor: TBA"
             ],
@@ -202287,14 +202394,327 @@
                 "OnlineSync": {
                   "days": "TuTh",
                   "start_time": [
-                    12,
-                    30,
+                    1,
+                    0,
                     "Pm"
                   ],
                   "end_time": [
                     1,
-                    45,
+                    50,
                     "Pm"
+                  ]
+                }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "F",
+                    "start_time": [
+                      12,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      12,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "CCC",
+                    "1200"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "sec_code": "0303",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              {
+                "OnlineSync": {
+                  "days": "TuTh",
+                  "start_time": [
+                    1,
+                    0,
+                    "Pm"
+                  ],
+                  "end_time": [
+                    1,
+                    50,
+                    "Pm"
+                  ]
+                }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "F",
+                    "start_time": [
+                      1,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      1,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "CCC",
+                    "1200"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "sec_code": "0304",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              {
+                "OnlineSync": {
+                  "days": "TuTh",
+                  "start_time": [
+                    1,
+                    0,
+                    "Pm"
+                  ],
+                  "end_time": [
+                    1,
+                    50,
+                    "Pm"
+                  ]
+                }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "F",
+                    "start_time": [
+                      2,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      2,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "CCC",
+                    "1200"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "sec_code": "0401",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "Th",
+                    "start_time": [
+                      12,
+                      30,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      1,
+                      45,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "TMH",
+                    "0301"
+                  ]
+                }
+              },
+              "OnlineAsync",
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "M",
+                    "start_time": [
+                      9,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      9,
+                      50,
+                      "Am"
+                    ]
+                  },
+                  "location": [
+                    "HBK",
+                    "0109"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "sec_code": "0402",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "Th",
+                    "start_time": [
+                      12,
+                      30,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      1,
+                      45,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "TMH",
+                    "0301"
+                  ]
+                }
+              },
+              "OnlineAsync",
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "M",
+                    "start_time": [
+                      10,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      10,
+                      50,
+                      "Am"
+                    ]
+                  },
+                  "location": [
+                    "HBK",
+                    "0109"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "sec_code": "0403",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "Th",
+                    "start_time": [
+                      12,
+                      30,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      1,
+                      45,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "TMH",
+                    "0301"
+                  ]
+                }
+              },
+              "OnlineAsync",
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "M",
+                    "start_time": [
+                      11,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      11,
+                      50,
+                      "Am"
+                    ]
+                  },
+                  "location": [
+                    "HBK",
+                    "0109"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "sec_code": "0404",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "Th",
+                    "start_time": [
+                      12,
+                      30,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      1,
+                      45,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "TMH",
+                    "0301"
+                  ]
+                }
+              },
+              "OnlineAsync",
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "M",
+                    "start_time": [
+                      12,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      12,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "HBK",
+                    "0109"
                   ]
                 }
               }
@@ -202560,56 +202980,6 @@
             ]
           },
           {
-            "sec_code": "0104",
-            "instructors": [
-              "Instructor: TBA"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "MW",
-                    "start_time": [
-                      9,
-                      0,
-                      "Am"
-                    ],
-                    "end_time": [
-                      9,
-                      50,
-                      "Am"
-                    ]
-                  },
-                  "location": [
-                    "SHM",
-                    "2102"
-                  ]
-                }
-              },
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "F",
-                    "start_time": [
-                      11,
-                      0,
-                      "Am"
-                    ],
-                    "end_time": [
-                      11,
-                      50,
-                      "Am"
-                    ]
-                  },
-                  "location": [
-                    "HBK",
-                    "0115"
-                  ]
-                }
-              }
-            ]
-          },
-          {
             "sec_code": "0201",
             "instructors": [
               "Instructor: TBA"
@@ -202747,56 +203117,6 @@
                     ],
                     "end_time": [
                       2,
-                      50,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "HBK",
-                    "0115"
-                  ]
-                }
-              }
-            ]
-          },
-          {
-            "sec_code": "0204",
-            "instructors": [
-              "Instructor: TBA"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "MW",
-                    "start_time": [
-                      2,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      2,
-                      50,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "MMH",
-                    "1400"
-                  ]
-                }
-              },
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "F",
-                    "start_time": [
-                      3,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      3,
                       50,
                       "Pm"
                     ]
@@ -208735,12 +209055,12 @@
                   "classtime": {
                     "days": "M",
                     "start_time": [
-                      12,
+                      1,
                       30,
                       "Pm"
                     ],
                     "end_time": [
-                      1,
+                      2,
                       20,
                       "Pm"
                     ]
@@ -208906,7 +209226,7 @@
           {
             "sec_code": "0301",
             "instructors": [
-              "Instructor: TBA"
+              "Benjamin Worsley"
             ],
             "class_meetings": [
               {
@@ -209004,14 +209324,14 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "Tu",
+                    "days": "M",
                     "start_time": [
-                      12,
+                      11,
                       0,
-                      "Pm"
+                      "Am"
                     ],
                     "end_time": [
-                      1,
+                      12,
                       50,
                       "Pm"
                     ]
@@ -209024,14 +209344,14 @@
               },
               {
                 "OnlineSync": {
-                  "days": "Th",
+                  "days": "W",
                   "start_time": [
-                    12,
+                    11,
                     0,
-                    "Pm"
+                    "Am"
                   ],
                   "end_time": [
-                    1,
+                    12,
                     50,
                     "Pm"
                   ]
@@ -210575,7 +210895,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Daniel Trielli Paiva Da Silva"
+              "Instructor: TBA"
             ],
             "class_meetings": [
               {
@@ -211286,14 +211606,14 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "Tu",
+                    "days": "M",
                     "start_time": [
-                      12,
+                      11,
                       0,
-                      "Pm"
+                      "Am"
                     ],
                     "end_time": [
-                      1,
+                      12,
                       50,
                       "Pm"
                     ]
@@ -211306,14 +211626,14 @@
               },
               {
                 "OnlineSync": {
-                  "days": "Th",
+                  "days": "W",
                   "start_time": [
-                    12,
+                    11,
                     0,
-                    "Pm"
+                    "Am"
                   ],
                   "end_time": [
-                    1,
+                    12,
                     50,
                     "Pm"
                   ]
@@ -212176,7 +212496,7 @@
           {
             "sec_code": "0301",
             "instructors": [
-              "Instructor: TBA"
+              "Daniel Trielli Paiva Da Silva"
             ],
             "class_meetings": [
               {
@@ -252439,6 +252759,59 @@
           {
             "sec_code": "0101",
             "instructors": [
+              "Matthew Miller"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "MW",
+                    "start_time": [
+                      2,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      3,
+                      15,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "LEF",
+                    "1201"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "PERS386",
+        "name": "Experiential Learning",
+        "credits": {
+          "Range": [
+            3,
+            6
+          ]
+        },
+        "gen_eds": null,
+        "description": "Pre-professional experience in research, analysis and writing in a work setting. Project proposal approved by faculty and internship sponsor.",
+        "sections": null
+      },
+      {
+        "code": "PERS398M",
+        "name": "Special Topics in Persian Studies; Mystical Love Poetry: East and West",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "Mystics like Rumi, Teresa of Avila, John of the Cross, Francis of Assisi, and others like them are among the most influential figures in human history. Although they lived in different times and cultures, they shared the belief that the purpose of human creation is love, and they expressed their thoughts in their love poetry. In this course, we explore the life experiences of these mystics as we read their poems in English translation. We ask questions such as \"What is experience?\", \"When can experience be called mystical?\", \"Is there a special connection between love and poetry?\", and \"Why did these thinkers express their mystical encounter with love in poetry?\".",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
               "Fatemeh Keshavarz-Karamustafa"
             ],
             "class_meetings": [
@@ -252466,19 +252839,6 @@
             ]
           }
         ]
-      },
-      {
-        "code": "PERS386",
-        "name": "Experiential Learning",
-        "credits": {
-          "Range": [
-            3,
-            6
-          ]
-        },
-        "gen_eds": null,
-        "description": "Pre-professional experience in research, analysis and writing in a work setting. Project proposal approved by faculty and internship sponsor.",
-        "sections": null
       },
       {
         "code": "PERS398Q",
@@ -254941,6 +255301,46 @@
         ]
       },
       {
+        "code": "PHIL338E",
+        "name": "Studies in Value Theory; Black Existentialism",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "Cross-listed with ENGL368O and PHPE308C. Credit only granted for ENGL368O, PHIL338E, or PHPE308C.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "John Drabinski"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "TuTh",
+                    "start_time": [
+                      11,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      12,
+                      15,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "TWS",
+                    "1106"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
         "code": "PHIL338R",
         "name": "Studies in Value Theory",
         "credits": {
@@ -255667,6 +256067,46 @@
                   "location": [
                     "TYD",
                     "1101"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "PHPE308C",
+        "name": "Special Topics in Philosophy, Politics, and Economics; Black Existentialism",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "Cross-listed with ENGL368O or PHPE308C. Credit only granted for ENGL368O, PHIL338E, or PHPE308C.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "John Drabinski"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "TuTh",
+                    "start_time": [
+                      11,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      12,
+                      15,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "TWS",
+                    "1106"
                   ]
                 }
               }
@@ -257229,64 +257669,6 @@
             ]
           },
           {
-            "sec_code": "0301",
-            "instructors": [
-              "Instructor: TBA"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "Th",
-                    "start_time": [
-                      3,
-                      30,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      5,
-                      20,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "PHY",
-                    "3220"
-                  ]
-                }
-              }
-            ]
-          },
-          {
-            "sec_code": "0401",
-            "instructors": [
-              "Instructor: TBA"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "F",
-                    "start_time": [
-                      10,
-                      0,
-                      "Am"
-                    ],
-                    "end_time": [
-                      11,
-                      50,
-                      "Am"
-                    ]
-                  },
-                  "location": [
-                    "PHY",
-                    "3220"
-                  ]
-                }
-              }
-            ]
-          },
-          {
             "sec_code": "0501",
             "instructors": [
               "Instructor: TBA"
@@ -257438,56 +257820,6 @@
             ]
           },
           {
-            "sec_code": "0102",
-            "instructors": [
-              "Jordan Goodman"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "MW",
-                    "start_time": [
-                      1,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      2,
-                      15,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "PHY",
-                    "1412"
-                  ]
-                }
-              },
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "Th",
-                    "start_time": [
-                      11,
-                      0,
-                      "Am"
-                    ],
-                    "end_time": [
-                      11,
-                      50,
-                      "Am"
-                    ]
-                  },
-                  "location": [
-                    "PHY",
-                    "1219"
-                  ]
-                }
-              }
-            ]
-          },
-          {
             "sec_code": "0103",
             "instructors": [
               "Jordan Goodman"
@@ -257532,56 +257864,6 @@
                   "location": [
                     "PHY",
                     "1219"
-                  ]
-                }
-              }
-            ]
-          },
-          {
-            "sec_code": "0104",
-            "instructors": [
-              "Jordan Goodman"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "MW",
-                    "start_time": [
-                      1,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      2,
-                      15,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "PHY",
-                    "1412"
-                  ]
-                }
-              },
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "F",
-                    "start_time": [
-                      2,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      2,
-                      50,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "PHY",
-                    "1204"
                   ]
                 }
               }
@@ -260362,8 +260644,8 @@
                     ]
                   },
                   "location": [
-                    "PHY",
-                    "1204"
+                    "ATL",
+                    "1113"
                   ]
                 }
               }
@@ -263423,35 +263705,6 @@
             ]
           },
           {
-            "sec_code": "0105",
-            "instructors": [
-              "Instructor: TBA"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "Tu",
-                    "start_time": [
-                      10,
-                      0,
-                      "Am"
-                    ],
-                    "end_time": [
-                      12,
-                      50,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "PHY",
-                    "3213"
-                  ]
-                }
-              }
-            ]
-          },
-          {
             "sec_code": "0106",
             "instructors": [
               "Instructor: TBA"
@@ -263931,46 +264184,6 @@
         ]
       },
       {
-        "code": "PHYS274",
-        "name": "Mathematical Methods for Physics I",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "A first course in mathematical methods for physics. Topics include linear algebra, curvilinear coordinates and vector analysis.",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Anson Hook"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "MWF",
-                    "start_time": [
-                      12,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      12,
-                      50,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "PHY",
-                    "1204"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
         "code": "PHYS275",
         "name": "Experimental Physics I: Mechanics and Waves",
         "credits": {
@@ -263988,14 +264201,14 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "M",
+                    "days": "MW",
                     "start_time": [
                       2,
                       0,
                       "Pm"
                     ],
                     "end_time": [
-                      5,
+                      3,
                       50,
                       "Pm"
                     ]
@@ -264017,9 +264230,9 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "W",
+                    "days": "MW",
                     "start_time": [
-                      2,
+                      4,
                       0,
                       "Pm"
                     ],
@@ -264046,14 +264259,14 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "Tu",
+                    "days": "TuTh",
                     "start_time": [
                       2,
                       0,
                       "Pm"
                     ],
                     "end_time": [
-                      5,
+                      3,
                       50,
                       "Pm"
                     ]
@@ -264077,14 +264290,14 @@
                   "classtime": {
                     "days": "TuTh",
                     "start_time": [
-                      9,
+                      4,
                       0,
-                      "Am"
+                      "Pm"
                     ],
                     "end_time": [
-                      10,
+                      5,
                       50,
-                      "Am"
+                      "Pm"
                     ]
                   },
                   "location": [
@@ -264492,6 +264705,46 @@
         ]
       },
       {
+        "code": "PHYS360",
+        "name": "Introduction to Quantum Mechanics: a Linear Algebra Approach",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "Introduction to quantum mechanics from a linear algebra perspective with a focus on low-dimensional Hilbert spaces. Includes review of relevant math topics, e.g., complex numbers, matrices, vector spaces, and basic differential equations. Appropriate for computer scientists and mathematicians without previous coursework in physics.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "TuTh",
+                    "start_time": [
+                      2,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      3,
+                      15,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "HBK",
+                    "0123"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
         "code": "PHYS371",
         "name": "Modern Physics",
         "credits": {
@@ -264509,7 +264762,7 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "MW",
+                    "days": "MWF",
                     "start_time": [
                       11,
                       0,
@@ -264523,7 +264776,7 @@
                   },
                   "location": [
                     "PHY",
-                    "1201"
+                    "1204"
                   ]
                 }
               }
@@ -264551,19 +264804,19 @@
                   "classtime": {
                     "days": "TuTh",
                     "start_time": [
-                      2,
-                      0,
-                      "Pm"
+                      9,
+                      30,
+                      "Am"
                     ],
                     "end_time": [
-                      3,
-                      15,
-                      "Pm"
+                      10,
+                      45,
+                      "Am"
                     ]
                   },
                   "location": [
-                    "PHY",
-                    "1201"
+                    "HBK",
+                    "0109"
                   ]
                 }
               }
@@ -266622,6 +266875,219 @@
     "name": "PLCY",
     "courses": [
       {
+        "code": "PLCY100",
+        "name": "Foundations of Public Policy",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": [
+          "DSHS"
+        ],
+        "description": "A survey course, focusing on public policy institutions and analytical issues as well as on overview of key public policy problems. Students will be introduced to public policy as a discipline, with a brief overview of the actors and institutions involved in the process, and familiarize themselves with the kinds of problems typically requiring public action. The course will examine these problems from a multijurisdictional and multisectoral perspective. Specific policy areas examined include education policy, health policy, economic and budgetary policy, criminal justice policy, environmental policy, and national and homeland security policy. The course should permit students to have broad foundational exposure to the field that will give them a solid base for more advanced courses.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "M Apolonia Calderon Cervantes"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "MW",
+                    "start_time": [
+                      1,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      1,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "TMH",
+                    "0301"
+                  ]
+                }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "F",
+                    "start_time": [
+                      12,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      12,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "TLF",
+                    "0103"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "sec_code": "0102",
+            "instructors": [
+              "M Apolonia Calderon Cervantes"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "MW",
+                    "start_time": [
+                      1,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      1,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "TMH",
+                    "0301"
+                  ]
+                }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "F",
+                    "start_time": [
+                      1,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      1,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "JMZ",
+                    "1122"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "sec_code": "0103",
+            "instructors": [
+              "M Apolonia Calderon Cervantes"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "MW",
+                    "start_time": [
+                      1,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      1,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "TMH",
+                    "0301"
+                  ]
+                }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "F",
+                    "start_time": [
+                      1,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      1,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "KEY",
+                    "0125"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "sec_code": "0104",
+            "instructors": [
+              "M Apolonia Calderon Cervantes"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "MW",
+                    "start_time": [
+                      1,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      1,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "TMH",
+                    "0301"
+                  ]
+                }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "F",
+                    "start_time": [
+                      2,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      2,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "JMZ",
+                    "1124"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
         "code": "PLCY101",
         "name": "Great Thinkers on Public Policy",
         "credits": {
@@ -267316,6 +267782,46 @@
                   "location": [
                     "JMZ",
                     "2206"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "PLCY303",
+        "name": "Public Economics Raising and Spending the People's Money",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "Applied course in public finance, including introductions to resource mobilization (including taxation), macroeconomic policy, key public expenditure policies, and government budgetary processes and politics. The course will build on the foundations from ECON 202 to address the specific application of public finance principles to solving public problems. The course will focus on the principles of welfare economics (including market failure), economic principles as applied to particular spending programs and tax choices, and issues and institutions involved in the allocation and management of resources both at a national and subnational level. The focus of the course is on these issues from both a domestic and global perspective.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "TuTh",
+                    "start_time": [
+                      9,
+                      30,
+                      "Am"
+                    ],
+                    "end_time": [
+                      10,
+                      45,
+                      "Am"
+                    ]
+                  },
+                  "location": [
+                    "TYD",
+                    "0101"
                   ]
                 }
               }
@@ -268163,46 +268669,6 @@
                       11,
                       45,
                       "Am"
-                    ]
-                  },
-                  "location": [
-                    "TMH",
-                    "0102"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "code": "PLCY640",
-        "name": "Microeconomic and Policy Analysis",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "Applies intermediate microeconomic theory to public policy issues: resource allocation by firms and consumers; the response of economic agents to changes in incentives; market allocations in competitive and non-competitive environments; and market failures and government remedies. Uses extended case studies of particular issues in such areas as the environment (acid rain), international trade (tariffs), industry regulation (cable TV), and the provision of public goods (highways).",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Yueming Qiu"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "Tu",
-                    "start_time": [
-                      1,
-                      30,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      4,
-                      0,
-                      "Pm"
                     ]
                   },
                   "location": [
@@ -269492,6 +269958,56 @@
                 }
               }
             ]
+          },
+          {
+            "sec_code": "0102",
+            "instructors": [
+              "Shirley Micallef"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "Tu",
+                    "start_time": [
+                      11,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      12,
+                      15,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "PLS",
+                    "1130"
+                  ]
+                }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "Th",
+                    "start_time": [
+                      12,
+                      30,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      1,
+                      45,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "PLS",
+                    "1153"
+                  ]
+                }
+              }
+            ]
           }
         ]
       },
@@ -270198,8 +270714,8 @@
                     ]
                   },
                   "location": [
-                    "PLS",
-                    "1130"
+                    "HJP",
+                    "2217"
                   ]
                 }
               }
@@ -281840,46 +282356,6 @@
         ]
       },
       {
-        "code": "SOCY467",
-        "name": "Sociology of Education",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "Sociological analysis of educational institutions and their relation to society: goals and functions, the mechanisms of social control, and the impacts of stratification and social change. Study of the school as a formal organization, and the roles and subcultures of teachers and students.",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Meredith Kleykamp"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "TuTh",
-                    "start_time": [
-                      11,
-                      0,
-                      "Am"
-                    ],
-                    "end_time": [
-                      12,
-                      15,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "ASY",
-                    "3207"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
         "code": "SOCY475",
         "name": "Sociology of Emotions",
         "credits": {
@@ -290967,20 +291443,17 @@
                   "classtime": {
                     "days": "TuTh",
                     "start_time": [
-                      2,
-                      0,
+                      12,
+                      30,
                       "Pm"
                     ],
                     "end_time": [
-                      3,
-                      15,
+                      1,
+                      45,
                       "Pm"
                     ]
                   },
-                  "location": [
-                    "ASY",
-                    "3203"
-                  ]
+                  "location": null
                 }
               }
             ]
@@ -292897,7 +293370,8 @@
                     "3736"
                   ]
                 }
-              }
+              },
+              "OnlineAsync"
             ]
           }
         ]
@@ -293052,7 +293526,10 @@
                       "Am"
                     ]
                   },
-                  "location": null
+                  "location": [
+                    "PAC",
+                    "3736"
+                  ]
                 }
               },
               "OnlineAsync"
@@ -293852,8 +294329,8 @@
                     ]
                   },
                   "location": [
-                    "VMH",
-                    "1207"
+                    "LEF",
+                    "1220"
                   ]
                 }
               }
@@ -294848,44 +295325,6 @@
         ]
       },
       {
-        "code": "TLPL406",
-        "name": "Teaching and Learning Mathematics in the Elementary School, Part 1",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "Focuses on teaching and learning whole numbers. Special emphasis will be placed on developing equitable teaching practices that enable culturally and linguistically diverse students to develop knowledge and skills that promote mathematical proficiency. Mathematical concepts: Content knowledge: some aspects of early numeracy, whole numbers and the four arithmetic operations, some aspects of algebraic thinking.",
-        "sections": [
-          {
-            "sec_code": "PXK1",
-            "instructors": [
-              "Carolina Napp-Avelli"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "Tu",
-                    "start_time": [
-                      5,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      8,
-                      0,
-                      "Pm"
-                    ]
-                  },
-                  "location": null
-                }
-              },
-              "OnlineAsync"
-            ]
-          }
-        ]
-      },
-      {
         "code": "TLPL413",
         "name": "Teaching and Learning Middle School Mathematics",
         "credits": {
@@ -295654,82 +296093,6 @@
                   ]
                 }
               }
-            ]
-          }
-        ]
-      },
-      {
-        "code": "TLPL460",
-        "name": "Materials and Instruction for Creating Skilled and Motivated Readers, Part I",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "Selecting, evaluating, and using a variety of materials and instructional strategies to create skilled and motivated readers in the elementary grades; Topics include emergent literacy, vocabulary development, reading comprehension and oral reading fluency in diverse classroom settings.",
-        "sections": [
-          {
-            "sec_code": "PXK2",
-            "instructors": [
-              "Theresa Robinson"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "WTh",
-                    "start_time": [
-                      5,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      8,
-                      0,
-                      "Pm"
-                    ]
-                  },
-                  "location": null
-                }
-              },
-              "OnlineAsync"
-            ]
-          }
-        ]
-      },
-      {
-        "code": "TLPL461",
-        "name": "Materials and Instruction for Creating Skilled and Motivated Readers, Part II",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "Selecting, evaluating, and using a variety of materials to create skilled and motivated readers in the elementary grades, particularly in diverse classroom settings; Topics include word analysis, spelling, writing, reading comprehension strategies, directed reading lessons, and explicit instruction.",
-        "sections": [
-          {
-            "sec_code": "PXK2",
-            "instructors": [
-              "Instructor: TBA"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "WTh",
-                    "start_time": [
-                      5,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      8,
-                      0,
-                      "Pm"
-                    ]
-                  },
-                  "location": null
-                }
-              },
-              "OnlineAsync"
             ]
           }
         ]
@@ -296641,33 +297004,6 @@
                 }
               }
             ]
-          },
-          {
-            "sec_code": "PXK1",
-            "instructors": [
-              "Rebecca Silverman"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "W",
-                    "start_time": [
-                      5,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      8,
-                      0,
-                      "Pm"
-                    ]
-                  },
-                  "location": null
-                }
-              },
-              "OnlineAsync"
-            ]
           }
         ]
       },
@@ -296772,19 +297108,19 @@
                   "classtime": {
                     "days": "W",
                     "start_time": [
-                      1,
-                      15,
+                      5,
+                      0,
                       "Pm"
                     ],
                     "end_time": [
-                      4,
-                      0,
+                      7,
+                      45,
                       "Pm"
                     ]
                   },
                   "location": [
-                    "ESJ",
-                    "1309"
+                    "EDU",
+                    "2102"
                   ]
                 }
               }
@@ -296969,47 +297305,6 @@
                   ]
                 }
               }
-            ]
-          }
-        ]
-      },
-      {
-        "code": "TLPL678",
-        "name": "Professional Seminar in Education",
-        "credits": {
-          "Range": [
-            1,
-            3
-          ]
-        },
-        "gen_eds": null,
-        "description": "",
-        "sections": [
-          {
-            "sec_code": "PXK2",
-            "instructors": [
-              "Theresa Robinson"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "Tu",
-                    "start_time": [
-                      5,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      7,
-                      0,
-                      "Pm"
-                    ]
-                  },
-                  "location": null
-                }
-              },
-              "OnlineAsync"
             ]
           }
         ]
@@ -297202,47 +297497,6 @@
                   ]
                 }
               }
-            ]
-          }
-        ]
-      },
-      {
-        "code": "TLPL698",
-        "name": "Conducting Research on Teaching",
-        "credits": {
-          "Range": [
-            1,
-            3
-          ]
-        },
-        "gen_eds": null,
-        "description": "",
-        "sections": [
-          {
-            "sec_code": "PXK1",
-            "instructors": [
-              "Theresa Robinson"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "Th",
-                    "start_time": [
-                      5,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      8,
-                      0,
-                      "Pm"
-                    ]
-                  },
-                  "location": null
-                }
-              },
-              "OnlineAsync"
             ]
           }
         ]
