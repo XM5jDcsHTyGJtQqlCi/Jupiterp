@@ -6240,6 +6240,46 @@
         ]
       },
       {
+        "code": "ANSC688M",
+        "name": "Special Topics; The Gut Microbiome",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Debabrata Biswas"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "TuTh",
+                    "start_time": [
+                      11,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      12,
+                      15,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "ANS",
+                    "0402"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
         "code": "ANSC688O",
         "name": "Special Topics; Advanced Nutritional Pathophysiology",
         "credits": {
@@ -17864,6 +17904,46 @@
         ]
       },
       {
+        "code": "ARTH488I",
+        "name": "Colloquium in Art History; Living in the shadow of Vesuvius",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "Tu",
+                    "start_time": [
+                      2,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      4,
+                      30,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "ASY",
+                    "3211"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
         "code": "ARTH488J",
         "name": "Colloquium in Art History; Japanese Art in the 20th Century: Empire,War &amp; Occupation",
         "credits": {
@@ -17890,46 +17970,6 @@
                     "end_time": [
                       12,
                       15,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "ASY",
-                    "3211"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "code": "ARTH488P",
-        "name": "Colloquium in Art History; Living in the shadow of Vesuvius",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "WHEN MT.VESUVIUS ERUPTED IN 79 CE, Roman cities along the Bay of Naples, such as Pompeii and Herculaneum, were completely buried by volcanic debris. Elite retreats for leisure, such as the villas at Oplontis and Stabiae, were also destroyed. This course will rediscover the lost cities and ancient monuments on the Bay of Naples the temples, theaters, baths , streets, and many houses to understand the infrastructure and daily life of these ancient cities and spaces. Surveys of area archaeological sites will help to contextualize these monuments within their regional and cultural landscape. Material and information will also be drawn from UMD's excavations at Stabiae.",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Maryl Gensheimer"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "Tu",
-                    "start_time": [
-                      2,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      4,
-                      30,
                       "Pm"
                     ]
                   },
@@ -25324,6 +25364,46 @@
         "sections": null
       },
       {
+        "code": "BIOE411",
+        "name": "Tissue Engineering",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "A review of the fundamental principles involved in the design of engineered tissues and organs. Both biological and engineering fundamentals will be considered.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Beatrice Kondo"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "MWF",
+                    "start_time": [
+                      1,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      1,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "KEB",
+                    "1200"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
         "code": "BIOE413",
         "name": "Stem Cell Engineering",
         "credits": {
@@ -25894,15 +25974,15 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "W",
+                    "days": "F",
                     "start_time": [
-                      5,
-                      0,
+                      2,
+                      15,
                       "Pm"
                     ],
                     "end_time": [
-                      6,
-                      15,
+                      3,
+                      30,
                       "Pm"
                     ]
                   },
@@ -28316,7 +28396,7 @@
         "description": "Students are provided with an introduction to the business value chain with an emphasis on inter-organizational and intra-organizational coordination of core business processes. Emphasis is on cross-functional integration and the efficient and effective management of core processes with an emphasis on marketing, operations and supply chain management.",
         "sections": [
           {
-            "sec_code": "FP02",
+            "sec_code": "0101",
             "instructors": [
               "Jon Crocker"
             ],
@@ -28363,7 +28443,7 @@
             ]
           },
           {
-            "sec_code": "FP03",
+            "sec_code": "0201",
             "instructors": [
               "Jon Crocker"
             ],
@@ -29807,15 +29887,6 @@
                 }
               }
             ]
-          },
-          {
-            "sec_code": "0301",
-            "instructors": [
-              "Instructor: TBA"
-            ],
-            "class_meetings": [
-              "Unspecified"
-            ]
           }
         ]
       },
@@ -30762,6 +30833,45 @@
         ]
       },
       {
+        "code": "BMGT230L",
+        "name": "Business Statistics",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": [
+          "FSAR"
+        ],
+        "description": "Introductory course in probabilistic and statistical concepts including descriptive statistics, set-theoretic development of probability, the properties of discrete and continuous random variables, sampling theory, estimation, hypothesis testing, regression and decision theory and the application of these concepts to problem solving in business and management.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Ilya Ryzhov"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "MW",
+                    "start_time": [
+                      9,
+                      30,
+                      "Am"
+                    ],
+                    "end_time": [
+                      10,
+                      45,
+                      "Am"
+                    ]
+                  },
+                  "location": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
         "code": "BMGT289D",
         "name": "Frauds, Scams, and Thefts: What, How and Why?",
         "credits": {
@@ -30970,46 +31080,6 @@
                   "location": [
                     "SQH",
                     "1103"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "code": "BMGT298E",
-        "name": "Special Topics in Business and Management; Challenge Your Thinking, Challenge the Conversation",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Protiti Dastidar"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "MW",
-                    "start_time": [
-                      2,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      3,
-                      15,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "TWS",
-                    "0205"
                   ]
                 }
               }
@@ -31281,7 +31351,7 @@
         "description": "Comprehensive overview of information systems (IS), which explores the strategic and tactical nature of IS. The basic concepts in analyzing and designing information systems for business applications will be presented. Aspects of data management such as databases, data warehousing, data analysis, and data mining will be analyzed, and the basics of web page and web site design will be outlined. Students will also be introduced to modern information systems infrastructure such as telecommunications, networks, and information systems security. Knowledge of Excel or a similar spreadsheet tool.",
         "sections": [
           {
-            "sec_code": "FP01",
+            "sec_code": "0101",
             "instructors": [
               "Zeinab Karake"
             ],
@@ -31310,7 +31380,7 @@
             ]
           },
           {
-            "sec_code": "FP02",
+            "sec_code": "0201",
             "instructors": [
               "Zeinab Karake"
             ],
@@ -31479,7 +31549,7 @@
           {
             "sec_code": "FP01",
             "instructors": [
-              "Peng Huang"
+              "John Bono"
             ],
             "class_meetings": [
               {
@@ -33381,12 +33451,12 @@
                   "classtime": {
                     "days": "MW",
                     "start_time": [
-                      12,
+                      3,
                       30,
                       "Pm"
                     ],
                     "end_time": [
-                      1,
+                      4,
                       45,
                       "Pm"
                     ]
@@ -35286,7 +35356,7 @@
           {
             "sec_code": "FP01",
             "instructors": [
-              "Kunpeng Zhang"
+              "Lauren Rhue"
             ],
             "class_meetings": [
               {
@@ -35699,22 +35769,19 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "MW",
+                    "days": "TuTh",
                     "start_time": [
-                      5,
-                      0,
+                      3,
+                      30,
                       "Pm"
                     ],
                     "end_time": [
-                      6,
-                      50,
+                      4,
+                      45,
                       "Pm"
                     ]
                   },
-                  "location": [
-                    "VMH",
-                    "2203"
-                  ]
+                  "location": null
                 }
               }
             ]
@@ -36072,46 +36139,6 @@
                   "location": [
                     "BLD2",
                     "3022"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "code": "BMGT428J",
-        "name": "Special Topics in Accounting; Accounting Advisory for Closely Held Businesses",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "Prerequisites: BMGT220 and BMGT340. Restricted to Accounting and Finance majors.",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Brent Solomon"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "TuTh",
-                    "start_time": [
-                      3,
-                      30,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      4,
-                      45,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "VMH",
-                    "2509"
                   ]
                 }
               }
@@ -61540,61 +61567,6 @@
         ]
       },
       {
-        "code": "CCJS310",
-        "name": "Criminal Investigations",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "An introduction to modern methods used in detection, investigation, and solution of crime. Students will be taught basic and advanced investigative techniques utilized by law enforcement agencies. Analysis of actual cases will be used to demonstrate practical uses of these techniques.",
-        "sections": [
-          {
-            "sec_code": "ESG1",
-            "instructors": [
-              "Nicole Romeiser"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "Tu",
-                    "start_time": [
-                      9,
-                      30,
-                      "Am"
-                    ],
-                    "end_time": [
-                      10,
-                      45,
-                      "Am"
-                    ]
-                  },
-                  "location": [
-                    "BLD3",
-                    "2225"
-                  ]
-                }
-              },
-              {
-                "OnlineSync": {
-                  "days": "Th",
-                  "start_time": [
-                    9,
-                    30,
-                    "Am"
-                  ],
-                  "end_time": [
-                    10,
-                    45,
-                    "Am"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
         "code": "CCJS318C",
         "name": "Special Topics in Criminology &amp; Criminal Justice; Public Speaking for Criminal Justice Professionals",
         "credits": {
@@ -61627,46 +61599,6 @@
                   "location": [
                     "MMH",
                     "2401"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "code": "CCJS318G",
-        "name": "Special Topics in Criminology &amp; Criminal Justice; Introduction to Forensic Science",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "",
-        "sections": [
-          {
-            "sec_code": "ESG1",
-            "instructors": [
-              "Jennifer Karschner"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "W",
-                    "start_time": [
-                      5,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      7,
-                      30,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "BLD2",
-                    "3052"
                   ]
                 }
               }
@@ -61840,46 +61772,6 @@
                   "location": [
                     "TYD",
                     "2106"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "code": "CCJS330",
-        "name": "Contemporary Criminological Issues",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "Topics may include career criminals, prison overcrowding, prediction, ecological studies of crimes, family and delinquency, entrepreneurship in criminal justice and criminology, and similar criminological problems.",
-        "sections": [
-          {
-            "sec_code": "ESG1",
-            "instructors": [
-              "Edward Pallas"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "Th",
-                    "start_time": [
-                      2,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      4,
-                      30,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "BLD3",
-                    "3240"
                   ]
                 }
               }
@@ -62299,35 +62191,6 @@
                 }
               }
             ]
-          },
-          {
-            "sec_code": "ESG1",
-            "instructors": [
-              "Alan Drew"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "Tu",
-                    "start_time": [
-                      9,
-                      30,
-                      "Am"
-                    ],
-                    "end_time": [
-                      12,
-                      0,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "BLD3",
-                    "2226"
-                  ]
-                }
-              }
-            ]
           }
         ]
       },
@@ -62343,46 +62206,6 @@
         "gen_eds": null,
         "description": "Prerequisites: CCJS 105 or CRIM 220; and CCJS 350 or CRIM 450; and permission of department. For majors only.",
         "sections": null
-      },
-      {
-        "code": "CCJS360",
-        "name": "Victimology",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "Overview of the history and theory of victimology.  Analysis of victimization patterns with special emphasis on types of victims and crimes. The interaction between victims of crime and the criminal justice system with respect to the role of the victim and the services offered to the victim.",
-        "sections": [
-          {
-            "sec_code": "ESG1",
-            "instructors": [
-              "Cortney Fisher"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "M",
-                    "start_time": [
-                      9,
-                      30,
-                      "Am"
-                    ],
-                    "end_time": [
-                      12,
-                      0,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "BLD3",
-                    "3240"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
       },
       {
         "code": "CCJS370",
@@ -62800,47 +62623,6 @@
         ]
       },
       {
-        "code": "CCJS440",
-        "name": "Security Administration",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "Designed to introduce students to the complex issues of Security Administration and the critical terrorism issues facing the nation. Emphasis is placed on understanding the historical and contemporary issues effecting U.S. Counterterrorism Policy. It also explores the challenges facing today's security administrators including: ethics, classified information, intelligence, terrorist organizations and incidents, physical and personnel security, transportation and border security issues.",
-        "sections": [
-          {
-            "sec_code": "ESG1",
-            "instructors": [
-              "Richard Harris"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "Th",
-                    "start_time": [
-                      12,
-                      30,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      1,
-                      45,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "BLD3",
-                    "2225"
-                  ]
-                }
-              },
-              "OnlineAsync"
-            ]
-          }
-        ]
-      },
-      {
         "code": "CCJS450",
         "name": "Advanced Juvenile Delinquency",
         "credits": {
@@ -63043,41 +62825,6 @@
         ]
       },
       {
-        "code": "CCJS461",
-        "name": "Psychology of Criminal Behavior",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "Biological, environmental, and personality factors which influence criminal behaviors. Biophysiology and crime, stress and crime, maladjustment patterns, psychoses, personality disorders, aggression and violent crime, sex-motivated crime and sexual deviations, alcohol and drug abuse, and criminal behavior.",
-        "sections": [
-          {
-            "sec_code": "ESG1",
-            "instructors": [
-              "Robin Shusko"
-            ],
-            "class_meetings": [
-              {
-                "OnlineSync": {
-                  "days": "M",
-                  "start_time": [
-                    5,
-                    0,
-                    "Pm"
-                  ],
-                  "end_time": [
-                    6,
-                    15,
-                    "Pm"
-                  ]
-                }
-              },
-              "OnlineAsync"
-            ]
-          }
-        ]
-      },
-      {
         "code": "CCJS489H",
         "name": "Honors Thesis Research",
         "credits": {
@@ -63110,208 +62857,6 @@
                   "location": [
                     "LEF",
                     "1221"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "code": "CCJS498I",
-        "name": "Selected Topics in Criminology and Criminal Justice; Digital Forensics",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "",
-        "sections": [
-          {
-            "sec_code": "ESG1",
-            "instructors": [
-              "John Conroy",
-              "Michael Yu"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "W",
-                    "start_time": [
-                      2,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      4,
-                      30,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "BLD3",
-                    "2216"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "code": "CCJS498K",
-        "name": "Selected Topics in Criminology and Criminal Justice; Child Abuse Investigations",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "",
-        "sections": [
-          {
-            "sec_code": "ESG1",
-            "instructors": [
-              "Louis Morlier"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "Tu",
-                    "start_time": [
-                      3,
-                      30,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      6,
-                      0,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "BLD3",
-                    "2225"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "code": "CCJS498P",
-        "name": "Selected Topics in Criminology and Criminal Justice; Truth and Justice in the Disinformation Era",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "",
-        "sections": [
-          {
-            "sec_code": "ESG1",
-            "instructors": [
-              "Steve Sin"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "Th",
-                    "start_time": [
-                      9,
-                      30,
-                      "Am"
-                    ],
-                    "end_time": [
-                      12,
-                      0,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "BLD3",
-                    "2225"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "code": "CCJS498V",
-        "name": "Selected Topics in Criminology and Criminal Justice; Use of Force",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "",
-        "sections": [
-          {
-            "sec_code": "ESG1",
-            "instructors": [
-              "Kristina Hedgepeth"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "M",
-                    "start_time": [
-                      12,
-                      30,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      1,
-                      45,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "BLD3",
-                    "2226"
-                  ]
-                }
-              },
-              "OnlineAsync"
-            ]
-          }
-        ]
-      },
-      {
-        "code": "CCJS498Z",
-        "name": "Selected Topics in Criminology and Criminal Justice; A Matter of Life and Death: Criminal Sentencing Issues",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "",
-        "sections": [
-          {
-            "sec_code": "ESG1",
-            "instructors": [
-              "James Trusty"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "Tu",
-                    "start_time": [
-                      6,
-                      30,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      9,
-                      0,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "BLD3",
-                    "4212"
                   ]
                 }
               }
@@ -105668,7 +105213,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Katie Burkhouse"
+              "Colleen O'Neal"
             ],
             "class_meetings": [
               {
@@ -110538,7 +110083,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Veronica Kang"
+              "Instructor: TBA"
             ],
             "class_meetings": [
               {
@@ -142381,6 +141926,46 @@
         ]
       },
       {
+        "code": "ENGL403",
+        "name": "Shakespeare: The Early Works",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "Close study of selected works from the first half of Shakespeare's career. Generic issues of early histories, comedies, tragedies. Language, theme, dramatic technique, sources, and early modern English social-historical context.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "David Simon"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "TuTh",
+                    "start_time": [
+                      12,
+                      30,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      1,
+                      45,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "TWS",
+                    "1320"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
         "code": "ENGL412",
         "name": "Literature of the Seventeenth Century, 1600-1660",
         "credits": {
@@ -142746,46 +142331,6 @@
                   "location": [
                     "TWS",
                     "3132"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "code": "ENGL478A",
-        "name": "Selected Topics in Literature before 1800; Comedy and Cruelty",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "Prerequisite: Two English courses in literature; or permission of ARHU-English department.",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "David Simon"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "TuTh",
-                    "start_time": [
-                      12,
-                      30,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      1,
-                      45,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "TWS",
-                    "1320"
                   ]
                 }
               }
@@ -160057,7 +159602,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Kendyl Oliver"
+              "Anna Lacy"
             ],
             "class_meetings": [
               {
@@ -176238,7 +175783,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Tyler Huddleston"
+              "Bailey Loughlin"
             ],
             "class_meetings": [
               {
@@ -203544,36 +203089,6 @@
             ]
           },
           {
-            "sec_code": "0105",
-            "instructors": [
-              "Instructor: TBA"
-            ],
-            "class_meetings": [
-              "OnlineAsync",
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "F",
-                    "start_time": [
-                      1,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      1,
-                      50,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "HBK",
-                    "0105"
-                  ]
-                }
-              }
-            ]
-          },
-          {
             "sec_code": "ESG1",
             "instructors": [
               "Instructor: TBA"
@@ -203814,46 +203329,6 @@
         ]
       },
       {
-        "code": "INST402",
-        "name": "Designing Patient-Centered Technologies",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "Companies have created a vast array of apps and other technologies for understanding managing personal health and wellness, but many of them have been created with little understanding of audience needs or potential ethical issues. Course introduces students to the unique challenges of studying people's health and wellness needs as well as designing and evaluating technologies to meet those needs.",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Instructor: TBA"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "TuTh",
-                    "start_time": [
-                      12,
-                      30,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      1,
-                      45,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "HBK",
-                    "0302H"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
         "code": "INST406",
         "name": "Cross Disciplinary Communication Lab",
         "credits": {
@@ -203981,61 +203456,6 @@
                   "location": [
                     "HBK",
                     "0103"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "code": "INST408Z",
-        "name": "Special Topics in Information Science; Creative Coding",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "This course studies computational and data-driven tools for writing poetry and fiction. The focus is on experimental writing with computers, including digital fiction and poetry. Students will also explore novel forms of collaboration with the computer, such as using an AI-generated passage of text as the seed for a more conventionally authored short story; writing a poem that contains lines and stanzas scored either ridiculously high or low by sentiment algorithms; using paper rather than screens as a medium for computational display.",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Instructor: TBA"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "Tu",
-                    "start_time": [
-                      2,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      3,
-                      15,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "HBK",
-                    "0105"
-                  ]
-                }
-              },
-              {
-                "OnlineSync": {
-                  "days": "Th",
-                  "start_time": [
-                    2,
-                    0,
-                    "Pm"
-                  ],
-                  "end_time": [
-                    3,
-                    15,
-                    "Pm"
                   ]
                 }
               }
@@ -205041,6 +204461,29 @@
         ]
       },
       {
+        "code": "INST608T",
+        "name": "Special Topics in Information Studies; Trauma-Informed Librarianship",
+        "credits": {
+          "Range": [
+            1,
+            3
+          ]
+        },
+        "gen_eds": null,
+        "description": "",
+        "sections": [
+          {
+            "sec_code": "IM01",
+            "instructors": [
+              "Renee Hill"
+            ],
+            "class_meetings": [
+              "OnlineAsync"
+            ]
+          }
+        ]
+      },
+      {
         "code": "INST610",
         "name": "Information Ethics",
         "credits": {
@@ -205375,6 +204818,46 @@
                 }
               },
               "OnlineAsync"
+            ]
+          }
+        ]
+      },
+      {
+        "code": "INST643",
+        "name": "Curation in Cultural Institutions",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "An overview of the principles, practices, and current debates in the management, care and representation of digital artifacts in libraries, archives, and museums.",
+        "sections": [
+          {
+            "sec_code": "IM01",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "W",
+                    "start_time": [
+                      2,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      4,
+                      45,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "MTH",
+                    "0307"
+                  ]
+                }
+              }
             ]
           }
         ]
@@ -205857,6 +205340,46 @@
         ]
       },
       {
+        "code": "INST756",
+        "name": "Information Risk Management",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "Looks at information system threats, vulnerabilities, risk assessment and management. Explores how regulations scope and define what is considered to be protected information. Considers how data assets are assessed and classified in terms of their levels of sensitivity. Discusses specifying data protection policies and the techniques for enforcing compliance with those policies.",
+        "sections": [
+          {
+            "sec_code": "IM01",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "Tu",
+                    "start_time": [
+                      11,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      1,
+                      45,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "HBK",
+                    "0125"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
         "code": "INST760",
         "name": "Data Visualization",
         "credits": {
@@ -205874,7 +205397,7 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "Tu",
+                    "days": "W",
                     "start_time": [
                       2,
                       0,
@@ -205887,8 +205410,58 @@
                     ]
                   },
                   "location": [
+                    "MTH",
+                    "0305"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "sec_code": "IM02",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              "OnlineAsync"
+            ]
+          }
+        ]
+      },
+      {
+        "code": "INST771",
+        "name": "Foundations of Cybersecurity",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "Explores the foundational concepts of cybersecurity including the Threat Landscape, the evolution and structures of the global telecommunications network, key communication protocols and foundations of networks, the history, culture and emergence of the hacking process, and the core motivations and tactics of threat actors.",
+        "sections": [
+          {
+            "sec_code": "IM01",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              "OnlineAsync",
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "Tu",
+                    "start_time": [
+                      10,
+                      15,
+                      "Am"
+                    ],
+                    "end_time": [
+                      12,
+                      15,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
                     "HBK",
-                    "0115"
+                    "0302H"
                   ]
                 }
               }
@@ -208389,7 +207962,7 @@
           {
             "sec_code": "0301",
             "instructors": [
-              "Christoph Mergerson"
+              "Instructor: TBA"
             ],
             "class_meetings": [
               {
@@ -208497,7 +208070,7 @@
           {
             "sec_code": "0601",
             "instructors": [
-              "Instructor: TBA"
+              "Christoph Mergerson"
             ],
             "class_meetings": [
               {
@@ -210895,7 +210468,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Instructor: TBA"
+              "Ryan Little"
             ],
             "class_meetings": [
               {
@@ -211221,7 +210794,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Instructor: TBA"
+              "Linda Steiner"
             ],
             "class_meetings": [
               {
@@ -212415,8 +211988,29 @@
             ],
             "class_meetings": [
               {
+                "InPerson": {
+                  "classtime": {
+                    "days": "Tu",
+                    "start_time": [
+                      2,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      3,
+                      15,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "KNI",
+                    "3202"
+                  ]
+                }
+              },
+              {
                 "OnlineSync": {
-                  "days": "Tu",
+                  "days": "Th",
                   "start_time": [
                     2,
                     0,
@@ -212428,8 +212022,7 @@
                     "Pm"
                   ]
                 }
-              },
-              "OnlineAsync"
+              }
             ]
           }
         ]
@@ -212496,21 +212089,27 @@
           {
             "sec_code": "0301",
             "instructors": [
-              "Daniel Trielli Paiva Da Silva"
+              "Ryan Little"
             ],
             "class_meetings": [
               {
-                "OnlineSync": {
-                  "days": "TuTh",
-                  "start_time": [
-                    3,
-                    20,
-                    "Pm"
-                  ],
-                  "end_time": [
-                    5,
-                    10,
-                    "Pm"
+                "InPerson": {
+                  "classtime": {
+                    "days": "TuTh",
+                    "start_time": [
+                      12,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      1,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "KNI",
+                    "2107"
                   ]
                 }
               }
@@ -218300,21 +217899,21 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "M",
+                    "days": "TuTh",
                     "start_time": [
-                      8,
-                      0,
-                      "Am"
+                      12,
+                      30,
+                      "Pm"
                     ],
                     "end_time": [
-                      10,
-                      30,
-                      "Am"
+                      1,
+                      45,
+                      "Pm"
                     ]
                   },
                   "location": [
-                    "SPH",
-                    "0303"
+                    "CCC",
+                    "1111"
                   ]
                 }
               }
@@ -218340,21 +217939,21 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "M",
+                    "days": "TuTh",
                     "start_time": [
-                      8,
-                      0,
-                      "Am"
+                      12,
+                      30,
+                      "Pm"
                     ],
                     "end_time": [
-                      10,
-                      30,
-                      "Am"
+                      1,
+                      45,
+                      "Pm"
                     ]
                   },
                   "location": [
-                    "SPH",
-                    "0303"
+                    "CCC",
+                    "1111"
                   ]
                 }
               }
@@ -221758,7 +221357,7 @@
             "class_meetings": [
               {
                 "OnlineSync": {
-                  "days": "MW",
+                  "days": "MWF",
                   "start_time": [
                     10,
                     0,
@@ -221780,7 +221379,7 @@
                     "Am"
                   ],
                   "end_time": [
-                    10,
+                    9,
                     50,
                     "Am"
                   ]
@@ -222176,6 +221775,35 @@
             ],
             "class_meetings": [
               "OnlineAsync"
+            ]
+          },
+          {
+            "sec_code": "IM02",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "W",
+                    "start_time": [
+                      6,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      8,
+                      45,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "HBK",
+                    "0302H"
+                  ]
+                }
+              }
             ]
           }
         ]
@@ -264769,9 +264397,9 @@
                       "Am"
                     ],
                     "end_time": [
-                      12,
-                      15,
-                      "Pm"
+                      11,
+                      50,
+                      "Am"
                     ]
                   },
                   "location": [
@@ -265201,6 +264829,26 @@
         ]
       },
       {
+        "code": "PHYS406",
+        "name": "Experimental Research Development",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "Part I of a two-semester, independent, experimental research project supervised by a faculty mentor. The student participates significantly in experimental design, set-up, and collection and analysis of real, physical data, including the evaluation of experimental uncertainties. The student maintains a lab notebook and completes an end-of-semester progress report.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Carter Hall"
+            ],
+            "class_meetings": [
+              "Unspecified"
+            ]
+          }
+        ]
+      },
+      {
         "code": "PHYS407",
         "name": "Undergraduate Experimental Research",
         "credits": {
@@ -265249,27 +264897,6 @@
                     "end_time": [
                       12,
                       15,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "PHY",
-                    "1204"
-                  ]
-                }
-              },
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "F",
-                    "start_time": [
-                      1,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      1,
-                      50,
                       "Pm"
                     ]
                   },
@@ -265597,67 +265224,6 @@
                   "location": [
                     "PHY",
                     "3214"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "code": "PHYS495",
-        "name": "Contemporary Data Acquisition Systems",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "A survey of digital data acquisition techniques and associated hardware, with an emphasis on boolean algebra, logic gates, hexadecimal representation, finite state machines, and the Verilog Hardware Description Language (HDL). The lab will make use of Raspberry Pi microprocessors and FPGA development boards.",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Drew Baden"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "F",
-                    "start_time": [
-                      2,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      2,
-                      50,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "PHY",
-                    "3321"
-                  ]
-                }
-              },
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "Th",
-                    "start_time": [
-                      2,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      5,
-                      20,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "PHY",
-                    "3321"
                   ]
                 }
               }
@@ -266413,46 +265979,6 @@
                   "location": [
                     "PSC",
                     "3150"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "code": "PHYS761",
-        "name": "Plasma Physics I: Survey",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "A detailed study of plasma physics. The first semester treats particle orbit theory, magnetohydrodynamics, plasma waves, and transport phenomena.",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Thomas Antonsen"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "TuTh",
-                    "start_time": [
-                      11,
-                      0,
-                      "Am"
-                    ],
-                    "end_time": [
-                      12,
-                      15,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "HBK",
-                    "0125"
                   ]
                 }
               }
@@ -269740,7 +269266,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Bill Phillips",
+              "William Phillips",
               "Kayla Griffith"
             ],
             "class_meetings": [
@@ -269782,7 +269308,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Bill Phillips"
+              "William Phillips"
             ],
             "class_meetings": [
               {
@@ -269811,7 +269337,7 @@
           {
             "sec_code": "0102",
             "instructors": [
-              "Bill Phillips"
+              "William Phillips"
             ],
             "class_meetings": [
               {
@@ -269840,7 +269366,7 @@
           {
             "sec_code": "0103",
             "instructors": [
-              "Bill Phillips"
+              "William Phillips"
             ],
             "class_meetings": [
               {
@@ -269869,7 +269395,7 @@
           {
             "sec_code": "0104",
             "instructors": [
-              "Bill Phillips"
+              "William Phillips"
             ],
             "class_meetings": [
               {
@@ -270023,7 +269549,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "John Erwin"
+              "Instructor: TBA"
             ],
             "class_meetings": [
               {
@@ -270168,7 +269694,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "John Erwin"
+              "Instructor: TBA"
             ],
             "class_meetings": [
               {
@@ -270197,7 +269723,7 @@
           {
             "sec_code": "0102",
             "instructors": [
-              "John Erwin"
+              "Instructor: TBA"
             ],
             "class_meetings": [
               {
@@ -270593,7 +270119,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Bill Phillips"
+              "William Phillips"
             ],
             "class_meetings": [
               "OnlineAsync",
@@ -270785,7 +270311,7 @@
           {
             "sec_code": "4401",
             "instructors": [
-              "Bill Phillips"
+              "William Phillips"
             ],
             "class_meetings": [
               "Unspecified"
@@ -277585,46 +277111,6 @@
                   "location": [
                     "BPS",
                     "1140A"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "code": "PSYC798N",
-        "name": "Graduate Seminar; NEUROBIOLOGY OF DRUG RELAPSE: FROM GENE TO BEHAVIOR",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Anna Li"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "W",
-                    "start_time": [
-                      12,
-                      30,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      3,
-                      0,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "BPS",
-                    "1232"
                   ]
                 }
               }
