@@ -10741,7 +10741,7 @@
           "Amount": 3
         },
         "gen_eds": null,
-        "description": "Prerequisite: ARAB305.<br><br> Taught in Arabic.",
+        "description": "Prerequisite: ARAB305.<br><br> Introduction to the history, politics and social life of Yemen. Engages students with Yemeni dialect. Taught in Arabic.",
         "sections": [
           {
             "sec_code": "0101",
@@ -10781,7 +10781,7 @@
           "Amount": 3
         },
         "gen_eds": null,
-        "description": "Prerequisite: ARAB305 and permission of department.",
+        "description": "Prerequisite: ARAB305 and permission of department.<br><br> Introduction to the history, politics and social life of Morocco. Engages students with Moroccan dialect.",
         "sections": [
           {
             "sec_code": "0101",
@@ -11037,7 +11037,7 @@
           {
             "sec_code": "FC01",
             "instructors": [
-              "William Wyllie"
+              "Michael Abrams"
             ],
             "class_meetings": [
               {
@@ -11306,7 +11306,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Adan Ramos"
+              "Adan Ramos",
+              "Peter Wilson"
             ],
             "class_meetings": [
               {
@@ -11350,7 +11351,8 @@
           {
             "sec_code": "0102",
             "instructors": [
-              "Adan Ramos"
+              "Adan Ramos",
+              "Peter Wilson"
             ],
             "class_meetings": [
               {
@@ -11394,7 +11396,8 @@
           {
             "sec_code": "0103",
             "instructors": [
-              "Adan Ramos"
+              "Adan Ramos",
+              "Peter Wilson"
             ],
             "class_meetings": [
               {
@@ -11438,7 +11441,8 @@
           {
             "sec_code": "0104",
             "instructors": [
-              "Adan Ramos"
+              "Adan Ramos",
+              "Peter Wilson"
             ],
             "class_meetings": [
               {
@@ -11482,7 +11486,8 @@
           {
             "sec_code": "0105",
             "instructors": [
-              "Adan Ramos"
+              "Adan Ramos",
+              "Peter Wilson"
             ],
             "class_meetings": [
               {
@@ -11526,7 +11531,8 @@
           {
             "sec_code": "0106",
             "instructors": [
-              "Adan Ramos"
+              "Adan Ramos",
+              "Peter Wilson"
             ],
             "class_meetings": [
               {
@@ -11603,7 +11609,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Michael Abrams"
+              "Adan Ramos"
             ],
             "class_meetings": [
               {
@@ -11643,7 +11649,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Daniel Curry"
+              "Adam Ainslie"
             ],
             "class_meetings": [
               {
@@ -11681,9 +11687,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Kenneth Filler",
-              "Marques King",
-              "Lindsey May"
+              "Kenneth Filler"
             ],
             "class_meetings": [
               {
@@ -12182,7 +12186,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Jennifer Xu"
+              "Instructor: TBA"
             ],
             "class_meetings": [
               {
@@ -12222,7 +12226,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Michael Binder"
+              "Instructor: TBA"
             ],
             "class_meetings": [
               {
@@ -12262,7 +12266,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Jennifer Xu"
+              "Instructor: TBA"
             ],
             "class_meetings": [
               {
@@ -12712,10 +12716,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Michael Binder",
-              "Jason Neal",
-              "Justin Eifert",
-              "Mostafa Fakharifar"
+              "Instructor: TBA"
             ],
             "class_meetings": [
               {
@@ -50600,8 +50601,8 @@
                     ]
                   },
                   "location": [
-                    "VMH",
-                    "1203"
+                    "ATL",
+                    "2324"
                   ]
                 }
               },
@@ -50622,7 +50623,7 @@
                   },
                   "location": [
                     "PLS",
-                    "1168"
+                    "1115"
                   ]
                 }
               }
@@ -50650,8 +50651,8 @@
                     ]
                   },
                   "location": [
-                    "TWS",
-                    "0201"
+                    "ATL",
+                    "2324"
                   ]
                 }
               },
@@ -50673,6 +50674,106 @@
                   "location": [
                     "PLS",
                     "1119"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "sec_code": "0103",
+            "instructors": [
+              "Jacob Coutts"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "MW",
+                    "start_time": [
+                      10,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      10,
+                      50,
+                      "Am"
+                    ]
+                  },
+                  "location": [
+                    "ATL",
+                    "2324"
+                  ]
+                }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "W",
+                    "start_time": [
+                      2,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      3,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "MTH",
+                    "B0425"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "sec_code": "0104",
+            "instructors": [
+              "Jacob Coutts"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "MW",
+                    "start_time": [
+                      10,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      10,
+                      50,
+                      "Am"
+                    ]
+                  },
+                  "location": [
+                    "ATL",
+                    "2324"
+                  ]
+                }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "F",
+                    "start_time": [
+                      2,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      3,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "PLS",
+                    "1115"
                   ]
                 }
               }
@@ -50759,17 +50860,23 @@
                 }
               },
               {
-                "OnlineSync": {
-                  "days": "Tu",
-                  "start_time": [
-                    9,
-                    30,
-                    "Am"
-                  ],
-                  "end_time": [
-                    10,
-                    45,
-                    "Am"
+                "InPerson": {
+                  "classtime": {
+                    "days": "Tu",
+                    "start_time": [
+                      9,
+                      30,
+                      "Am"
+                    ],
+                    "end_time": [
+                      10,
+                      45,
+                      "Am"
+                    ]
+                  },
+                  "location": [
+                    "TYD",
+                    "1102"
                   ]
                 }
               }
@@ -77221,12 +77328,12 @@
       },
       {
         "code": "CHIN418V",
-        "name": "Special Topics in Contemporary Chinese Fiction and Film; Chinese Machines: Global Media",
+        "name": "Special Topics in Contemporary Chinese Fiction and Film; Chinese Machines, Global Media",
         "credits": {
           "Amount": 3
         },
         "gen_eds": null,
-        "description": "Cross-listed with CINE429V. Credit only granted for CHIN418V or CINE429V.",
+        "description": "Cross-listed with CINE429V. Credit only granted for CHIN418V or CINE429V.<br><br> Explores the working of Chinese machines as both a local reality and a global media form: how machines - cameras, computers, robots, and more - function as technological artifacts, media practices, and social apparatuses in the Chinese-speaking world and beyond. Topics include WeChat, databases, sex cyborgs, virtual idols, pandemic tech, and AI systems. Introduces students to a wide array of films, animation, video games, digital ephemera, internet memes, and social media events from PRC China, Hong Kong, Taiwan, and across the Asia Pacific.",
         "sections": [
           {
             "sec_code": "0101",
@@ -78555,12 +78662,12 @@
       },
       {
         "code": "CINE429V",
-        "name": "Special Topics in National/International Cinemas; Chinese Machines: Global Media",
+        "name": "Special Topics in National/International Cinemas; Chinese Machines, Global Media",
         "credits": {
           "Amount": 3
         },
         "gen_eds": null,
-        "description": "Cross-listed with CHIN418V. Credit only granted for CHIN418V or CINE429V.",
+        "description": "Cross-listed with CHIN418V. Credit only granted for CHIN418V or CINE429V.<br><br> Explores the working of Chinese machines as both a local reality and a global media form: how machines - cameras, computers, robots, and more - function as technological artifacts, media practices, and social apparatuses in the Chinese-speaking world and beyond. Topics include WeChat, databases, sex cyborgs, virtual idols, pandemic tech, and AI systems. Introduces students to a wide array of films, animation, video games, digital ephemera, internet memes, and social media events from PRC China, Hong Kong, Taiwan, and across the Asia Pacific.",
         "sections": [
           {
             "sec_code": "0101",
@@ -114784,8 +114891,8 @@
                     ]
                   },
                   "location": [
-                    "SPH",
-                    "0301"
+                    "EGR",
+                    "2154"
                   ]
                 }
               },
@@ -114834,8 +114941,8 @@
                     ]
                   },
                   "location": [
-                    "SPH",
-                    "0301"
+                    "EGR",
+                    "2154"
                   ]
                 }
               },
@@ -122338,7 +122445,7 @@
           "Amount": 3
         },
         "gen_eds": null,
-        "description": "",
+        "description": "Prerequisites: ENEE420 or ENEE425.<br><br> An introductory course on multimedia signal processing bringing real-world design experience to students using state-of-the-art multimedia software and hardware. Each week there will be one 75-minute lecture and three-hour design lab. Lectures will provide basic theories and principles on multimedia compression, processing, communications, security, and recognition.",
         "sections": [
           {
             "sec_code": "0101",
@@ -122399,7 +122506,7 @@
           "Amount": 3
         },
         "gen_eds": null,
-        "description": "Prerequisite: ENEE322; Electrical or Computer Engineering seniors in their last semester. Co-requisite: ENEE460 or ENEE463. The course involves students in the design,development, and application of autonomous robotic systems.The robots are 4 wheeled vehicles with on-board sensors (cameras, acoustic sensors),computers and wireless communications capabilities. The students work in teams to program the the robots to accomplish a task individually and in teams of 2 or more robots. Applications vary from semester to semester, including racing with passing, soccer, search and identify.",
+        "description": "Prerequisite: ENEE322; Electrical or Computer Engineering seniors in their last semester. Co-requisite: ENEE460.<br><br> The course involves students in the design,development, and application of autonomous robotic systems.The robots are 4 wheeled vehicles with on-board sensors (cameras, acoustic sensors),computers and wireless communications capabilities. The students work in teams to program the the robots to accomplish a task individually and in teams of 2 or more robots. Applications vary from semester to semester, including racing with passing, soccer, search and identify.",
         "sections": [
           {
             "sec_code": "0101",
@@ -122460,7 +122567,7 @@
           "Amount": 3
         },
         "gen_eds": null,
-        "description": "",
+        "description": "Prerequisite: C- or better in two of the following courses: ENEE303, ENEE304, ENEE305, ENEE307, ENEE313, ENEE322, ENEE323, ENEE324, ENEE350, ENEE380, ENEE381, ENEE382, or ENEE473; and must have senior standing.<br><br> Students will design and build small marine crafts (baby submarines) capable of communication, autonomous navigation, computer vision and swarm formations. Students will learn the fundamentals of underwater depth control, propulsion and dynamics, localization and navigation, wireless above and underwater communication and others. Students will utilize skills in microprocessors hardware/software codesign, electromagnetics, acoustics, optics, power, BLM techniques, image/video processing and controls, including elements of mechanical design. Teams will work together to specialize in various subsystems; and following standards for compatibility and systems integration. As an authentic design process mimicking product development, strict deadlines and milestones will be imposed and students may be expected to do work outside the regular meeting times.",
         "sections": [
           {
             "sec_code": "0101",
@@ -123811,7 +123918,7 @@
           "Amount": 3
         },
         "gen_eds": null,
-        "description": "",
+        "description": "Prerequisites: ENEE489Q or permission of instructor.<br><br> A guided investigation and seminar course, in which advanced undergraduates assess potentially transformative applications of quantum technology. Students work in teams of two or three, with faculty guidance, to explore the research landscape across disciplines of interest to them, in order to assess promising new approaches for interdisciplinary, translational, pre-start-up, and/or start-up-ready quantum technology. Students read the relevant literature, examine the needs of potential technology users, and interact as needed with relevant faculty, students, postdocs, and potential customers and investors. For each of two projects per student team during the semester, a \"case-study\" is generated to assess and recommend possible paths forward for the quantum technology being assessed. Results can be provided to the researchers whose technology is assessed; and may inform new interdisciplinary research or translation.",
         "sections": [
           {
             "sec_code": "0101",
@@ -138654,6 +138761,35 @@
             ]
           },
           {
+            "sec_code": "0801",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "MW",
+                    "start_time": [
+                      5,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      6,
+                      15,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "JMZ",
+                    "1117"
+                  ]
+                }
+              }
+            ]
+          },
+          {
             "sec_code": "1101",
             "instructors": [
               "Instructor: TBA"
@@ -144814,7 +144950,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Instructor: TBA"
+              "Davis McGregor"
             ],
             "class_meetings": [
               {
@@ -144858,7 +144994,7 @@
           {
             "sec_code": "0102",
             "instructors": [
-              "Instructor: TBA"
+              "Davis McGregor"
             ],
             "class_meetings": [
               {
@@ -144902,7 +145038,7 @@
           {
             "sec_code": "0103",
             "instructors": [
-              "Instructor: TBA"
+              "Davis McGregor"
             ],
             "class_meetings": [
               {
@@ -144946,7 +145082,7 @@
           {
             "sec_code": "0104",
             "instructors": [
-              "Instructor: TBA"
+              "Davis McGregor"
             ],
             "class_meetings": [
               {
@@ -145470,7 +145606,7 @@
             "sec_code": "0101",
             "instructors": [
               "Amir Riaz",
-              "Siddhartha Das"
+              "Damena Agonafer"
             ],
             "class_meetings": [
               {
@@ -145521,7 +145657,7 @@
             "sec_code": "0102",
             "instructors": [
               "Amir Riaz",
-              "Siddhartha Das"
+              "Damena Agonafer"
             ],
             "class_meetings": [
               {
@@ -145572,7 +145708,7 @@
             "sec_code": "0103",
             "instructors": [
               "Amir Riaz",
-              "Siddhartha Das"
+              "Damena Agonafer"
             ],
             "class_meetings": [
               {
@@ -145623,7 +145759,7 @@
             "sec_code": "0104",
             "instructors": [
               "Amir Riaz",
-              "Siddhartha Das"
+              "Damena Agonafer"
             ],
             "class_meetings": [
               {
@@ -148259,7 +148395,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Instructor: TBA"
+              "Siddhartha Das"
             ],
             "class_meetings": [
               {
@@ -148823,6 +148959,46 @@
                   "location": [
                     "ATL",
                     "1114"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "ENME808T",
+        "name": "Advanced Topics in Mechanical Engineering; Network Control Systems",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Yancy Diaz-Mercado"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "MW",
+                    "start_time": [
+                      3,
+                      30,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      4,
+                      45,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "EGR",
+                    "3102"
                   ]
                 }
               }
@@ -150854,67 +151030,6 @@
                   ]
                 }
               }
-            ]
-          }
-        ]
-      },
-      {
-        "code": "ENRE670",
-        "name": "Probabilistic Risk Assessment",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "Why study risk, sources of risk, overview of Risk Assessment and Risk Management, relation to System Safety and Reliability Engineering; measures, representation, communication, and perception of risk; overview of use of risk assessment results in decision making; overview of Probabilistic Risk Assessment (PRA) process; detailed converge of PRA methods including (1) methods for risk scenario development such as identification of initiators, event sequence diagrams, event trees, causal modeling (fault trees, influence diagrams, and hybrid methods), and simulation approaches; (2) methods of risk scenario likelihood assessment, including quantitative and qualitative approaches, as well as uncertainty modeling and analysis. Also covers methods for risk modeling of system hardware behavior, physical phenomena, human behavior, software behavior, organizational environment, and external physical environment. Additional core topics include risk model integration and quantification (Boolean-based, binary decsion diagram, Bayesian belief networks, and hybrid methods), simulation-based Dynamic PRA methods (discrete and continuous) and several examples of large scale PRAs for space missions, nuclear power, aviation and medical systems.",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Mohammad Modarres",
-              "Yunfei Zhao"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "Th",
-                    "start_time": [
-                      3,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      5,
-                      40,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "JMP",
-                    "2222"
-                  ]
-                }
-              }
-            ]
-          },
-          {
-            "sec_code": "ER01",
-            "instructors": [
-              "Mohammad Modarres",
-              "Yunfei Zhao"
-            ],
-            "class_meetings": [
-              "OnlineAsync"
-            ]
-          },
-          {
-            "sec_code": "RE01",
-            "instructors": [
-              "Mohammad Modarres",
-              "Yunfei Zhao"
-            ],
-            "class_meetings": [
-              "OnlineAsync"
             ]
           }
         ]
@@ -156508,27 +156623,7 @@
               "Instructor: TBA"
             ],
             "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "Tu",
-                    "start_time": [
-                      1,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      3,
-                      30,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "BLD3",
-                    "4211"
-                  ]
-                }
-              },
+              "Unspecified",
               "OnlineAsync"
             ]
           }
@@ -157166,7 +157261,6 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Eric Ciaramella",
               "Danusia Hubah"
             ],
             "class_meetings": [
@@ -157207,7 +157301,6 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Paul Maykish",
               "William Usher"
             ],
             "class_meetings": [
@@ -157369,7 +157462,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Instructor: TBA"
+              "Paul Maykish"
             ],
             "class_meetings": [
               {
@@ -161214,7 +161307,7 @@
           "Amount": 3
         },
         "gen_eds": null,
-        "description": "Prerequisite: FREN387. Taught in French.",
+        "description": "Prerequisite: FREN387.<br><br> Through texts and films, this course explores the construction of gender, race, ethnicity and identities in France and the French-speaking world from the post-World War II period to the present day. Taught in French.",
         "sections": [
           {
             "sec_code": "0101",
@@ -161294,7 +161387,7 @@
           "Amount": 3
         },
         "gen_eds": null,
-        "description": "",
+        "description": "Working with a mix of historiographical, literary, and political texts and images, this course explores the early modern French colonial imaginary in the Americas.",
         "sections": [
           {
             "sec_code": "0101",
@@ -164024,7 +164117,7 @@
           ]
         },
         "gen_eds": null,
-        "description": "",
+        "description": "Lecture and laboratory learning each week. A variable credit course that introduces field and laboratory analyses in environmental science. Individual learning contracts are developed with instructor<br><br> Students must pay a $300 laboratory materials fee",
         "sections": [
           {
             "sec_code": "0101",
@@ -168371,7 +168464,7 @@
           "Amount": 1
         },
         "gen_eds": null,
-        "description": "",
+        "description": "Instruction, demonstration and classroom practice under supervision of modern procedures in the presentation of elementary German courses to college age students.",
         "sections": [
           {
             "sec_code": "0101",
@@ -173707,16 +173800,16 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "Th",
+                    "days": "W",
                     "start_time": [
-                      11,
+                      10,
                       0,
                       "Am"
                     ],
                     "end_time": [
-                      12,
+                      11,
                       0,
-                      "Pm"
+                      "Am"
                     ]
                   },
                   "location": [
@@ -174425,7 +174518,7 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "Th",
+                    "days": "W",
                     "start_time": [
                       12,
                       30,
@@ -184568,7 +184661,7 @@
           "Amount": 3
         },
         "gen_eds": null,
-        "description": "",
+        "description": "Considers continental North America and the Caribbean as part of an integrated and interconnected colonial system. Spans from pre-Columbian indigenous societies to the Haitian Revolution. Key themes include: indigenous dispossession, racial slavery, creolization, struggles for power, authority, and dominion, development of Atlantic economies.",
         "sections": [
           {
             "sec_code": "0101",
@@ -186666,10 +186759,7 @@
                       "Pm"
                     ]
                   },
-                  "location": [
-                    "BLD3",
-                    "3206"
-                  ]
+                  "location": null
                 }
               }
             ]
@@ -188609,15 +188699,6 @@
         "sections": [
           {
             "sec_code": "0101",
-            "instructors": [
-              "Jenna Messman"
-            ],
-            "class_meetings": [
-              "OnlineAsync"
-            ]
-          },
-          {
-            "sec_code": "ESG1",
             "instructors": [
               "Jenna Messman"
             ],
@@ -191198,7 +191279,19 @@
             "class_meetings": [
               {
                 "InPerson": {
-                  "classtime": null,
+                  "classtime": {
+                    "days": "MW",
+                    "start_time": [
+                      10,
+                      30,
+                      "Am"
+                    ],
+                    "end_time": [
+                      11,
+                      45,
+                      "Am"
+                    ]
+                  },
                   "location": [
                     "YDH",
                     "0104A"
@@ -191518,6 +191611,46 @@
                   "location": [
                     "LEF",
                     "1171"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "HNUH249T",
+        "name": "National Security: Domestic Dilemmas",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "The police detain a man thought to be plotting a terrorist attack the next day in a U.S. city that would kill or injure thousands. They want to subject him to \"enhanced interrogation,\" which some consider to be torture. Should the police be permitted to use enhanced interrogation techniques? Who decides? This course will ask key questions raised during the efforts of our national security apparatus to protect the nation. Given the tension between the powers of the government to protect citizens, and the necessary limits on that power, what are the fundamental principles that should govern our efforts to protect the nation while preserving our values? Students will try their hand at finding the delicate balance of these principles in difficult national security dilemmas. This course is self-contained but paired with HNUH249P in the National Security track, which explores post-9/11 policy decisions around the U.S. effort to create a sustainable democracy in Afghanistan.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Daniel Rosenthal"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "Tu",
+                    "start_time": [
+                      7,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      9,
+                      30,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "ESJ",
+                    "B0320"
                   ]
                 }
               }
@@ -192507,7 +192640,10 @@
                       "Am"
                     ]
                   },
-                  "location": null
+                  "location": [
+                    "LEF",
+                    "1221"
+                  ]
                 }
               }
             ]
@@ -192687,7 +192823,6 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Eric Ciaramella",
               "Danusia Hubah"
             ],
             "class_meetings": [
@@ -192809,7 +192944,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Instructor: TBA"
+              "Paul Maykish"
             ],
             "class_meetings": [
               {
@@ -207857,7 +207992,7 @@
           "Amount": 3
         },
         "gen_eds": null,
-        "description": "",
+        "description": "This course investigates supernatural and strange occurrences in novels, plays, folk tales, and ghost stories from the Heian, Medieval, and Edo periods. Through close reading of literary texts, picture scrolls, and performances, we will explore how the presence of eerie and otherworldly tropes provided a means to make sense of the natural, spiritual, and socio-political worlds in premodern Japan. Taught in English.",
         "sections": [
           {
             "sec_code": "0101",
@@ -207920,29 +208055,29 @@
         "description": "Students, as they make use of evolving technologies, need to be able to present themselves effectively in front of any number of different audiences through any number of different outlets. Whether in an interview on radio, a guest presentation at a conference, in comments on a video blog, in commentary on TV, in the lead on a self-produced YouTube video, or as spokesperson in front of investors or management, professionals need strong oral communication skills. This class focuses on strengthening those skills through active individual and group presentations, as well as, through discussion of key techniques and group critique of presentation publicly available in the social media space on sites such as YouTube.",
         "sections": [
           {
-            "sec_code": "0101",
+            "sec_code": "0201",
             "instructors": [
-              "Hamil Harris"
+              "Instructor: TBA"
             ],
             "class_meetings": [
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "MW",
+                    "days": "TuTh",
                     "start_time": [
-                      6,
-                      0,
+                      12,
+                      30,
                       "Pm"
                     ],
                     "end_time": [
-                      7,
-                      15,
+                      1,
+                      45,
                       "Pm"
                     ]
                   },
                   "location": [
                     "KNI",
-                    "1103"
+                    "1206"
                   ]
                 }
               }
@@ -208044,15 +208179,15 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "TuTh",
+                    "days": "MW",
                     "start_time": [
-                      7,
-                      30,
+                      6,
+                      0,
                       "Pm"
                     ],
                     "end_time": [
-                      8,
-                      45,
+                      7,
+                      15,
                       "Pm"
                     ]
                   },
@@ -208168,7 +208303,7 @@
           {
             "sec_code": "0401",
             "instructors": [
-              "Instructor: TBA"
+              "Denitsa Yotova"
             ],
             "class_meetings": [
               "OnlineAsync"
@@ -208177,7 +208312,7 @@
           {
             "sec_code": "0701",
             "instructors": [
-              "Instructor: TBA"
+              "Denitsa Yotova"
             ],
             "class_meetings": [
               "OnlineAsync"
@@ -208341,7 +208476,7 @@
           {
             "sec_code": "0301",
             "instructors": [
-              "Instructor: TBA"
+              "Gea Ujcic"
             ],
             "class_meetings": [
               {
@@ -208478,7 +208613,7 @@
           {
             "sec_code": "FC01",
             "instructors": [
-              "Instructor: TBA"
+              "Carole Lee"
             ],
             "class_meetings": [
               {
@@ -209160,7 +209295,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Instructor: TBA"
+              "Kara Dixon"
             ],
             "class_meetings": [
               {
@@ -210156,7 +210291,7 @@
                   },
                   "location": [
                     "KNI",
-                    "2105"
+                    "2103"
                   ]
                 }
               }
@@ -210600,7 +210735,7 @@
           "Amount": 3
         },
         "gen_eds": null,
-        "description": "Prerequisite: JOUR320, JOUR360 or permission of instructor (tbettag@umd.edu).<br><br> You will study the daily coverage of the year's biggest story. You will own the story of the climactic hundred days that will decide bet ween two dramatically different courses for the nation.",
+        "description": "Prerequisite: JOUR320, JOUR360 or permission of instructor (tbettag@umd.edu).<br><br> You will study the daily coverage of the year's biggest story. You will own the story of the climactic hundred days that will decide between two dramatically different courses for the nation.",
         "sections": [
           {
             "sec_code": "0101",
@@ -210809,44 +210944,38 @@
             ],
             "class_meetings": [
               {
-                "InPerson": {
-                  "classtime": {
-                    "days": "Tu",
-                    "start_time": [
-                      12,
-                      30,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      2,
-                      20,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "WDS",
-                    "1127"
+                "OnlineSync": {
+                  "days": "M",
+                  "start_time": [
+                    5,
+                    0,
+                    "Pm"
+                  ],
+                  "end_time": [
+                    6,
+                    50,
+                    "Pm"
                   ]
                 }
               },
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "Th",
+                    "days": "W",
                     "start_time": [
-                      12,
-                      30,
+                      5,
+                      0,
                       "Pm"
                     ],
                     "end_time": [
-                      2,
-                      20,
+                      6,
+                      50,
                       "Pm"
                     ]
                   },
                   "location": [
-                    "ARC",
-                    "1127"
+                    "KNI",
+                    "2103"
                   ]
                 }
               }
@@ -211113,46 +211242,6 @@
                   "location": [
                     "KNI",
                     "2103"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "code": "JOUR479Y",
-        "name": "Special Topics in Data Gathering and Analysis; Great Works of Investigative Journalism",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "In this course, we will read and analyze the great investigative journalism of our time. We will reverse engineer investigative articles in order to identify the author(s) research and reporting methods so that students will be able to use these in their own work. Students will also be required to put into practice several research methods we explore for the midterm and final assignments. The practices will include a wide range of reporting methodologies, including immersion, building and cultivating lists of people (sources) with useful information, creating an original database of unique information and crowdsourcing.",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Dana Priest"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "M",
-                    "start_time": [
-                      2,
-                      30,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      5,
-                      15,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "KNI",
-                    "3200"
                   ]
                 }
               }
@@ -212249,7 +212338,7 @@
                   },
                   "location": [
                     "KNI",
-                    "2105"
+                    "2103"
                   ]
                 }
               }
@@ -216366,36 +216455,6 @@
                 }
               }
             ]
-          },
-          {
-            "sec_code": "ESG2",
-            "instructors": [
-              "Noah Gibson"
-            ],
-            "class_meetings": [
-              "OnlineAsync",
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "W",
-                    "start_time": [
-                      12,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      1,
-                      50,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "BLD4",
-                    "2328"
-                  ]
-                }
-              }
-            ]
           }
         ]
       },
@@ -219702,8 +219761,8 @@
                     ]
                   },
                   "location": [
-                    "PLS",
-                    "1117"
+                    "SQH",
+                    "1119"
                   ]
                 }
               }
@@ -219772,8 +219831,8 @@
                     ]
                   },
                   "location": [
-                    "PLS",
-                    "1117"
+                    "SQH",
+                    "1119"
                   ]
                 }
               }
@@ -227251,8 +227310,8 @@
                     ]
                   },
                   "location": [
-                    "JMP",
-                    "3201"
+                    "ESJ",
+                    "1224"
                   ]
                 }
               },
@@ -227301,8 +227360,8 @@
                     ]
                   },
                   "location": [
-                    "JMP",
-                    "3201"
+                    "ESJ",
+                    "1224"
                   ]
                 }
               },
@@ -227351,8 +227410,8 @@
                     ]
                   },
                   "location": [
-                    "JMP",
-                    "3201"
+                    "ESJ",
+                    "1224"
                   ]
                 }
               },
@@ -227401,8 +227460,8 @@
                     ]
                   },
                   "location": [
-                    "JMP",
-                    "3201"
+                    "ESJ",
+                    "1224"
                   ]
                 }
               },
@@ -237900,10 +237959,7 @@
                       "Pm"
                     ]
                   },
-                  "location": [
-                    "BLD4",
-                    "2322"
-                  ]
+                  "location": null
                 }
               },
               "OnlineAsync"
@@ -238021,40 +238077,6 @@
             ],
             "class_meetings": [
               "Unspecified"
-            ]
-          }
-        ]
-      },
-      {
-        "code": "MIEH321",
-        "name": "Environmental Determinants of Emerging Infectious Diseases",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "Examines the influences of environmental factors, economic development, migration, and land use changes on emergence and reemergence of infectious diseases. Explores how population growth, development, and climate change impact natural reservoirs of infectious diseases and how they are transmitted through human populations. Includes historical accounts, newly emerging and reemerging diseases.",
-        "sections": [
-          {
-            "sec_code": "ESG1",
-            "instructors": [
-              "Michael Bazaco"
-            ],
-            "class_meetings": [
-              {
-                "OnlineSync": {
-                  "days": "W",
-                  "start_time": [
-                    5,
-                    0,
-                    "Pm"
-                  ],
-                  "end_time": [
-                    7,
-                    30,
-                    "Pm"
-                  ]
-                }
-              }
             ]
           }
         ]
@@ -256616,20 +256638,24 @@
             ],
             "class_meetings": [
               {
-                "OnlineSync": {
-                  "days": "W",
-                  "start_time": [
-                    12,
-                    30,
-                    "Pm"
-                  ],
-                  "end_time": [
-                    3,
-                    0,
-                    "Pm"
-                  ]
+                "InPerson": {
+                  "classtime": {
+                    "days": "Th",
+                    "start_time": [
+                      10,
+                      30,
+                      "Am"
+                    ],
+                    "end_time": [
+                      1,
+                      0,
+                      "Pm"
+                    ]
+                  },
+                  "location": null
                 }
-              }
+              },
+              "OnlineAsync"
             ]
           }
         ]
@@ -256664,10 +256690,7 @@
                       "Pm"
                     ]
                   },
-                  "location": [
-                    "BLD3",
-                    "3240"
-                  ]
+                  "location": null
                 }
               }
             ]
@@ -257023,10 +257046,7 @@
                       "Pm"
                     ]
                   },
-                  "location": [
-                    "BLD3",
-                    "4211"
-                  ]
+                  "location": null
                 }
               }
             ]
@@ -257559,10 +257579,7 @@
                       "Pm"
                     ]
                   },
-                  "location": [
-                    "BLD3",
-                    "4211"
-                  ]
+                  "location": null
                 }
               }
             ]
@@ -269213,6 +269230,46 @@
         ]
       },
       {
+        "code": "PLCY734",
+        "name": "Foundations of Social Policy",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "Provides an overview of government's role in social policy and the history of the development of federal and state policies with respect to welfare, aging, education, and housing. Analyzes current federal institutions and legislation in the same policy areas and the demographic history of the United States. Develops skills in analytic writing and presentation of descriptive data.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Niambi Carter"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "Tu",
+                    "start_time": [
+                      9,
+                      15,
+                      "Am"
+                    ],
+                    "end_time": [
+                      11,
+                      45,
+                      "Am"
+                    ]
+                  },
+                  "location": [
+                    "HJP",
+                    "2217"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
         "code": "PLCY735",
         "name": "Health Policy",
         "credits": {
@@ -270834,8 +270891,8 @@
                     ]
                   },
                   "location": [
-                    "PLS",
-                    "1117"
+                    "SQH",
+                    "1119"
                   ]
                 }
               }
@@ -283306,8 +283363,8 @@
                     ]
                   },
                   "location": [
-                    "PLS",
-                    "1117"
+                    "SQH",
+                    "1119"
                   ]
                 }
               }
@@ -283350,8 +283407,8 @@
                     ]
                   },
                   "location": [
-                    "PLS",
-                    "1117"
+                    "SQH",
+                    "1119"
                   ]
                 }
               }
@@ -284687,6 +284744,46 @@
         ]
       },
       {
+        "code": "SPAN478P",
+        "name": "Special Topics in United States Latino Cultures; Critical Language Pedagogy for Social Justice",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "Cross-listed with SPAN687. Credit only granted for SPAN478P or SPAN687.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Jose Magro"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "W",
+                    "start_time": [
+                      5,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      7,
+                      30,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "JMZ",
+                    "2207"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
         "code": "SPAN479",
         "name": "Honors Thesis",
         "credits": {
@@ -284822,6 +284919,46 @@
                   "location": [
                     "JMZ",
                     "2122"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "SPAN687",
+        "name": "Critical Language Pedagogy for Social Justice",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "This is designed for a broad range of language educators, including L1, L2, Heritage language, and ESL instructors at various educational levels, as well as language curriculum designers and program directors/coordinators. It is anchored in a critical interdisciplinary approach, emphasizing the social, political, and ideological aspects of language. Students will learn what are and how to implement critical language teaching practices within the language classroom through socially responsive pedagogies that incorporate their own experiences and those of their students, promoting change toward equity and justice in both educational and broader societal contexts.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Jose Magro"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "W",
+                    "start_time": [
+                      5,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      7,
+                      30,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "JMZ",
+                    "2207"
                   ]
                 }
               }
@@ -285870,15 +286007,6 @@
         "sections": [
           {
             "sec_code": "0101",
-            "instructors": [
-              "Cynthia Kershaw"
-            ],
-            "class_meetings": [
-              "OnlineAsync"
-            ]
-          },
-          {
-            "sec_code": "ESG1",
             "instructors": [
               "Cynthia Kershaw"
             ],
@@ -292940,7 +293068,18 @@
                 }
               }
             ]
-          },
+          }
+        ]
+      },
+      {
+        "code": "THET471",
+        "name": "Design Studio in Scenery",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "Advanced study of scenic design for the theatre. Particular design projects will vary.",
+        "sections": [
           {
             "sec_code": "5501",
             "instructors": [
@@ -292950,16 +293089,16 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "Tu",
+                    "days": "W",
                     "start_time": [
-                      9,
+                      12,
                       0,
-                      "Am"
+                      "Pm"
                     ],
                     "end_time": [
-                      10,
+                      2,
                       50,
-                      "Am"
+                      "Pm"
                     ]
                   },
                   "location": [
@@ -293711,35 +293850,6 @@
                       2,
                       15,
                       "Pm"
-                    ]
-                  },
-                  "location": [
-                    "PAC",
-                    "2733"
-                  ]
-                }
-              }
-            ]
-          },
-          {
-            "sec_code": "5501",
-            "instructors": [
-              "Instructor: TBA"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "Tu",
-                    "start_time": [
-                      9,
-                      0,
-                      "Am"
-                    ],
-                    "end_time": [
-                      10,
-                      50,
-                      "Am"
                     ]
                   },
                   "location": [
@@ -297432,46 +297542,6 @@
         "sections": null
       },
       {
-        "code": "TLPL702",
-        "name": "Theories of Learning and Leadership with Technology",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "Exploration of the impact technology has on how people learn,and how people use technology effectively to facilitate learning. Discussion of theories of designing technology for effective teaching and learning, and examinations of the challenges of implementing technology in education systems.",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Sarah McGrew"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "Tu",
-                    "start_time": [
-                      4,
-                      15,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      7,
-                      0,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "EDU",
-                    "3315"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
         "code": "TLPL704",
         "name": "Research Methodologies and Educational Practice",
         "credits": {
@@ -299437,8 +299507,8 @@
                     ]
                   },
                   "location": [
-                    "EGR",
-                    "2154"
+                    "ATL",
+                    "1434"
                   ]
                 }
               }
