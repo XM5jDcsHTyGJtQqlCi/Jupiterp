@@ -17611,18 +17611,18 @@
         ]
       },
       {
-        "code": "ARTH359V",
-        "name": "Film as Art; Seeing Through Films: How Movies Mean",
+        "code": "ARTH359M",
+        "name": "Film as Art; The Western and the Vision of the West",
         "credits": {
           "Amount": 3
         },
         "gen_eds": null,
-        "description": "Hollywood is known for creating entertaining, accessible films. This course explores how Hollywood entertainment films have meanings beyond their plots. Students will learn how to analyze the totality of a film and its context, how a film tells its story as they explore the way directors use film form and film conventions to create films with multiple meanings, films that undermine their overt stories, films that critique film genres and star personae, films created out of other films, films that explicate philosophical ideas, and films that change meanings depending upon the culture and expectations of the audience.",
+        "description": "This course is a consideration of the West in American Imagination. The primary documents and focus will be Western films. However the themes of the Western arise out of cultural and artistic traditions pre-existing film, and we will consider the shaping of the Myth of West in popular literature and social discourse as it, in turn, is manifested and reinforced in visual art, both elite and commercial. The Western will be considered in this tradition as an artistic creation shaping and mediating themes of American identity through the continuation and alteration of pre-film constructions of \"The West\" in visual art, literature and social discourse. The underlying intention behind this course is to explore the way that cultural narratives and ideologies shape and are shaped by artistic creations.",
         "sections": [
           {
             "sec_code": "0101",
             "instructors": [
-              "Greg Metcalf"
+              "Instructor: TBA"
             ],
             "class_meetings": [
               {
@@ -17951,7 +17951,7 @@
           "Amount": 3
         },
         "gen_eds": null,
-        "description": "",
+        "description": "When Mt. Vesufius erupted in 79 CE, Roman cities along the Bay of Naples, such as Pompeii and Herculaneum, were completely buried by volcanic debris. Elite retreats for leisure, such as the villas at Oplontis and Stabiae, were also destroyed. This course will rediscover the lost cities and ancient monuments on the Bay of Naples the temples, theaters, baths , streets, and many houses to understand the infrastructure and daily life of these ancient cities and spaces. Surveys of area archaeological sites will help to contextualize these monuments within their regional and cultural landscape. Material and information will also be drawn from UMD's excavations at Stabiae.",
         "sections": [
           {
             "sec_code": "0101",
@@ -18031,7 +18031,7 @@
           "Amount": 3
         },
         "gen_eds": null,
-        "description": "Cross-listed with CINE459Y. Credit only granted for ARTH488Z or CINE459Y.",
+        "description": "Cross-listed with CINE459Y. Credit only granted for ARTH488Z or CINE459Y.<br><br> Filmmaking is the most fascinating and fastest growing art form in China. Students will examine the films directed by some of the greatest Chinese directors such as Ang Lee, Hou Hsiao-hsien, Wong Kar-wai, and Zhang Yimou. The films will be studied in their artistic, historical, political, and social contexts.",
         "sections": [
           {
             "sec_code": "0101",
@@ -37814,7 +37814,7 @@
       },
       {
         "code": "BMGT468A",
-        "name": "Special Topics in Management and Organization; Causal Inference and Data Analytics for Managers",
+        "name": "Special Topics in Management and Organization; Making Better Business Decisions with Data: An Introduction to Causal Inference",
         "credits": {
           "Amount": 3
         },
@@ -64419,7 +64419,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Instructor: TBA"
+              "Kyu Yong Choi"
             ],
             "class_meetings": [
               {
@@ -64790,7 +64790,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Instructor: TBA"
+              "Kyu Yong Choi"
             ],
             "class_meetings": [
               {
@@ -78747,7 +78747,7 @@
           "Amount": 3
         },
         "gen_eds": null,
-        "description": "Cross-listed with CINE459Y. Credit only granted for ARTH488Z or CINE459Y.",
+        "description": "Cross-listed with CINE459Y. Credit only granted for ARTH488Z or CINE459Y.<br><br> Filmmaking is the most fascinating and fastest growing art form in China. Students will examine the films directed by some of the greatest Chinese directors such as Ang Lee, Hou Hsiao-hsien, Wong Kar-wai, and Zhang Yimou. The films will be studied in their artistic, historical, political, and social contexts.",
         "sections": [
           {
             "sec_code": "0101",
@@ -89455,6 +89455,46 @@
         ]
       },
       {
+        "code": "CMSC751",
+        "name": "Parallel Algorithms",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "A presentation of the theory of parallel computers and parallel processing. Models of parallel processing and the relationships between these models. Techniques for the design and analysis of efficient parallel algorithms including parallel prefix, searching, sorting, graph problems, and algebraic problems. Theoretical limits of parallelism.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Uzi Vishkin"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "TuTh",
+                    "start_time": [
+                      5,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      6,
+                      15,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "CSI",
+                    "3120"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
         "code": "CMSC798",
         "name": "Master's Non-Thesis Research",
         "credits": {
@@ -89841,8 +89881,8 @@
         ]
       },
       {
-        "code": "CMSC848F",
-        "name": "Selected Topics in Information Processing; 3D Vision",
+        "code": "CMSC848K",
+        "name": "Selected Topics in Information Processing; Multimodal Foundation Models",
         "credits": {
           "Amount": 3
         },
@@ -89887,7 +89927,7 @@
           "Amount": 3
         },
         "gen_eds": null,
-        "description": "",
+        "description": "Prerequisites: CMSC451 or equivalent; and an interest in probability (no major probability background is required, but general mathematical interest is necessary).<br><br> Concentration inequalities (large-deviation bounds) are of fundamental use in randomized algorithms, machine learning, data science, and other areas. This course will cover cutting-edge techniques in this field, and applications.",
         "sections": [
           {
             "sec_code": "0101",
@@ -96995,6 +97035,35 @@
                 }
               }
             ]
+          },
+          {
+            "sec_code": "FC01",
+            "instructors": [
+              "Susan Miller"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "TuTh",
+                    "start_time": [
+                      3,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      4,
+                      15,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "PAC",
+                    "1809"
+                  ]
+                }
+              }
+            ]
           }
         ]
       },
@@ -97615,6 +97684,46 @@
                 }
               },
               "OnlineAsync"
+            ]
+          }
+        ]
+      },
+      {
+        "code": "DANC420",
+        "name": "Partnering",
+        "credits": {
+          "Amount": 2
+        },
+        "gen_eds": null,
+        "description": "Elements of contemporary partnering including weight sharing, counter balancing, momentum/leverage, lifting and moving responsively.",
+        "sections": [
+          {
+            "sec_code": "5501",
+            "instructors": [
+              "Alvin Mayes"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "MW",
+                    "start_time": [
+                      11,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      12,
+                      15,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "PAC",
+                    "1912"
+                  ]
+                }
+              }
             ]
           }
         ]
@@ -99733,8 +99842,8 @@
                     ]
                   },
                   "location": [
-                    "MTH",
-                    "0405"
+                    "KEB",
+                    "1200"
                   ]
                 }
               },
@@ -99754,8 +99863,8 @@
                     ]
                   },
                   "location": [
-                    "MTH",
-                    "0405"
+                    "KEB",
+                    "1200"
                   ]
                 }
               }
@@ -104504,7 +104613,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Michelle Espino"
+              "Christopher Travers"
             ],
             "class_meetings": [
               {
@@ -105329,8 +105438,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Lindsey Templeton",
-              "Julie Park"
+              "Candace Moore"
             ],
             "class_meetings": [
               {
@@ -105491,7 +105599,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Jenny Sak"
+              "Michelle Espino"
             ],
             "class_meetings": [
               {
@@ -105544,7 +105652,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Candace Moore"
+              "Christopher Travers"
             ],
             "class_meetings": [
               {
@@ -122506,7 +122614,7 @@
           "Amount": 3
         },
         "gen_eds": null,
-        "description": "Prerequisite: ENEE322; Electrical or Computer Engineering seniors in their last semester. Co-requisite: ENEE460.<br><br> The course involves students in the design,development, and application of autonomous robotic systems.The robots are 4 wheeled vehicles with on-board sensors (cameras, acoustic sensors),computers and wireless communications capabilities. The students work in teams to program the the robots to accomplish a task individually and in teams of 2 or more robots. Applications vary from semester to semester, including racing with passing, soccer, search and identify.",
+        "description": "Prerequisite: ENEE322; Electrical or Computer Engineering seniors in their last semester. Co-requisite: ENEE460 is recommended.<br><br> The course involves students in the design,development, and application of autonomous robotic systems.The robots are 4 wheeled vehicles with on-board sensors (cameras, acoustic sensors),computers and wireless communications capabilities. The students work in teams to program the the robots to accomplish a task individually and in teams of 2 or more robots. Applications vary from semester to semester, including racing with passing, soccer, search and identify.",
         "sections": [
           {
             "sec_code": "0101",
@@ -137198,7 +137306,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "David Simon"
+              "Instructor: TBA"
             ],
             "class_meetings": [
               {
@@ -142229,7 +142337,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "David Simon"
+              "Instructor: TBA"
             ],
             "class_meetings": [
               {
@@ -142642,7 +142750,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Gerard Passannante"
+              "Instructor: TBA"
             ],
             "class_meetings": [
               {
@@ -148755,15 +148863,6 @@
             ]
           },
           {
-            "sec_code": "ER01",
-            "instructors": [
-              "Steven Gabriel"
-            ],
-            "class_meetings": [
-              "OnlineAsync"
-            ]
-          },
-          {
             "sec_code": "RE01",
             "instructors": [
               "Steven Gabriel"
@@ -149035,6 +149134,26 @@
     "name": "ENPM",
     "courses": [
       {
+        "code": "ENPM606",
+        "name": "Data Science",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "The purpose of this course is to teach some of the best and most general approaches to get the most out of data through clustering, classification, and regression techniques. Students will gain experience analyzing several kinds of data, including document collections, financial data, scientific data, and natural images.",
+        "sections": [
+          {
+            "sec_code": "DE01",
+            "instructors": [
+              "A Seyed"
+            ],
+            "class_meetings": [
+              "OnlineAsync"
+            ]
+          }
+        ]
+      },
+      {
         "code": "ENPM611",
         "name": "Software Engineering",
         "credits": {
@@ -149072,7 +149191,7 @@
           {
             "sec_code": "0201",
             "instructors": [
-              "Christopher Ackermann"
+              "Karthikeyan Chandrashekar"
             ],
             "class_meetings": [
               {
@@ -149202,6 +149321,64 @@
         ]
       },
       {
+        "code": "ENPM620",
+        "name": "Computer Aided Engineering Analysis",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "Computer assisted approach to the solution of engineering problems. Review and extension of undergraduate material in applied mathematics including linear algebra, vector calculus, differential equations, and probability and statistics.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "David Schug"
+            ],
+            "class_meetings": [
+              "Unspecified"
+            ]
+          },
+          {
+            "sec_code": "DE01",
+            "instructors": [
+              "David Schug"
+            ],
+            "class_meetings": [
+              "OnlineAsync"
+            ]
+          }
+        ]
+      },
+      {
+        "code": "ENPM621",
+        "name": "Heat Pump and Refrigeration Systems Design Analysis",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "Thermal engineering of heat pump and refrigeration systems and thermal systems modeling. Thermodynamics and heat transfer. Cycle analysis, alternative refrigerants, graphical analysis using property charts. Analysis of applications such as space conditioning, food perservation, manufacturing, heat recovery and cogeneration.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Jiazhen Ling"
+            ],
+            "class_meetings": [
+              "Unspecified"
+            ]
+          },
+          {
+            "sec_code": "DE01",
+            "instructors": [
+              "Jiazhen Ling"
+            ],
+            "class_meetings": [
+              "OnlineAsync"
+            ]
+          }
+        ]
+      },
+      {
         "code": "ENPM622",
         "name": "Energy Conversion I - Stationary Power",
         "credits": {
@@ -149248,44 +149425,27 @@
         ]
       },
       {
-        "code": "ENPM623",
-        "name": "Engineering Combustion Emissions for Air Pollution Control",
+        "code": "ENPM625",
+        "name": "Heating, Ventilation and Air Conditioning of Buildings",
         "credits": {
           "Amount": 3
         },
         "gen_eds": null,
-        "description": "Analysis of the sources and mechanisms of combustion generated air pollution. Air pollution due to internal combustion engines, power generation and industrial emissions. Techniques to minimize and control emission.",
+        "description": "Fundamentals of heating, ventilation and air conditioning analysis and design. Thermodynamics, heat transfer and fluid mechanics principles applied to field problems. Quantitative analyses stressed. Topics include psychometrics, thermal loads, incompressible flow in ducts and pipes, heat exchangers, cooling towers, and refrigeration.",
         "sections": [
           {
             "sec_code": "0101",
             "instructors": [
-              "Jim Cowart"
+              "Karim Amrane"
             ],
             "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "M",
-                    "start_time": [
-                      7,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      9,
-                      40,
-                      "Pm"
-                    ]
-                  },
-                  "location": null
-                }
-              }
+              "Unspecified"
             ]
           },
           {
-            "sec_code": "ME01",
+            "sec_code": "DE01",
             "instructors": [
-              "Jim Cowart"
+              "Karim Amrane"
             ],
             "class_meetings": [
               "OnlineAsync"
@@ -149340,6 +149500,35 @@
         ]
       },
       {
+        "code": "ENPM633",
+        "name": "Introduction to Machine Learning",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "Basic algorithms and techniques in machine learning and their practical implementation.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Jiazhen Ling"
+            ],
+            "class_meetings": [
+              "Unspecified"
+            ]
+          },
+          {
+            "sec_code": "DE01",
+            "instructors": [
+              "Jiazhen Ling"
+            ],
+            "class_meetings": [
+              "OnlineAsync"
+            ]
+          }
+        ]
+      },
+      {
         "code": "ENPM634",
         "name": "Penetration Testing",
         "credits": {
@@ -149351,7 +149540,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Michael Wittner"
+              "Edward Condon"
             ],
             "class_meetings": [
               {
@@ -149377,7 +149566,7 @@
           {
             "sec_code": "0201",
             "instructors": [
-              "Edward Condon"
+              "Michael Wittner"
             ],
             "class_meetings": [
               {
@@ -149401,35 +149590,9 @@
             ]
           },
           {
-            "sec_code": "0301",
-            "instructors": [
-              "Bertrand Sobesto"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "Th",
-                    "start_time": [
-                      7,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      9,
-                      40,
-                      "Pm"
-                    ]
-                  },
-                  "location": null
-                }
-              }
-            ]
-          },
-          {
             "sec_code": "CY01",
             "instructors": [
-              "Michael Wittner"
+              "Edward Condon"
             ],
             "class_meetings": [
               "OnlineAsync"
@@ -149470,6 +149633,15 @@
                   "location": null
                 }
               }
+            ]
+          },
+          {
+            "sec_code": "0201",
+            "instructors": [
+              "Anindo Roy"
+            ],
+            "class_meetings": [
+              "Unspecified"
             ]
           },
           {
@@ -149556,6 +149728,35 @@
         ]
       },
       {
+        "code": "ENPM655",
+        "name": "AI-Based Software Systems",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "The goal of this new course is to address the important problem of specifying, developing, and testing software systems that are based on artificial intelligence (AI) components.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Mikael Lindvall"
+            ],
+            "class_meetings": [
+              "Unspecified"
+            ]
+          },
+          {
+            "sec_code": "SW01",
+            "instructors": [
+              "Mikael Lindvall"
+            ],
+            "class_meetings": [
+              "OnlineAsync"
+            ]
+          }
+        ]
+      },
+      {
         "code": "ENPM657",
         "name": "Applied Cryptography",
         "credits": {
@@ -149594,6 +149795,26 @@
             "sec_code": "CY01",
             "instructors": [
               "Daniel Apon"
+            ],
+            "class_meetings": [
+              "OnlineAsync"
+            ]
+          }
+        ]
+      },
+      {
+        "code": "ENPM660",
+        "name": "Wind Energy Engineering",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "An examination of four central topics in wind energy engineering: the nature of wind energy as a resource for generating electricity; the aerodynamics of wind turbines by which the wind energy is converted into mechanical energy; the mechanics and dynamics of the wind energy system (tower, rotor, hub, drive train, and generator); and the electrical aspects of wind turbines. Additional topics to be included in the course include:Wind turbine design; wind turbine control; wind turbine siting, system design, and integration; Wind energy system economics; and wind energy systems environmental impacts and aspects. The course is intended to pass along substantial subject matter knowledge and skills, it can only be treated as an introduction to this extensive, multidisciplinary topic. However, students are expected to emerge with a substantial knowledge of wind energy systems and the methods used to analyze such systems.",
+        "sections": [
+          {
+            "sec_code": "ME01",
+            "instructors": [
+              "Kyosung Choo"
             ],
             "class_meetings": [
               "OnlineAsync"
@@ -149685,7 +149906,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Kevin Shivers"
+              "Thomas Dineen"
             ],
             "class_meetings": [
               {
@@ -149735,35 +149956,9 @@
             ]
           },
           {
-            "sec_code": "0301",
-            "instructors": [
-              "Everett Daviage"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "W",
-                    "start_time": [
-                      4,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      6,
-                      40,
-                      "Pm"
-                    ]
-                  },
-                  "location": null
-                }
-              }
-            ]
-          },
-          {
             "sec_code": "CY01",
             "instructors": [
-              "Kevin Shivers"
+              "Thomas Dineen"
             ],
             "class_meetings": [
               "OnlineAsync"
@@ -149833,35 +150028,38 @@
             ]
           },
           {
-            "sec_code": "0301",
+            "sec_code": "RO01",
             "instructors": [
               "Waseem Malik"
             ],
             "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "Th",
-                    "start_time": [
-                      7,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      9,
-                      40,
-                      "Pm"
-                    ]
-                  },
-                  "location": null
-                }
-              }
+              "OnlineAsync"
+            ]
+          }
+        ]
+      },
+      {
+        "code": "ENPM670",
+        "name": "Advanced Energy Audit, Modeling, and Management of Building Systems",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "Provides students with fundamentals and applications of energy audit, modeling, and management in building energy systems. Energy audit procedures for electrical, lighting, mechanical and HVAC systems will be covered, and will include the economics/life-cycle costing analysis. Students will gain experience on conducting energy audit through real-world project(s). Building energy modeling tools, such as EnergyPlus and eQuest, will be introduced and implemented through assigned projects. The course coverage will also include contemporary topics such as energy management of mission critical facilities such as data centers, integrated building automation and control systems for energy efficiency, and real-time energy management for individual and network of buildings.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Michael Ohadi"
+            ],
+            "class_meetings": [
+              "Unspecified"
             ]
           },
           {
-            "sec_code": "RO01",
+            "sec_code": "ME01",
             "instructors": [
-              "Waseem Malik"
+              "Michael Ohadi"
             ],
             "class_meetings": [
               "OnlineAsync"
@@ -149908,6 +150106,64 @@
             "sec_code": "ME01",
             "instructors": [
               "Siddhartha Das"
+            ],
+            "class_meetings": [
+              "OnlineAsync"
+            ]
+          }
+        ]
+      },
+      {
+        "code": "ENPM680",
+        "name": "Introduction to Secure Coding for Software Engineering",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "Covers core concepts and techniques to analyze and characterize such security bugs, and potential ways to mitigate them. Concepts will be introduced and discussed within the context of an adversary intent on altering or subverting the behavior of the software with security impacts.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Gananand Kini"
+            ],
+            "class_meetings": [
+              "Unspecified"
+            ]
+          },
+          {
+            "sec_code": "SW01",
+            "instructors": [
+              "Gananand Kini"
+            ],
+            "class_meetings": [
+              "OnlineAsync"
+            ]
+          }
+        ]
+      },
+      {
+        "code": "ENPM685",
+        "name": "Security Tools for Information Security",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "Students will perform host- and network-based security tasks relating to security, investigation, compliance verification and auditing using a wide selection of commonly used tools on both Windows and Linux platforms, with emphasis on open source tools.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Kevin Shivers"
+            ],
+            "class_meetings": [
+              "Unspecified"
+            ]
+          },
+          {
+            "sec_code": "CY01",
+            "instructors": [
+              "Kevin Shivers"
             ],
             "class_meetings": [
               "OnlineAsync"
@@ -149973,7 +150229,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Dharmalingam Ganesan"
+              "Michael Wittner"
             ],
             "class_meetings": [
               {
@@ -150025,7 +150281,7 @@
           {
             "sec_code": "CY01",
             "instructors": [
-              "Dharmalingam Ganesan"
+              "Michael Wittner"
             ],
             "class_meetings": [
               "OnlineAsync"
@@ -150085,32 +150341,6 @@
                     ],
                     "end_time": [
                       6,
-                      40,
-                      "Pm"
-                    ]
-                  },
-                  "location": null
-                }
-              }
-            ]
-          },
-          {
-            "sec_code": "0301",
-            "instructors": [
-              "Majid Raissi-Dehkordi"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "Tu",
-                    "start_time": [
-                      7,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      9,
                       40,
                       "Pm"
                     ]
@@ -150250,6 +150480,111 @@
         ]
       },
       {
+        "code": "ENPM700",
+        "name": "Software Development for Robotics",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "Teaches the tools and processes to develop professional quality software for deployed systems and products. Students will learn the best practices of taking new ideas or prototypes, and understanding what it takes to build the complex software that is so important to today's commercialized robotic systems.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Tommy Chang"
+            ],
+            "class_meetings": [
+              "Unspecified"
+            ]
+          },
+          {
+            "sec_code": "RO01",
+            "instructors": [
+              "Tommy Chang"
+            ],
+            "class_meetings": [
+              "OnlineAsync"
+            ]
+          }
+        ]
+      },
+      {
+        "code": "ENPM702",
+        "name": "Introductory Robot Programming",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "This hands-on course will introduce students to the C++ programming language and is specifically designed for students who have had little to no programming experience in their previous studies.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Zeid Kootbally"
+            ],
+            "class_meetings": [
+              "Unspecified"
+            ]
+          },
+          {
+            "sec_code": "0201",
+            "instructors": [
+              "Zeid Kootbally"
+            ],
+            "class_meetings": [
+              "Unspecified"
+            ]
+          },
+          {
+            "sec_code": "RO01",
+            "instructors": [
+              "Zeid Kootbally"
+            ],
+            "class_meetings": [
+              "OnlineAsync"
+            ]
+          }
+        ]
+      },
+      {
+        "code": "ENPM703",
+        "name": "Fundamentals of AI and Deep Learning",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "Fundamentals of machine learning techniques with a deep dive into cutting edge concepts that enabled neural networks to achieve state of the art performance in many visual, textual, and biomedical problems. Fundamental concepts like forward networks, convolution networks, recurrent neural networks, back propagation, loss functions, batch gradient descent, and stochastic optimization will be studied.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "George Zaki"
+            ],
+            "class_meetings": [
+              "Unspecified"
+            ]
+          },
+          {
+            "sec_code": "0201",
+            "instructors": [
+              "George Zaki"
+            ],
+            "class_meetings": [
+              "Unspecified"
+            ]
+          },
+          {
+            "sec_code": "CY01",
+            "instructors": [
+              "George Zaki"
+            ],
+            "class_meetings": [
+              "OnlineAsync"
+            ]
+          }
+        ]
+      },
+      {
         "code": "ENPM808",
         "name": "Advanced Topics in Engineering",
         "credits": {
@@ -150283,44 +150618,30 @@
         ]
       },
       {
-        "code": "ENPM808L",
-        "name": "Advanced Topics in Engineering; Analytics for Decision Support",
+        "code": "ENPM808J",
+        "name": "Advanced Topics in Engineering; Design of Experiments",
         "credits": {
-          "Amount": 3
+          "Range": [
+            1,
+            3
+          ]
         },
         "gen_eds": null,
-        "description": "Understand organizational decision-making characteristics and the roles of analytics and decision support systems to enhance and optimize outcomes. Through hands-on practice, be able to lead/collaborate to implement a data analytics project to support organizational goals and measure its effectiveness.",
+        "description": "The course objective is to learn how to plan, design and conduct experiments efficiently and effectively, and analyze the resulting data to obtain objective conclusions. Both design and statistical analysis issues are discussed.",
         "sections": [
           {
             "sec_code": "0101",
             "instructors": [
-              "Wiehrs Collier"
+              "Tony Barber"
             ],
             "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "M",
-                    "start_time": [
-                      7,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      9,
-                      40,
-                      "Pm"
-                    ]
-                  },
-                  "location": null
-                }
-              }
+              "Unspecified"
             ]
           },
           {
-            "sec_code": "DE01",
+            "sec_code": "SY01",
             "instructors": [
-              "Wiehrs Collier"
+              "Tony Barber"
             ],
             "class_meetings": [
               "OnlineAsync"
@@ -150329,90 +150650,21 @@
         ]
       },
       {
-        "code": "ENPM808W",
-        "name": "Advanced Topics in Engineering; Data Science",
+        "code": "ENPM808N",
+        "name": "Advanced Topics in Engineering; Solar Energy and Technologies",
         "credits": {
-          "Amount": 3
+          "Range": [
+            1,
+            3
+          ]
         },
         "gen_eds": null,
-        "description": "The purpose of this course is to teach some of the best and most general approaches to get the most out of data through clustering, classification, and regression techniques. Students will gain experience analyzing several kinds of data, including document collections, financial data, scientific data, and natural images.",
+        "description": "This course is aimed at sharing knowledge and experiences in the solar energy and technology area. The goal is to provide students a general summary of the solar energy industries, their technologies, and prospectus in the future alternative energy field.",
         "sections": [
           {
-            "sec_code": "0101",
+            "sec_code": "ME01",
             "instructors": [
-              "A Seyed"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "W",
-                    "start_time": [
-                      7,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      9,
-                      40,
-                      "Pm"
-                    ]
-                  },
-                  "location": null
-                }
-              }
-            ]
-          },
-          {
-            "sec_code": "DE01",
-            "instructors": [
-              "A Seyed"
-            ],
-            "class_meetings": [
-              "OnlineAsync"
-            ]
-          }
-        ]
-      },
-      {
-        "code": "ENPM808X",
-        "name": "Advanced Topics in Engineering; Software Development for Robotics",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "Prerequisite: ENPM809Y or equivalent<br><br> This course teaches the tools and processes to develop professional quality software for deployed systems and products. Students will learn the best practices of taking new ideas or prototypes, and understanding what it takes to build the complex software that is so important to today s commercialized robotic systems.",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Tommy Chang"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "Tu",
-                    "start_time": [
-                      7,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      9,
-                      40,
-                      "Pm"
-                    ]
-                  },
-                  "location": null
-                }
-              }
-            ]
-          },
-          {
-            "sec_code": "RO01",
-            "instructors": [
-              "Tommy Chang"
+              "Yang Li"
             ],
             "class_meetings": [
               "OnlineAsync"
@@ -150467,70 +150719,27 @@
         ]
       },
       {
-        "code": "ENPM809K",
-        "name": "Special Topics in Engineering; Fundamentals for Artificial Intelligence and Deep Learning Framework",
+        "code": "ENPM809G",
+        "name": "Special Topics in Engineering; Network Data Science",
         "credits": {
           "Amount": 3
         },
         "gen_eds": null,
-        "description": "This class will introduce fundamentals of machine learning techniques and deep dive in cutting edge concepts that enabled neural networks to achieve state of the art performance in many visual, textual, and biomedical problems.",
+        "description": "This course will introduce methods for analyzing and understanding the structure and function of networks, including social networks, web graphs, and sensor networks. Through real world examples, including analysis of their own networks, students will develop skills for describing and understanding the structure, patterns, and functionality of networks.",
         "sections": [
           {
             "sec_code": "0101",
             "instructors": [
-              "George Zaki"
+              "Wiehrs Collier"
             ],
             "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "Th",
-                    "start_time": [
-                      7,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      9,
-                      40,
-                      "Pm"
-                    ]
-                  },
-                  "location": null
-                }
-              }
+              "Unspecified"
             ]
           },
           {
-            "sec_code": "0201",
+            "sec_code": "DE01",
             "instructors": [
-              "George Zaki"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "W",
-                    "start_time": [
-                      7,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      9,
-                      40,
-                      "Pm"
-                    ]
-                  },
-                  "location": null
-                }
-              }
-            ]
-          },
-          {
-            "sec_code": "CY01",
-            "instructors": [
-              "George Zaki"
+              "Wiehrs Collier"
             ],
             "class_meetings": [
               "OnlineAsync"
@@ -150539,70 +150748,27 @@
         ]
       },
       {
-        "code": "ENPM809W",
-        "name": "Special Topics in Engineering; Introduction to Secure Coding for Software Engineering",
+        "code": "ENPM809I",
+        "name": "Special Topics in Engineering; Fundamentals of Unmanned Air Vehicles",
         "credits": {
           "Amount": 3
         },
         "gen_eds": null,
-        "description": "This course will cover core concepts and techniques to analyze and characterize such security bugs, and potential ways to mitigate them. Concepts will be introduced and discussed within the context of an adversary intent on altering or subverting the behavior of the software with security impacts.",
+        "description": "This course will cover the core concepts and techniques to analyze and characterize the behavior of embedded systems and platforms. Concepts will be introduced and discussed within the context of an adversary intent on altering or subverting the behavior of such systems.",
         "sections": [
           {
             "sec_code": "0101",
             "instructors": [
-              "Gananand Kini"
+              "David Findlay"
             ],
             "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "W",
-                    "start_time": [
-                      7,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      9,
-                      40,
-                      "Pm"
-                    ]
-                  },
-                  "location": null
-                }
-              }
+              "Unspecified"
             ]
           },
           {
-            "sec_code": "0201",
+            "sec_code": "DE01",
             "instructors": [
-              "Gananand Kini"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "W",
-                    "start_time": [
-                      4,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      6,
-                      40,
-                      "Pm"
-                    ]
-                  },
-                  "location": null
-                }
-              }
-            ]
-          },
-          {
-            "sec_code": "SW01",
-            "instructors": [
-              "Gananand Kini"
+              "David Findlay"
             ],
             "class_meetings": [
               "OnlineAsync"
@@ -150611,70 +150777,143 @@
         ]
       },
       {
-        "code": "ENPM809Y",
-        "name": "Special Topics in Engineering; Introductory Robot Programming",
+        "code": "ENPM818G",
+        "name": "Variable Topics in Engineering; Embedded Systems Hardware",
         "credits": {
           "Amount": 3
         },
         "gen_eds": null,
-        "description": "This hands-on course will introduce students to the C++ programming language and is specifically designed for students who have had little to no programming experience in their previous studies.",
+        "description": "Basics of logic designs leading to design of processors, memory, communication ports as well as multiprocessor systems enriched with design examples.",
         "sections": [
           {
             "sec_code": "0101",
             "instructors": [
-              "Zeid Kootbally"
+              "Manoj Franklin"
             ],
             "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "Tu",
-                    "start_time": [
-                      7,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      9,
-                      40,
-                      "Pm"
-                    ]
-                  },
-                  "location": null
-                }
-              }
+              "Unspecified"
             ]
           },
           {
-            "sec_code": "0201",
+            "sec_code": "EB01",
             "instructors": [
-              "Zeid Kootbally"
+              "Manoj Franklin"
             ],
             "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "Th",
-                    "start_time": [
-                      7,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      9,
-                      40,
-                      "Pm"
-                    ]
-                  },
-                  "location": null
-                }
-              }
+              "OnlineAsync"
+            ]
+          }
+        ]
+      },
+      {
+        "code": "ENPM818M",
+        "name": "Variable Topics in Engineering; Introduction to Networking and Distributed Systems 5G/6G",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Ashok Prajapati"
+            ],
+            "class_meetings": [
+              "Unspecified"
             ]
           },
           {
-            "sec_code": "RO01",
+            "sec_code": "EB01",
             "instructors": [
-              "Zeid Kootbally"
+              "Ashok Prajapati"
+            ],
+            "class_meetings": [
+              "OnlineAsync"
+            ]
+          }
+        ]
+      },
+      {
+        "code": "ENPM818N",
+        "name": "Variable Topics in Engineering; Cloud Computing",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Everett Daviage"
+            ],
+            "class_meetings": [
+              "Unspecified"
+            ]
+          },
+          {
+            "sec_code": "AEB1",
+            "instructors": [
+              "Everett Daviage"
+            ],
+            "class_meetings": [
+              "OnlineAsync"
+            ]
+          }
+        ]
+      },
+      {
+        "code": "ENPM818P",
+        "name": "Variable Topics in Engineering; Linux System Administration",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Bertrand Sobesto"
+            ],
+            "class_meetings": [
+              "Unspecified"
+            ]
+          },
+          {
+            "sec_code": "AEB1",
+            "instructors": [
+              "Bertrand Sobesto"
+            ],
+            "class_meetings": [
+              "OnlineAsync"
+            ]
+          }
+        ]
+      },
+      {
+        "code": "ENPM818R",
+        "name": "Variable Topics in Engineering; Virtualization and Container Technologies",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Everett Daviage"
+            ],
+            "class_meetings": [
+              "Unspecified"
+            ]
+          },
+          {
+            "sec_code": "AEB1",
+            "instructors": [
+              "Everett Daviage"
             ],
             "class_meetings": [
               "OnlineAsync"
@@ -150940,6 +151179,64 @@
         "sections": null
       },
       {
+        "code": "ENRE648E",
+        "name": "Special Problems in Reliability Engineering; Operations Research Models in Engineering",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "Jointly offered with ENME741. Credit only granted for: ENME738, ENME741, ENRE808E, ENCE603. Formerly: ENME738.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Steven Gabriel"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "Tu",
+                    "start_time": [
+                      9,
+                      30,
+                      "Am"
+                    ],
+                    "end_time": [
+                      12,
+                      0,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "JMP",
+                    "2120"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "sec_code": "0201",
+            "instructors": [
+              "Steven Gabriel"
+            ],
+            "class_meetings": [
+              "OnlineAsync"
+            ]
+          },
+          {
+            "sec_code": "RE01",
+            "instructors": [
+              "Steven Gabriel"
+            ],
+            "class_meetings": [
+              "OnlineAsync"
+            ]
+          }
+        ]
+      },
+      {
         "code": "ENRE648J",
         "name": "Special Problems in Reliability Engineering; Application of AI in Reliability: Prognostics and Systems Health Management (PHM)",
         "credits": {
@@ -151046,57 +151343,28 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Steven Gabriel"
+              "Instructor: TBA"
             ],
             "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "Tu",
-                    "start_time": [
-                      9,
-                      30,
-                      "Am"
-                    ],
-                    "end_time": [
-                      12,
-                      0,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "JMP",
-                    "2120"
-                  ]
-                }
-              }
+              "Unspecified"
             ]
           },
           {
             "sec_code": "0201",
             "instructors": [
-              "Steven Gabriel"
+              "Instructor: TBA"
             ],
             "class_meetings": [
-              "OnlineAsync"
-            ]
-          },
-          {
-            "sec_code": "ER01",
-            "instructors": [
-              "Steven Gabriel"
-            ],
-            "class_meetings": [
-              "OnlineAsync"
+              "Unspecified"
             ]
           },
           {
             "sec_code": "RE01",
             "instructors": [
-              "Steven Gabriel"
+              "Instructor: TBA"
             ],
             "class_meetings": [
-              "OnlineAsync"
+              "Unspecified"
             ]
           }
         ]
@@ -178962,6 +179230,67 @@
             ]
           }
         ]
+      },
+      {
+        "code": "HGLO208",
+        "name": "Using Data to Answer Hard Questions",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "Restriction: Must be in Honors Global Communities Living-Learning program.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Sarah Croco"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "MW",
+                    "start_time": [
+                      1,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      1,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "TYD",
+                    "1102"
+                  ]
+                }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "F",
+                    "start_time": [
+                      1,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      1,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "TYD",
+                    "1132"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
       }
     ]
   },
@@ -190679,8 +191008,8 @@
                     ]
                   },
                   "location": [
-                    "HJP",
-                    "2242"
+                    "SQH",
+                    "1120"
                   ]
                 }
               },
@@ -190729,8 +191058,8 @@
                     ]
                   },
                   "location": [
-                    "HJP",
-                    "2242"
+                    "SQH",
+                    "1120"
                   ]
                 }
               },
@@ -190779,8 +191108,8 @@
                     ]
                   },
                   "location": [
-                    "HJP",
-                    "2242"
+                    "SQH",
+                    "1120"
                   ]
                 }
               },
@@ -192361,7 +192690,7 @@
           {
             "sec_code": "0201",
             "instructors": [
-              "Christine Jones"
+              "Robert Graham"
             ],
             "class_meetings": [
               {
@@ -192390,7 +192719,7 @@
           {
             "sec_code": "0301",
             "instructors": [
-              "Christine Jones"
+              "Riva Riley"
             ],
             "class_meetings": [
               {
@@ -192419,7 +192748,7 @@
           {
             "sec_code": "0401",
             "instructors": [
-              "Christine Jones"
+              "Brynne McBryde"
             ],
             "class_meetings": [
               {
@@ -192448,7 +192777,7 @@
           {
             "sec_code": "0501",
             "instructors": [
-              "Christine Jones"
+              "Rebecca Jones"
             ],
             "class_meetings": [
               {
@@ -192477,7 +192806,7 @@
           {
             "sec_code": "0601",
             "instructors": [
-              "Christine Jones"
+              "Jordan Johnson"
             ],
             "class_meetings": [
               {
@@ -192506,7 +192835,7 @@
           {
             "sec_code": "0701",
             "instructors": [
-              "Christine Jones"
+              "Yu-Wei Wang"
             ],
             "class_meetings": [
               {
@@ -192535,7 +192864,7 @@
           {
             "sec_code": "0801",
             "instructors": [
-              "Christine Jones"
+              "Ingrid Satelmajer"
             ],
             "class_meetings": [
               {
@@ -192564,7 +192893,7 @@
           {
             "sec_code": "0901",
             "instructors": [
-              "Christine Jones"
+              "Ingrid Satelmajer"
             ],
             "class_meetings": [
               {
@@ -192593,7 +192922,7 @@
           {
             "sec_code": "1001",
             "instructors": [
-              "Christine Jones"
+              "Instructor: TBA"
             ],
             "class_meetings": [
               {
@@ -196755,14 +197084,14 @@
                   "classtime": {
                     "days": "W",
                     "start_time": [
-                      11,
+                      1,
                       0,
-                      "Am"
+                      "Pm"
                     ],
                     "end_time": [
-                      11,
+                      1,
                       50,
-                      "Am"
+                      "Pm"
                     ]
                   },
                   "location": [
@@ -196876,6 +197205,23 @@
             "class_meetings": [
               {
                 "InPerson": {
+                  "classtime": null,
+                  "location": [
+                    "ANS",
+                    "0504"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "sec_code": "0201",
+            "instructors": [
+              "Thomas Mazzone"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
                   "classtime": {
                     "days": "TuTh",
                     "start_time": [
@@ -196898,7 +197244,7 @@
             ]
           },
           {
-            "sec_code": "0201",
+            "sec_code": "0301",
             "instructors": [
               "Thomas Mazzone"
             ],
@@ -196915,6 +197261,46 @@
                     "end_time": [
                       4,
                       50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "ANS",
+                    "0504"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "INAG251",
+        "name": "Landscape Construction",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "An introductory course in the basics of hardscape topics in landscape construction. Covers fundamental construction layout using surveying techniques; GPS; elements of construction dealing with wood, concrete, masonry, pavers, and/or electrical amenities used in hardscape construction. Emphasis will be placed on safety, interpretation of construction drawings or plans, specifications for specific structures, materials selection, cost estimations, site preparation and typical construction techniques.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Thomas Mazzone"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "W",
+                    "start_time": [
+                      2,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      6,
+                      0,
                       "Pm"
                     ]
                   },
@@ -199121,7 +199507,21 @@
               "Instructor: TBA"
             ],
             "class_meetings": [
-              "OnlineAsync"
+              {
+                "OnlineSync": {
+                  "days": "Th",
+                  "start_time": [
+                    9,
+                    0,
+                    "Am"
+                  ],
+                  "end_time": [
+                    11,
+                    45,
+                    "Am"
+                  ]
+                }
+              }
             ]
           }
         ]
@@ -199511,7 +199911,7 @@
           {
             "sec_code": "ESG1",
             "instructors": [
-              "Instructor: TBA"
+              "Galina Reitz"
             ],
             "class_meetings": [
               {
@@ -199519,22 +199919,20 @@
                   "classtime": {
                     "days": "W",
                     "start_time": [
-                      9,
-                      30,
+                      10,
+                      0,
                       "Am"
                     ],
                     "end_time": [
                       12,
-                      15,
+                      30,
                       "Pm"
                     ]
                   },
-                  "location": [
-                    "BLD4",
-                    "4335"
-                  ]
+                  "location": null
                 }
-              }
+              },
+              "OnlineAsync"
             ]
           }
         ]
@@ -199951,7 +200349,7 @@
           {
             "sec_code": "ESG1",
             "instructors": [
-              "Instructor: TBA"
+              "Faisal Quader"
             ],
             "class_meetings": [
               {
@@ -199960,19 +200358,16 @@
                     "days": "Tu",
                     "start_time": [
                       9,
-                      30,
+                      0,
                       "Am"
                     ],
                     "end_time": [
-                      11,
-                      0,
+                      10,
+                      30,
                       "Am"
                     ]
                   },
-                  "location": [
-                    "BLD3",
-                    "2230"
-                  ]
+                  "location": null
                 }
               },
               "OnlineAsync"
@@ -200343,28 +200738,25 @@
           {
             "sec_code": "ESG1",
             "instructors": [
-              "Instructor: TBA"
+              "William Farmer"
             ],
             "class_meetings": [
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "Th",
+                    "days": "F",
                     "start_time": [
                       9,
-                      30,
+                      0,
                       "Am"
                     ],
                     "end_time": [
-                      11,
-                      0,
+                      10,
+                      30,
                       "Am"
                     ]
                   },
-                  "location": [
-                    "BLD4",
-                    "4335"
-                  ]
+                  "location": null
                 }
               },
               "OnlineAsync"
@@ -201606,7 +201998,7 @@
           {
             "sec_code": "ESG1",
             "instructors": [
-              "Instructor: TBA"
+              "Galina Reitz"
             ],
             "class_meetings": [
               {
@@ -201614,22 +202006,20 @@
                   "classtime": {
                     "days": "M",
                     "start_time": [
-                      9,
-                      30,
+                      10,
+                      0,
                       "Am"
                     ],
                     "end_time": [
                       12,
-                      15,
+                      30,
                       "Pm"
                     ]
                   },
-                  "location": [
-                    "BLD4",
-                    "4335"
-                  ]
+                  "location": null
                 }
-              }
+              },
+              "OnlineAsync"
             ]
           }
         ]
@@ -202082,10 +202472,25 @@
           {
             "sec_code": "ESG1",
             "instructors": [
-              "Instructor: TBA"
+              "Dennis Frezzo"
             ],
             "class_meetings": [
-              "OnlineAsync"
+              "OnlineAsync",
+              {
+                "OnlineSync": {
+                  "days": "F",
+                  "start_time": [
+                    9,
+                    0,
+                    "Am"
+                  ],
+                  "end_time": [
+                    10,
+                    30,
+                    "Am"
+                  ]
+                }
+              }
             ]
           }
         ]
@@ -203192,7 +203597,7 @@
           {
             "sec_code": "ESG1",
             "instructors": [
-              "Instructor: TBA"
+              "Ping Wang"
             ],
             "class_meetings": [
               "OnlineAsync"
@@ -203241,7 +203646,7 @@
           {
             "sec_code": "ESG1",
             "instructors": [
-              "Instructor: TBA"
+              "Padric Mylod"
             ],
             "class_meetings": [
               {
@@ -208057,7 +208462,7 @@
           {
             "sec_code": "0201",
             "instructors": [
-              "Instructor: TBA"
+              "George Lanum"
             ],
             "class_meetings": [
               {
@@ -208115,7 +208520,7 @@
           {
             "sec_code": "FC03",
             "instructors": [
-              "Instructor: TBA"
+              "Amber Moore"
             ],
             "class_meetings": [
               {
@@ -208173,7 +208578,7 @@
           {
             "sec_code": "FC05",
             "instructors": [
-              "Instructor: TBA"
+              "Hamil Harris"
             ],
             "class_meetings": [
               {
@@ -210380,6 +210785,83 @@
         ]
       },
       {
+        "code": "JOUR389V",
+        "name": "News Coverage of Special Topics; Local News Investigation",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "Prerequisite: JOUR320.<br><br> This class will research and report on the local real-life consequences of the nationwide 2020 police reform movement that followed the death at police hands of Black men and women. We will report on what local and state governments, including police agencies, have done to implement reforms; the police recruitment issues that followed this movement and where it stands now; and the effect on crime and justice in select, representative local communities.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Dana Priest"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "M",
+                    "start_time": [
+                      9,
+                      30,
+                      "Am"
+                    ],
+                    "end_time": [
+                      12,
+                      15,
+                      "Pm"
+                    ]
+                  },
+                  "location": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "JOUR389Z",
+        "name": "News Coverage of Special Topics; Introduction to Music Journalism",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "Prerequisite: JOUR320.<br><br> With a strong focus on song and album criticism, deep listening and interview skills, Introduction to Music Journalism will cover the breadth of feature writing, artist conversations, reading comprehension and deadline reporting. Students will understand what it takes to be a well-rounded music journalist, the kind who can review records, write bios and profiles, and curate cultural events.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "Tu",
+                    "start_time": [
+                      1,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      3,
+                      45,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "KNI",
+                    "2105"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
         "code": "JOUR396",
         "name": "Supervised Internship",
         "credits": {
@@ -210881,6 +211363,46 @@
                   "location": [
                     "KNI",
                     "3202"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "JOUR459J",
+        "name": "Special Topics in Journalism; A Critical Look at Media Reporting on Police Reform",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "During the dramatic revelations of police brutality against Black men and women in the last five or so years, how well (or not) did the mainstream media do in investigating the problem and particular allegations, explaining the training and culture of police departments across the county that seem to be militarizing their tactics. How well did the media follow up, if at all, on these calls for reform and where they ended up. What does rising crime among youth in particular, tell us about how the media is doing its job on this critical American issue.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Dana Priest"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "M",
+                    "start_time": [
+                      2,
+                      30,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      5,
+                      15,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "KNI",
+                    "3200"
                   ]
                 }
               }
@@ -212419,6 +212941,83 @@
                   "location": [
                     "KNI",
                     "2107"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "JOUR689V",
+        "name": "News Coverage of Specialized Topics; Local News Investigation",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "Prerequisite: JOUR620.<br><br> This class will research and report on the local real-life consequences of the nationwide 2020 police reform movement that followed the death at police hands of Black men and women. We will report on what local and state governments, including police agencies, have done to implement reforms; the police recruitment issues that followed this movement and where it stands now; and the effect on crime and justice in select, representative local communities.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Dana Priest"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "M",
+                    "start_time": [
+                      9,
+                      30,
+                      "Am"
+                    ],
+                    "end_time": [
+                      12,
+                      15,
+                      "Pm"
+                    ]
+                  },
+                  "location": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "JOUR689Z",
+        "name": "News Coverage of Specialized Topics; Introduction to Music Journalism",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "Prerequisite: JOUR620.<br><br> With a strong focus on song and album criticism, deep listening and interview skills, Introduction to Music Journalism will cover the breadth of feature writing, artist conversations, reading comprehension and deadline reporting. Students will understand what it takes to be a well-rounded music journalist, the kind who can review records, write bios and profiles, and curate cultural events.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "Tu",
+                    "start_time": [
+                      1,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      3,
+                      45,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "KNI",
+                    "2105"
                   ]
                 }
               }
@@ -219386,46 +219985,6 @@
         "gen_eds": null,
         "description": "",
         "sections": null
-      },
-      {
-        "code": "KNES789W",
-        "name": "Advanced Projects in Kinesiology; Modeling &amp; Simulation of Human Movement",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "Development of physics-based models for simulating the biomechanics of human movement on computers.",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Ross Miller"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "Th",
-                    "start_time": [
-                      4,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      6,
-                      30,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "SPH",
-                    "0223"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
       },
       {
         "code": "KNES799",
@@ -250504,7 +251063,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Instructor: TBA"
+              "Margaret Slavin"
             ],
             "class_meetings": [
               {
@@ -256757,6 +257316,40 @@
             ],
             "class_meetings": [
               "Unspecified"
+            ]
+          }
+        ]
+      },
+      {
+        "code": "PHSC412",
+        "name": "Food, Policy, and Public Health",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "Broad overview of the impact of food and food policy on public health. Course covers topics such as access to food, food systems, influence of food policies on the individual, the cost of food, influences on food selection, food safety risks and responses, nutrition-related health challenges, and a comparison of US food/nutrition issues with those of other nations.",
+        "sections": [
+          {
+            "sec_code": "ESG1",
+            "instructors": [
+              "Michael Bazaco"
+            ],
+            "class_meetings": [
+              {
+                "OnlineSync": {
+                  "days": "W",
+                  "start_time": [
+                    5,
+                    0,
+                    "Pm"
+                  ],
+                  "end_time": [
+                    7,
+                    30,
+                    "Pm"
+                  ]
+                }
+              }
             ]
           }
         ]
@@ -268345,6 +268938,35 @@
         "description": "An integrative course that allows policy students to explore the complexities of the policy-making process from the perspective of specific policy topics. They will learn about and discuss subject- based issues in a seminar format led by faculty and policy experts. Site visits to federal agencies, guest speakers, and round table sessions ensure that students receive a variety of real-world perspectives on their chosen policy area.",
         "sections": [
           {
+            "sec_code": "0101",
+            "instructors": [
+              "Tracy Thompson"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "TuTh",
+                    "start_time": [
+                      2,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      3,
+                      15,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "TYD",
+                    "0102"
+                  ]
+                }
+              }
+            ]
+          },
+          {
             "sec_code": "0201",
             "instructors": [
               "Joshua Itzkowitz Shifrinson"
@@ -274328,7 +274950,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Laila Asi"
+              "Jose Lima Rosas"
             ],
             "class_meetings": [
               "OnlineAsync"
@@ -275654,8 +276276,8 @@
                     ]
                   },
                   "location": [
-                    "PLS",
-                    "1162"
+                    "BPS",
+                    "1232"
                   ]
                 }
               }
@@ -276876,7 +277498,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Instructor: TBA"
+              "Yevgeny Botanov"
             ],
             "class_meetings": [
               {
@@ -277389,46 +278011,6 @@
         ]
       },
       {
-        "code": "PSYC707",
-        "name": "Theory of Decision and Choice",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "A study of algebraic and probabilistic models for decision and choice behavior, and related experimental procedures. Topics include: measurement of preference, subjective utility models for certain and uncertain outcomes, normative strategies, decision making styles, and group decision making.",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "James Grand"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "Th",
-                    "start_time": [
-                      2,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      4,
-                      30,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "BPS",
-                    "1232"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
         "code": "PSYC732",
         "name": "Selection and Classification Issues in Organizations",
         "credits": {
@@ -277459,6 +278041,43 @@
                 }
               },
               "OnlineAsync"
+            ]
+          }
+        ]
+      },
+      {
+        "code": "PSYC789K",
+        "name": "Special Research Problems; Multilevel Theory and Dynamics",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "James Grand"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "M",
+                    "start_time": [
+                      1,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      3,
+                      30,
+                      "Pm"
+                    ]
+                  },
+                  "location": null
+                }
+              }
             ]
           }
         ]
@@ -291721,8 +292340,8 @@
                     ]
                   },
                   "location": [
-                    "SQH",
-                    "1111"
+                    "PLS",
+                    "1113"
                   ]
                 }
               }
@@ -291779,8 +292398,8 @@
                     ]
                   },
                   "location": [
-                    "SQH",
-                    "1111"
+                    "PLS",
+                    "1113"
                   ]
                 }
               }
