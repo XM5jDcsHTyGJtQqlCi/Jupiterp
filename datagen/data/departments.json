@@ -786,6 +786,46 @@
         ]
       },
       {
+        "code": "AASP310",
+        "name": "African Slave Trade",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "The relationship of the slave trade of Africans to the development of British capitalism and its industrial revolution; and to the economic and social development of the Americas.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "George Kintiba"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "TuTh",
+                    "start_time": [
+                      9,
+                      30,
+                      "Am"
+                    ],
+                    "end_time": [
+                      10,
+                      45,
+                      "Am"
+                    ]
+                  },
+                  "location": [
+                    "WDS",
+                    "1114"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
         "code": "AASP320",
         "name": "Poverty and African American Children",
         "credits": {
@@ -6724,6 +6764,35 @@
                 }
               }
             ]
+          },
+          {
+            "sec_code": "0201",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "TuTh",
+                    "start_time": [
+                      11,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      12,
+                      15,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "CHE",
+                    "2108"
+                  ]
+                }
+              }
+            ]
           }
         ]
       },
@@ -7320,6 +7389,306 @@
         ],
         "description": "An overview of the growing field of global health including health care systems, medical practices, ideas about illness in cross-cultural contexts, issues of health development, global health inequity, and human rights issues. The course will focus on the history of global health, the critique of major international health agencies and their development paradigms, and the political economy of social inequalities and health.",
         "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "MW",
+                    "start_time": [
+                      10,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      10,
+                      50,
+                      "Am"
+                    ]
+                  },
+                  "location": [
+                    "ASY",
+                    "2309"
+                  ]
+                }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "F",
+                    "start_time": [
+                      9,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      9,
+                      50,
+                      "Am"
+                    ]
+                  },
+                  "location": [
+                    "ARC",
+                    "1125"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "sec_code": "0102",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "MW",
+                    "start_time": [
+                      10,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      10,
+                      50,
+                      "Am"
+                    ]
+                  },
+                  "location": [
+                    "ASY",
+                    "2309"
+                  ]
+                }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "F",
+                    "start_time": [
+                      10,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      10,
+                      50,
+                      "Am"
+                    ]
+                  },
+                  "location": [
+                    "ARC",
+                    "1125"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "sec_code": "0103",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "MW",
+                    "start_time": [
+                      10,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      10,
+                      50,
+                      "Am"
+                    ]
+                  },
+                  "location": [
+                    "ASY",
+                    "2309"
+                  ]
+                }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "F",
+                    "start_time": [
+                      11,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      11,
+                      50,
+                      "Am"
+                    ]
+                  },
+                  "location": [
+                    "ARC",
+                    "1125"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "sec_code": "0104",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "MW",
+                    "start_time": [
+                      10,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      10,
+                      50,
+                      "Am"
+                    ]
+                  },
+                  "location": [
+                    "ASY",
+                    "2309"
+                  ]
+                }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "F",
+                    "start_time": [
+                      12,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      12,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "JMZ",
+                    "2125"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "sec_code": "0105",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "MW",
+                    "start_time": [
+                      10,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      10,
+                      50,
+                      "Am"
+                    ]
+                  },
+                  "location": [
+                    "ASY",
+                    "2309"
+                  ]
+                }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "F",
+                    "start_time": [
+                      1,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      1,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "JMZ",
+                    "2125"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "sec_code": "0106",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "MW",
+                    "start_time": [
+                      10,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      10,
+                      50,
+                      "Am"
+                    ]
+                  },
+                  "location": [
+                    "ASY",
+                    "2309"
+                  ]
+                }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "F",
+                    "start_time": [
+                      2,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      2,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "JMZ",
+                    "2125"
+                  ]
+                }
+              }
+            ]
+          },
           {
             "sec_code": "FC01",
             "instructors": [
@@ -11752,6 +12121,46 @@
         ]
       },
       {
+        "code": "ARCH418F",
+        "name": "Selected Topics in Architectural Technology; Alternative Building Technologies",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "W",
+                    "start_time": [
+                      10,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      12,
+                      0,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "ARC",
+                    "1101"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
         "code": "ARCH426",
         "name": "History of Architecture II",
         "credits": {
@@ -12083,21 +12492,21 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "F",
+                    "days": "TuTh",
                     "start_time": [
-                      9,
+                      3,
                       30,
-                      "Am"
+                      "Pm"
                     ],
                     "end_time": [
-                      12,
-                      0,
+                      4,
+                      45,
                       "Pm"
                     ]
                   },
                   "location": [
-                    "TWS",
-                    "1310"
+                    "ARC",
+                    "1103"
                   ]
                 }
               }
@@ -12112,21 +12521,21 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "F",
+                    "days": "TuTh",
                     "start_time": [
-                      9,
+                      3,
                       30,
-                      "Am"
+                      "Pm"
                     ],
                     "end_time": [
-                      12,
-                      0,
+                      4,
+                      45,
                       "Pm"
                     ]
                   },
                   "location": [
-                    "TWS",
-                    "1310"
+                    "ARC",
+                    "1103"
                   ]
                 }
               }
@@ -12327,46 +12736,6 @@
                   "location": [
                     "TWS",
                     "1107"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "code": "ARCH468N",
-        "name": "Selected Topics in Architecture; Architecture and the Forest Aesthetic",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Jana VanderGoot"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "W",
-                    "start_time": [
-                      10,
-                      0,
-                      "Am"
-                    ],
-                    "end_time": [
-                      12,
-                      30,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "ARC",
-                    "1101"
                   ]
                 }
               }
@@ -12745,6 +13114,46 @@
         ]
       },
       {
+        "code": "ARCH618F",
+        "name": "Selected Topics in Architectural Technology; Alternative Building Technologies",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "W",
+                    "start_time": [
+                      10,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      12,
+                      0,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "ARC",
+                    "1101"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
         "code": "ARCH628C",
         "name": "Selected Topics in Architectural History; History of Structure and Construction",
         "credits": {
@@ -12929,46 +13338,6 @@
                   "location": [
                     "ARC",
                     "1123"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "code": "ARCH668N",
-        "name": "Advanced Selected Topics in Architecture; Architecture and the Forest Aesthetic",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Jana VanderGoot"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "W",
-                    "start_time": [
-                      10,
-                      0,
-                      "Am"
-                    ],
-                    "end_time": [
-                      12,
-                      30,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "ARC",
-                    "1101"
                   ]
                 }
               }
@@ -26364,6 +26733,46 @@
         ]
       },
       {
+        "code": "BIOE674",
+        "name": " Biopharmaceutical Process Development and Manufacturing",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "Covers the fundamental steps involved in process development and manufacturing of biopharmaceuticals. An overview of different classes of biopharmaceuticals as well as manufacturing requirements for clinical development and regulatory approval will be provided. In depth coverage of manufacturing steps including cell culture, purification and formulation as well as drug product manufacturing, analysis and stability will be covered. Scientific literature will be used to highlight current challenges and novel solutions in each step of the manufacturing process. Scale up considerations, GMP requirements and process economics will also be introduced.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Deborah Goldberg"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "TuTh",
+                    "start_time": [
+                      9,
+                      30,
+                      "Am"
+                    ],
+                    "end_time": [
+                      10,
+                      45,
+                      "Am"
+                    ]
+                  },
+                  "location": [
+                    "AJC",
+                    "2119"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
         "code": "BIOE689",
         "name": "Special Topics in Bioengineering",
         "credits": {
@@ -26396,19 +26805,19 @@
                   "classtime": {
                     "days": "TuTh",
                     "start_time": [
-                      3,
+                      12,
                       30,
                       "Pm"
                     ],
                     "end_time": [
-                      4,
+                      1,
                       45,
                       "Pm"
                     ]
                   },
                   "location": [
                     "AJC",
-                    "2134"
+                    "2119"
                   ]
                 }
               }
@@ -26434,15 +26843,15 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "TuTh",
+                    "days": "Th",
                     "start_time": [
                       3,
                       30,
                       "Pm"
                     ],
                     "end_time": [
-                      4,
-                      45,
+                      6,
+                      0,
                       "Pm"
                     ]
                   },
@@ -96732,6 +97141,47 @@
         ]
       },
       {
+        "code": "DANC138J",
+        "name": "Global Dance Forms; Afro Jazz",
+        "credits": {
+          "Amount": 2
+        },
+        "gen_eds": null,
+        "description": "Students must pay a $25 lab fee",
+        "sections": [
+          {
+            "sec_code": "5501",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "TuTh",
+                    "start_time": [
+                      3,
+                      30,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      4,
+                      45,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "PAC",
+                    "1908"
+                  ]
+                }
+              },
+              "Unspecified"
+            ]
+          }
+        ]
+      },
+      {
         "code": "DANC138L",
         "name": "Global Dance Forms; Latin Dance",
         "credits": {
@@ -96793,18 +97243,18 @@
                     "days": "MW",
                     "start_time": [
                       3,
-                      30,
+                      0,
                       "Pm"
                     ],
                     "end_time": [
                       4,
-                      45,
+                      15,
                       "Pm"
                     ]
                   },
                   "location": [
                     "PAC",
-                    "1610"
+                    "1912"
                   ]
                 }
               },
@@ -96885,6 +97335,47 @@
         ]
       },
       {
+        "code": "DANC158",
+        "name": "Fundamentals of Jazz",
+        "credits": {
+          "Amount": 2
+        },
+        "gen_eds": null,
+        "description": "Students must pay a $25 lab fee",
+        "sections": [
+          {
+            "sec_code": "5501",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "TuTh",
+                    "start_time": [
+                      3,
+                      30,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      4,
+                      45,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "PAC",
+                    "1908"
+                  ]
+                }
+              },
+              "Unspecified"
+            ]
+          }
+        ]
+      },
+      {
         "code": "DANC179",
         "name": "Movement Integration",
         "credits": {
@@ -96916,7 +97407,7 @@
                   },
                   "location": [
                     "PAC",
-                    "1611"
+                    "1912"
                   ]
                 }
               },
@@ -96958,22 +97449,19 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "TuTh",
+                    "days": "MW",
                     "start_time": [
-                      2,
+                      1,
                       0,
                       "Pm"
                     ],
                     "end_time": [
-                      3,
+                      2,
                       15,
                       "Pm"
                     ]
                   },
-                  "location": [
-                    "PLS",
-                    "1115"
-                  ]
+                  "location": null
                 }
               }
             ]
@@ -97029,8 +97517,8 @@
                     ]
                   },
                   "location": [
-                    "PLS",
-                    "1146"
+                    "PAC",
+                    "1611"
                   ]
                 }
               }
@@ -97357,7 +97845,7 @@
                   },
                   "location": [
                     "PAC",
-                    "1912"
+                    "1611"
                   ]
                 }
               },
@@ -98116,7 +98604,7 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "M",
+                    "days": "W",
                     "start_time": [
                       5,
                       0,
@@ -104626,14 +105114,14 @@
                       "Pm"
                     ],
                     "end_time": [
-                      8,
+                      7,
                       15,
                       "Pm"
                     ]
                   },
                   "location": [
                     "LEF",
-                    "1221"
+                    "2122"
                   ]
                 }
               }
@@ -105456,47 +105944,6 @@
                   ]
                 }
               }
-            ]
-          }
-        ]
-      },
-      {
-        "code": "EDCP774",
-        "name": "Advanced Seminar in Theories of College Student Development",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "An opportunity for in-depth study, dialogue, and reflection about theoretical frameworks for understanding the development of college students. Specific attention is given to enhancing knowledge and understanding of the development of students when social identities and their intersections are considered.",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Christopher Travers"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "Tu",
-                    "start_time": [
-                      2,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      4,
-                      45,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "ARC",
-                    "1125"
-                  ]
-                }
-              },
-              "OnlineAsync"
             ]
           }
         ]
@@ -129568,16 +130015,6 @@
             "class_meetings": [
               "OnlineAsync"
             ]
-          },
-          {
-            "sec_code": "EFO1",
-            "instructors": [
-              "David Icove",
-              "Gerald Haynes"
-            ],
-            "class_meetings": [
-              "OnlineAsync"
-            ]
           }
         ]
       },
@@ -137295,46 +137732,6 @@
         ]
       },
       {
-        "code": "ENGL378G",
-        "name": "Special Topics in English; Science and Fiction: From Milton to the Moon Landing",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Instructor: TBA"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "TuTh",
-                    "start_time": [
-                      3,
-                      30,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      4,
-                      45,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "TWS",
-                    "0214"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
         "code": "ENGL381",
         "name": "MGA Legislative Seminar",
         "credits": {
@@ -139879,8 +140276,8 @@
                     ]
                   },
                   "location": [
-                    "PLS",
-                    "1168"
+                    "TWS",
+                    "1320"
                   ]
                 }
               }
@@ -142326,38 +142723,38 @@
         ]
       },
       {
-        "code": "ENGL403",
-        "name": "Shakespeare: The Early Works",
+        "code": "ENGL404",
+        "name": "Shakespeare: The Later Works",
         "credits": {
           "Amount": 3
         },
         "gen_eds": null,
-        "description": "Close study of selected works from the first half of Shakespeare's career. Generic issues of early histories, comedies, tragedies. Language, theme, dramatic technique, sources, and early modern English social-historical context.",
+        "description": "Close study of selected plays from the second half of Shakespeare's career. Generic issues of later tragedies, later comedies, romances. Language, theme, dramatic technique, sources, and early modern English social-historical context.",
         "sections": [
           {
             "sec_code": "0101",
             "instructors": [
-              "Instructor: TBA"
+              "Gerard Passannante"
             ],
             "class_meetings": [
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "TuTh",
+                    "days": "MW",
                     "start_time": [
-                      12,
+                      3,
                       30,
                       "Pm"
                     ],
                     "end_time": [
-                      1,
+                      4,
                       45,
                       "Pm"
                     ]
                   },
                   "location": [
                     "TWS",
-                    "1320"
+                    "0232"
                   ]
                 }
               }
@@ -142731,46 +143128,6 @@
                   "location": [
                     "TWS",
                     "3132"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "code": "ENGL478P",
-        "name": "Selected Topics in Literature before 1800; Other Lives: Imitation, Translation, Adaptation",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "Prerequisite: Two English courses in literature or permission of ARHU-English department. Repeatable to 9 credits if content differs.",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Instructor: TBA"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "MW",
-                    "start_time": [
-                      3,
-                      30,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      4,
-                      45,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "TWS",
-                    "0232"
                   ]
                 }
               }
@@ -145245,7 +145602,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Instructor: TBA"
+              "Scott Schmidt"
             ],
             "class_meetings": [
               {
@@ -145502,7 +145859,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Instructor: TBA"
+              "Amir Riaz",
+              "Cecilia Huertas Cerdeira"
             ],
             "class_meetings": [
               {
@@ -145552,7 +145910,8 @@
           {
             "sec_code": "0102",
             "instructors": [
-              "Instructor: TBA"
+              "Amir Riaz",
+              "Cecilia Huertas Cerdeira"
             ],
             "class_meetings": [
               {
@@ -145602,7 +145961,8 @@
           {
             "sec_code": "0105",
             "instructors": [
-              "Instructor: TBA"
+              "Amir Riaz",
+              "Cecilia Huertas Cerdeira"
             ],
             "class_meetings": [
               {
@@ -145652,7 +146012,8 @@
           {
             "sec_code": "0106",
             "instructors": [
-              "Instructor: TBA"
+              "Amir Riaz",
+              "Cecilia Huertas Cerdeira"
             ],
             "class_meetings": [
               {
@@ -145928,7 +146289,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Instructor: TBA"
+              "Xinan Liu",
+              "Peter Sandborn"
             ],
             "class_meetings": [
               {
@@ -145978,7 +146340,8 @@
           {
             "sec_code": "0102",
             "instructors": [
-              "Instructor: TBA"
+              "Xinan Liu",
+              "Peter Sandborn"
             ],
             "class_meetings": [
               {
@@ -146028,7 +146391,8 @@
           {
             "sec_code": "0103",
             "instructors": [
-              "Instructor: TBA"
+              "Xinan Liu",
+              "Peter Sandborn"
             ],
             "class_meetings": [
               {
@@ -146078,7 +146442,8 @@
           {
             "sec_code": "0104",
             "instructors": [
-              "Instructor: TBA"
+              "Xinan Liu",
+              "Peter Sandborn"
             ],
             "class_meetings": [
               {
@@ -146128,7 +146493,8 @@
           {
             "sec_code": "0105",
             "instructors": [
-              "Instructor: TBA"
+              "Xinan Liu",
+              "Peter Sandborn"
             ],
             "class_meetings": [
               {
@@ -146189,7 +146555,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Instructor: TBA"
+              "Steven Mitchell"
             ],
             "class_meetings": [
               {
@@ -146239,7 +146605,7 @@
           {
             "sec_code": "0102",
             "instructors": [
-              "Instructor: TBA"
+              "Steven Mitchell"
             ],
             "class_meetings": [
               {
@@ -146289,7 +146655,7 @@
           {
             "sec_code": "0103",
             "instructors": [
-              "Instructor: TBA"
+              "Steven Mitchell"
             ],
             "class_meetings": [
               {
@@ -146339,7 +146705,7 @@
           {
             "sec_code": "0104",
             "instructors": [
-              "Instructor: TBA"
+              "Steven Mitchell"
             ],
             "class_meetings": [
               {
@@ -146400,7 +146766,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Instructor: TBA"
+              "Hosam Fathy"
             ],
             "class_meetings": [
               {
@@ -146770,7 +147136,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Instructor: TBA"
+              "Michel Cukier"
             ],
             "class_meetings": [
               {
@@ -146799,7 +147165,7 @@
           {
             "sec_code": "0201",
             "instructors": [
-              "Instructor: TBA"
+              "David Bigio"
             ],
             "class_meetings": [
               {
@@ -147040,7 +147406,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Instructor: TBA"
+              "Leonard Hamilton"
             ],
             "class_meetings": [
               {
@@ -147200,7 +147566,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Instructor: TBA"
+              "Jelena Srebric"
             ],
             "class_meetings": [
               {
@@ -147561,7 +147927,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Instructor: TBA"
+              "Sami Ainane"
             ],
             "class_meetings": [
               {
@@ -147611,7 +147977,7 @@
           {
             "sec_code": "0102",
             "instructors": [
-              "Instructor: TBA"
+              "Sami Ainane"
             ],
             "class_meetings": [
               {
@@ -147661,7 +148027,7 @@
           {
             "sec_code": "0103",
             "instructors": [
-              "Instructor: TBA"
+              "Sami Ainane"
             ],
             "class_meetings": [
               {
@@ -147711,7 +148077,7 @@
           {
             "sec_code": "0201",
             "instructors": [
-              "Instructor: TBA"
+              "Amr Baz"
             ],
             "class_meetings": [
               {
@@ -147761,7 +148127,7 @@
           {
             "sec_code": "0202",
             "instructors": [
-              "Instructor: TBA"
+              "Amr Baz"
             ],
             "class_meetings": [
               {
@@ -148822,7 +149188,7 @@
           "Amount": 3
         },
         "gen_eds": null,
-        "description": "A survey of the fundamentals of operations research models and methods in engineering including: optimization using linear programming, nonlinear programming, integer programming, as  well as equilibrium/game theory via mixed complementarity problems.  Examples of specialized course items include: specifics of optimizing power and gas networks, discussion of other network optimization problems, resource-constrained problems, two-level optimization as an example of mixed integer nonlinear programming (MINLP) programming problems as well as algorithms to solve the above types of problems.\"",
+        "description": "A survey of the fundamentals of operations research models and methods in engineering including: optimization using linear programming, nonlinear programming, integer programming, as well as equilibrium/game theory via mixed complementarity problems. Examples of specialized course items include: specifics of optimizing power and gas networks, discussion of other network optimization problems, resource-constrained problems, two-level optimization as an example of mixed integer nonlinear programming (MINLP) programming problems as well as algorithms to solve the above types of problems.\"",
         "sections": [
           {
             "sec_code": "0101",
@@ -148885,7 +149251,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Instructor: TBA"
+              "Jelena Srebric"
             ],
             "class_meetings": [
               {
@@ -149310,9 +149676,9 @@
             ]
           },
           {
-            "sec_code": "DE01",
+            "sec_code": "EB01",
             "instructors": [
-              "Manoj Franklin"
+              "Instructor: TBA"
             ],
             "class_meetings": [
               "OnlineAsync"
@@ -149511,16 +149877,16 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Jiazhen Ling"
+              "Nikhil Chopra"
             ],
             "class_meetings": [
               "Unspecified"
             ]
           },
           {
-            "sec_code": "DE01",
+            "sec_code": "ME01",
             "instructors": [
-              "Jiazhen Ling"
+              "Nikhil Chopra"
             ],
             "class_meetings": [
               "OnlineAsync"
@@ -149832,6 +150198,15 @@
         "description": "This course introduces basic principles for modeling a robot. Most of the course is focused on modeling manipulators based on serial mechanisms. The course begins with a description of the homogenous transformation and rigid motions. It then introduces concepts related to kinematics, inverse kinematics, and Jacobians. This course then introduces Eulerian and Lagrangian Dynamics. Finally, the course concludes by introducing basic principles for modeling manipulators based on parallel mechanisms. The concepts introduced in this course are subsequently utilized in control and planning courses.",
         "sections": [
           {
+            "sec_code": "0101",
+            "instructors": [
+              "Reza Monfaredi"
+            ],
+            "class_meetings": [
+              "Unspecified"
+            ]
+          },
+          {
             "sec_code": "0201",
             "instructors": [
               "Reza Monfaredi"
@@ -149848,32 +150223,6 @@
                     ],
                     "end_time": [
                       6,
-                      40,
-                      "Pm"
-                    ]
-                  },
-                  "location": null
-                }
-              }
-            ]
-          },
-          {
-            "sec_code": "0301",
-            "instructors": [
-              "Reza Monfaredi"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "Tu",
-                    "start_time": [
-                      7,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      9,
                       40,
                       "Pm"
                     ]
@@ -149956,7 +150305,7 @@
             ]
           },
           {
-            "sec_code": "CY01",
+            "sec_code": "AEB1",
             "instructors": [
               "Thomas Dineen"
             ],
@@ -151185,7 +151534,7 @@
           "Amount": 3
         },
         "gen_eds": null,
-        "description": "Jointly offered with ENME741. Credit only granted for: ENME738, ENME741, ENRE808E, ENCE603. Formerly: ENME738.",
+        "description": "Jointly offered with ENME741. Credit only granted for: ENME741 or ENRE648E.",
         "sections": [
           {
             "sec_code": "0101",
@@ -159079,7 +159428,7 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "Th",
+                    "days": "TuTh",
                     "start_time": [
                       9,
                       30,
@@ -159108,7 +159457,7 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "Th",
+                    "days": "TuTh",
                     "start_time": [
                       9,
                       30,
@@ -174439,8 +174788,8 @@
                     ]
                   },
                   "location": [
-                    "ESJ",
-                    "2309"
+                    "TWS",
+                    "1100"
                   ]
                 }
               }
@@ -174468,8 +174817,8 @@
                     ]
                   },
                   "location": [
-                    "ESJ",
-                    "2309"
+                    "TWS",
+                    "1100"
                   ]
                 }
               }
@@ -177077,8 +177426,8 @@
                     ]
                   },
                   "location": [
-                    "TWS",
-                    "1100"
+                    "LEF",
+                    "2166"
                   ]
                 }
               }
@@ -191858,19 +192207,19 @@
                   "classtime": {
                     "days": "MW",
                     "start_time": [
-                      1,
+                      9,
                       0,
-                      "Pm"
+                      "Am"
                     ],
                     "end_time": [
-                      2,
+                      10,
                       15,
-                      "Pm"
+                      "Am"
                     ]
                   },
                   "location": [
                     "YDH",
-                    "0104A"
+                    "0104F"
                   ]
                 }
               }
@@ -191887,14 +192236,14 @@
                   "classtime": {
                     "days": "MW",
                     "start_time": [
-                      4,
-                      0,
-                      "Pm"
+                      10,
+                      30,
+                      "Am"
                     ],
                     "end_time": [
-                      5,
-                      15,
-                      "Pm"
+                      11,
+                      45,
+                      "Am"
                     ]
                   },
                   "location": [
@@ -192052,19 +192401,19 @@
                   "classtime": {
                     "days": "MW",
                     "start_time": [
-                      9,
+                      1,
                       0,
-                      "Am"
+                      "Pm"
                     ],
                     "end_time": [
-                      10,
+                      2,
                       15,
-                      "Am"
+                      "Pm"
                     ]
                   },
                   "location": [
                     "YDH",
-                    "0104F"
+                    "0104A"
                   ]
                 }
               }
@@ -192081,14 +192430,14 @@
                   "classtime": {
                     "days": "MW",
                     "start_time": [
-                      10,
-                      30,
-                      "Am"
+                      4,
+                      0,
+                      "Pm"
                     ],
                     "end_time": [
-                      11,
-                      45,
-                      "Am"
+                      5,
+                      15,
+                      "Pm"
                     ]
                   },
                   "location": [
@@ -197205,7 +197554,19 @@
             "class_meetings": [
               {
                 "InPerson": {
-                  "classtime": null,
+                  "classtime": {
+                    "days": "MW",
+                    "start_time": [
+                      9,
+                      30,
+                      "Am"
+                    ],
+                    "end_time": [
+                      12,
+                      20,
+                      "Pm"
+                    ]
+                  },
                   "location": [
                     "ANS",
                     "0504"
@@ -198487,29 +198848,6 @@
                   ]
                 }
               }
-            ]
-          }
-        ]
-      },
-      {
-        "code": "INST155",
-        "name": "Social Networking",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": [
-          "DSHS",
-          "SCIS"
-        ],
-        "description": "Introduces methods for analyzing and understanding how people use social media - social networking websites, blogging and microblogging, and other forms of online interaction and content generation - and their societal implications. Introduces students to the science and social science of network analysis. Through real world examples, including analysis of their own social networks, students develop skills for describing and understanding the patterns and usage of services like Facebook, Twitter, YouTube, and others.",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Instructor: TBA"
-            ],
-            "class_meetings": [
-              "OnlineAsync"
             ]
           }
         ]
@@ -204030,22 +204368,25 @@
           {
             "sec_code": "ESG1",
             "instructors": [
-              "Instructor: TBA"
+              "Timothy Suh"
             ],
             "class_meetings": [
               {
-                "OnlineSync": {
-                  "days": "Tu",
-                  "start_time": [
-                    9,
-                    30,
-                    "Am"
-                  ],
-                  "end_time": [
-                    11,
-                    0,
-                    "Am"
-                  ]
+                "InPerson": {
+                  "classtime": {
+                    "days": "M",
+                    "start_time": [
+                      9,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      10,
+                      30,
+                      "Am"
+                    ]
+                  },
+                  "location": null
                 }
               },
               "OnlineAsync"
@@ -204234,40 +204575,6 @@
         ]
       },
       {
-        "code": "INST398K",
-        "name": "Special Topics in Information Studies; Team Management for Information Science",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "Prerequisite: Minimum grade of C- in STAT100 or MATH115 or higher; and minimum grade of C- in INST126 or GEOG276; and minimum grade of C- in (PSYC100, SOCY105, or BSOS233) and a minimum of C- in INST335.<br><br> This upper-level seminar for undergraduates delves into the management of teams, including cross-cultural and diverse teams, using information science examples.  You will gain a better understanding of team characteristics (e.g. diversity) and team processes (e.g. conflicts) that affect outcomes (e.g. productivity, satisfaction).",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Instructor: TBA"
-            ],
-            "class_meetings": [
-              {
-                "OnlineSync": {
-                  "days": "W",
-                  "start_time": [
-                    2,
-                    0,
-                    "Pm"
-                  ],
-                  "end_time": [
-                    4,
-                    50,
-                    "Pm"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
         "code": "INST406",
         "name": "Cross Disciplinary Communication Lab",
         "credits": {
@@ -204319,7 +204626,7 @@
           {
             "sec_code": "ESG1",
             "instructors": [
-              "Instructor: TBA"
+              "Padric Mylod"
             ],
             "class_meetings": [
               "OnlineAsync"
@@ -204741,7 +205048,7 @@
           {
             "sec_code": "ESG1",
             "instructors": [
-              "Instructor: TBA"
+              "Arjav Shah"
             ],
             "class_meetings": [
               "OnlineAsync"
@@ -204761,7 +205068,7 @@
           {
             "sec_code": "ESG1",
             "instructors": [
-              "Instructor: TBA"
+              "Michael Prakhye"
             ],
             "class_meetings": [
               "OnlineAsync"
@@ -204781,7 +205088,7 @@
           {
             "sec_code": "ESG1",
             "instructors": [
-              "Instructor: TBA"
+              "Arjav Shah"
             ],
             "class_meetings": [
               "OnlineAsync"
@@ -204907,23 +205214,22 @@
                   "classtime": {
                     "days": "MW",
                     "start_time": [
-                      10,
-                      0,
-                      "Am"
+                      12,
+                      30,
+                      "Pm"
                     ],
                     "end_time": [
-                      10,
-                      50,
-                      "Am"
+                      1,
+                      45,
+                      "Pm"
                     ]
                   },
                   "location": [
-                    "EGR",
-                    "1108"
+                    "PLS",
+                    "1130"
                   ]
                 }
-              },
-              "OnlineAsync"
+              }
             ]
           }
         ]
@@ -207130,30 +207436,10 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Adi Mahalel"
+              "Instructor: TBA"
             ],
             "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "TuTh",
-                    "start_time": [
-                      3,
-                      30,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      4,
-                      45,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "ASY",
-                    "3203"
-                  ]
-                }
-              }
+              "Unspecified"
             ]
           }
         ]
@@ -208916,28 +209202,7 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "M",
-                    "start_time": [
-                      12,
-                      30,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      1,
-                      45,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "KNI",
-                    "3202"
-                  ]
-                }
-              },
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "W",
+                    "days": "MW",
                     "start_time": [
                       12,
                       30,
@@ -209188,7 +209453,7 @@
           "DSHU",
           "SCIS"
         ],
-        "description": "Examining the rise of social media and their impact on culture, business, government, politics, journalism and society, this course provides students with a broad contextual understanding of the multidisciplinary impacts of social media such as Twitter, Facebook and similar Internet-based services.",
+        "description": "How has social media changed the world, and how has the world changed social media? This course explores how social media has influenced relationships, culture, industry, politics, and the information environment, as well as how significant global events and technological advancements have contributed to the evolution of social media. This course gives students a broad contextual understanding of social media that they may apply in their daily lives as well as future academic inquiry.",
         "sections": [
           {
             "sec_code": "0201",
@@ -209713,14 +209978,35 @@
                       "Pm"
                     ],
                     "end_time": [
-                      7,
-                      45,
+                      6,
+                      50,
                       "Pm"
                     ]
                   },
                   "location": [
                     "TWS",
                     "0222B"
+                  ]
+                }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "Th",
+                    "start_time": [
+                      6,
+                      10,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      8,
+                      0,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "TWS",
+                    "0222A"
                   ]
                 }
               }
@@ -210785,43 +211071,6 @@
         ]
       },
       {
-        "code": "JOUR389V",
-        "name": "News Coverage of Special Topics; Local News Investigation",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "Prerequisite: JOUR320.<br><br> This class will research and report on the local real-life consequences of the nationwide 2020 police reform movement that followed the death at police hands of Black men and women. We will report on what local and state governments, including police agencies, have done to implement reforms; the police recruitment issues that followed this movement and where it stands now; and the effect on crime and justice in select, representative local communities.",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Dana Priest"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "M",
-                    "start_time": [
-                      9,
-                      30,
-                      "Am"
-                    ],
-                    "end_time": [
-                      12,
-                      15,
-                      "Pm"
-                    ]
-                  },
-                  "location": null
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
         "code": "JOUR389Z",
         "name": "News Coverage of Special Topics; Introduction to Music Journalism",
         "credits": {
@@ -211372,12 +211621,12 @@
       },
       {
         "code": "JOUR459J",
-        "name": "Special Topics in Journalism; A Critical Look at Media Reporting on Police Reform",
+        "name": "Special Topics in Journalism; The Media Role in Investigating Foreign and Domestic Extremists",
         "credits": {
           "Amount": 3
         },
         "gen_eds": null,
-        "description": "During the dramatic revelations of police brutality against Black men and women in the last five or so years, how well (or not) did the mainstream media do in investigating the problem and particular allegations, explaining the training and culture of police departments across the county that seem to be militarizing their tactics. How well did the media follow up, if at all, on these calls for reform and where they ended up. What does rising crime among youth in particular, tell us about how the media is doing its job on this critical American issue.",
+        "description": "The media has played a critical role in informing the public about significant threats from foreign terrorists and domestic extremists. Butthey were also highly reliant on government sources and susceptible to government hype and spin after the attacks of Sept. 11, 2001, and then mostly missed the growth of domestic extremists' groups that emerged on Jan. 6, 2020. In this course we will read significant examples of news and investigative reporting during this 20-year period,analyze its impact and relevance on the public policy and debate and examine the latest open-source methods for uncovering extremists' networks at home and abroad.",
         "sections": [
           {
             "sec_code": "0101",
@@ -211751,12 +212000,12 @@
                   "classtime": {
                     "days": "TuTh",
                     "start_time": [
-                      2,
+                      12,
                       0,
                       "Pm"
                     ],
                     "end_time": [
-                      3,
+                      1,
                       50,
                       "Pm"
                     ]
@@ -212942,43 +213191,6 @@
                     "KNI",
                     "2107"
                   ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "code": "JOUR689V",
-        "name": "News Coverage of Specialized Topics; Local News Investigation",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "Prerequisite: JOUR620.<br><br> This class will research and report on the local real-life consequences of the nationwide 2020 police reform movement that followed the death at police hands of Black men and women. We will report on what local and state governments, including police agencies, have done to implement reforms; the police recruitment issues that followed this movement and where it stands now; and the effect on crime and justice in select, representative local communities.",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Dana Priest"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "M",
-                    "start_time": [
-                      9,
-                      30,
-                      "Am"
-                    ],
-                    "end_time": [
-                      12,
-                      15,
-                      "Pm"
-                    ]
-                  },
-                  "location": null
                 }
               }
             ]
@@ -223837,8 +224049,8 @@
                     ]
                   },
                   "location": [
-                    "PHY",
-                    "1402"
+                    "SQH",
+                    "1101"
                   ]
                 }
               }
@@ -247857,6 +248069,46 @@
         ]
       },
       {
+        "code": "MUSC651",
+        "name": "The Theories of Heinrich Schenker",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "The analytical methods of Heinrich Schenker with application of those theories to musical literature from the Baroque, Classical and Romantic periods.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Thomas DeLio"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "W",
+                    "start_time": [
+                      2,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      4,
+                      30,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "PAC",
+                    "2164"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
         "code": "MUSC653",
         "name": "Jazz Improvisation I",
         "credits": {
@@ -263821,19 +264073,19 @@
                   "classtime": {
                     "days": "TuTh",
                     "start_time": [
-                      9,
-                      30,
-                      "Am"
+                      2,
+                      0,
+                      "Pm"
                     ],
                     "end_time": [
-                      10,
-                      45,
-                      "Am"
+                      3,
+                      15,
+                      "Pm"
                     ]
                   },
                   "location": [
-                    "PHY",
-                    "4221"
+                    "ESJ",
+                    "2309"
                   ]
                 }
               }
@@ -265664,7 +265916,7 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "MW",
+                    "days": "MWF",
                     "start_time": [
                       10,
                       0,
@@ -277504,21 +277756,21 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "W",
+                    "days": "Tu",
                     "start_time": [
-                      9,
-                      30,
-                      "Am"
+                      1,
+                      0,
+                      "Pm"
                     ],
                     "end_time": [
-                      12,
-                      0,
+                      3,
+                      30,
                       "Pm"
                     ]
                   },
                   "location": [
                     "BPS",
-                    "1234"
+                    "1140A"
                   ]
                 }
               }
@@ -278052,7 +278304,7 @@
           "Amount": 3
         },
         "gen_eds": null,
-        "description": "",
+        "description": "This Ph.D. level seminar will explore and critically examine principles,methodologies, and analytical approaches for research involving complex social/organizational systems and dynamics that span multiple levels of analysis (e.g., time, individual, dyad, team, organization, society). Topics of discussion include the historical foundations of research on social/organizational systems, methodologies and analytical tools for studying multilevel systems, and emerging techniques for representing dynamic phenomena in complex social/organizational systems. The goal of this course is to equip students with the requisite knowledge and skills for studying how human behavior, cognition, affect, and social interaction shape and are shaped over time in response to other actors and the environment, as well as how psychological, social, and organizational outcomes emerge from these processes.",
         "sections": [
           {
             "sec_code": "0101",
@@ -278075,7 +278327,10 @@
                       "Pm"
                     ]
                   },
-                  "location": null
+                  "location": [
+                    "EGR",
+                    "1110"
+                  ]
                 }
               }
             ]
@@ -282234,16 +282489,15 @@
         ]
       },
       {
-        "code": "SOCY243",
-        "name": "The Family: Diversity, Inequality, and Social Change",
+        "code": "SOCY245",
+        "name": "The Family in Contemporary American Society",
         "credits": {
           "Amount": 3
         },
         "gen_eds": [
-          "DSSP",
           "DVUP"
         ],
-        "description": "An exploration of diversity and inequality in family life, focusing on empirical patterns and trends, political and cultural debates, and policy issues, including the major theories and research methods used in the sociological study of the family in a plural society.",
+        "description": "This is a course in the sociology of the family as an institutional arena in the United States. Students will become familiar with the empirical patterns and trends, political and cultural debates, and policy issues concerning families - and the major theories and research methods used in the sociological study of the family. The readings include a textbook and a research monograph. To succeed, students will attend lectures and participate in discussion; complete quizzes and in-class writing assignments; and take a midterm and final exam.",
         "sections": [
           {
             "sec_code": "0101",
@@ -297959,6 +298213,46 @@
         ]
       },
       {
+        "code": "TLPL675",
+        "name": "Embracing Diversity in Classroom Communities",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "The course aims to help students understand race, class, gender, and sexuality as systems of privilege, exclusion, marginalization, and the centrality of embracing diversity in the classroom communities to promote the success of all students.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Keisha Allen"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "Tu",
+                    "start_time": [
+                      4,
+                      15,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      7,
+                      0,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "EDU",
+                    "3315"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
         "code": "TLPL687",
         "name": "Politics of Education",
         "credits": {
@@ -305353,35 +305647,6 @@
                     12,
                     15,
                     "Pm"
-                  ]
-                }
-              }
-            ]
-          },
-          {
-            "sec_code": "0801",
-            "instructors": [
-              "Instructor: TBA"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "MWF",
-                    "start_time": [
-                      9,
-                      0,
-                      "Am"
-                    ],
-                    "end_time": [
-                      9,
-                      50,
-                      "Am"
-                    ]
-                  },
-                  "location": [
-                    "HBK",
-                    "1112"
                   ]
                 }
               }
