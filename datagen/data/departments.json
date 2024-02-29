@@ -4760,8 +4760,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Amy Burk",
-              "Rose Cardinal"
+              "Rose Cardinal",
+              "Amy Burk"
             ],
             "class_meetings": [
               "OnlineAsync",
@@ -5368,8 +5368,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "J Rico",
-              "Fabiana De Freitas Cardoso"
+              "Fabiana De Freitas Cardoso",
+              "J Rico"
             ],
             "class_meetings": [
               {
@@ -6104,19 +6104,19 @@
                   "classtime": {
                     "days": "TuTh",
                     "start_time": [
-                      9,
-                      30,
+                      11,
+                      0,
                       "Am"
                     ],
                     "end_time": [
-                      10,
-                      45,
-                      "Am"
+                      12,
+                      15,
+                      "Pm"
                     ]
                   },
                   "location": [
                     "ANS",
-                    "0412"
+                    "0408"
                   ]
                 }
               }
@@ -6298,19 +6298,19 @@
                   "classtime": {
                     "days": "TuTh",
                     "start_time": [
-                      9,
-                      30,
+                      11,
+                      0,
                       "Am"
                     ],
                     "end_time": [
-                      10,
-                      45,
-                      "Am"
+                      12,
+                      15,
+                      "Pm"
                     ]
                   },
                   "location": [
                     "ANS",
-                    "0412"
+                    "0408"
                   ]
                 }
               },
@@ -13046,8 +13046,8 @@
             "sec_code": "0101",
             "instructors": [
               "Julie Gabrielli",
-              "Ralph Bennett",
-              "Brittany L Williams"
+              "Brittany L Williams",
+              "Ralph Bennett"
             ],
             "class_meetings": [
               {
@@ -29023,7 +29023,7 @@
         "description": "Designed to help you (students) explore the future of you, business, and society. Even as the nature of business (the how) evolves with technology, the purpose of business --to create individual and social prosperity (the why) --remains the same. This course will integrate the \"why\" and the \"how\" to prepare students for the future of work. Students will learn the foundational concepts of how to lead themselves with purpose and develop win-win relationships. Students will also learn how organizations solve unmet needs in society, and how they develop and leverage the power of technology and new business practices to create value in a sound and ethical way.",
         "sections": [
           {
-            "sec_code": "FP01",
+            "sec_code": "0101",
             "instructors": [
               "Rajshree Agarwal"
             ],
@@ -29033,26 +29033,41 @@
                   "classtime": {
                     "days": "TuTh",
                     "start_time": [
-                      5,
-                      30,
+                      2,
+                      0,
                       "Pm"
                     ],
                     "end_time": [
-                      6,
-                      50,
+                      3,
+                      15,
                       "Pm"
                     ]
                   },
-                  "location": [
-                    "VMH",
-                    "1212"
-                  ]
+                  "location": null
+                }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "Tu",
+                    "start_time": [
+                      6,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      7,
+                      0,
+                      "Pm"
+                    ]
+                  },
+                  "location": null
                 }
               }
             ]
           },
           {
-            "sec_code": "FP02",
+            "sec_code": "0201",
             "instructors": [
               "Christine Schaaf"
             ],
@@ -29062,20 +29077,35 @@
                   "classtime": {
                     "days": "TuTh",
                     "start_time": [
-                      5,
-                      30,
+                      2,
+                      0,
                       "Pm"
                     ],
                     "end_time": [
-                      6,
-                      50,
+                      3,
+                      15,
                       "Pm"
                     ]
                   },
-                  "location": [
-                    "VMH",
-                    "1212"
-                  ]
+                  "location": null
+                }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "Tu",
+                    "start_time": [
+                      6,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      7,
+                      0,
+                      "Pm"
+                    ]
+                  },
+                  "location": null
                 }
               }
             ]
@@ -29096,8 +29126,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Benjamin Huffman",
-              "Joshua Cocker"
+              "Joshua Cocker",
+              "Benjamin Huffman"
             ],
             "class_meetings": [
               {
@@ -39557,8 +39587,8 @@
           {
             "sec_code": "0501",
             "instructors": [
-              "Rellie Rozin",
-              "Roy Thomason"
+              "Roy Thomason",
+              "Rellie Rozin"
             ],
             "class_meetings": [
               {
@@ -40801,46 +40831,6 @@
         ]
       },
       {
-        "code": "BSCI127",
-        "name": "Human-Nature Conflicts",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "What are we doing to our planet? We have profound impacts on our species, other species, and our shared environment. In 'Human and Nature Conflicts', we explore the relationships between humanity and the natural world through the lens of socio-economic disparities around the globe.  We will investigate human-nature conflicts, from environmental ethics to the pursuit of environmental justice and consider issues that shape them. We will also engage in debate, collaborate on group projects, and unleash our critical thinking skills as we grapple with some of the big questions of our time.  Using an interdisciplinary approach that draws on insights from the social and natural sciences, this course aims to equip students with the knowledge and analytical skills necessary to engage with pressing environmental challenges and work towards more sustainable and just societies.",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Magdalene Ngeve"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "TuTh",
-                    "start_time": [
-                      12,
-                      30,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      1,
-                      45,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "PLS",
-                    "1113"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
         "code": "BSCI135",
         "name": "Amazing Green: Plants that Transformed the World",
         "credits": {
@@ -41193,7 +41183,7 @@
           {
             "sec_code": "6201",
             "instructors": [
-              "Instructor: TBA"
+              "Magdalene Ngeve"
             ],
             "class_meetings": [
               {
@@ -44049,8 +44039,8 @@
           {
             "sec_code": "1108",
             "instructors": [
-              "Justicia Opoku-Edusei",
-              "Caitlin Fox"
+              "Caitlin Fox",
+              "Justicia Opoku-Edusei"
             ],
             "class_meetings": [
               {
@@ -44100,8 +44090,8 @@
           {
             "sec_code": "1109",
             "instructors": [
-              "Justicia Opoku-Edusei",
-              "Caitlin Fox"
+              "Caitlin Fox",
+              "Justicia Opoku-Edusei"
             ],
             "class_meetings": [
               {
@@ -44417,8 +44407,8 @@
           {
             "sec_code": "0109",
             "instructors": [
-              "Caitlin Fox",
-              "Maira Goytia"
+              "Maira Goytia",
+              "Caitlin Fox"
             ],
             "class_meetings": [
               {
@@ -46752,8 +46742,8 @@
           {
             "sec_code": "ESG1",
             "instructors": [
-              "Annie Foster Ahmed",
-              "Tracy Odim"
+              "Tracy Odim",
+              "Annie Foster Ahmed"
             ],
             "class_meetings": [
               {
@@ -48092,8 +48082,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Thomas Holtz",
-              "John Merck"
+              "John Merck",
+              "Thomas Holtz"
             ],
             "class_meetings": [
               {
@@ -49312,8 +49302,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Brian Pierce",
-              "Brantley Hall"
+              "Brantley Hall",
+              "Brian Pierce"
             ],
             "class_meetings": [
               {
@@ -49363,8 +49353,8 @@
           {
             "sec_code": "0102",
             "instructors": [
-              "Brian Pierce",
-              "Brantley Hall"
+              "Brantley Hall",
+              "Brian Pierce"
             ],
             "class_meetings": [
               {
@@ -49425,8 +49415,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Brian Pierce",
-              "Brantley Hall"
+              "Brantley Hall",
+              "Brian Pierce"
             ],
             "class_meetings": [
               {
@@ -54567,8 +54557,8 @@
                     ]
                   },
                   "location": [
-                    "SKN",
-                    "1115"
+                    "TMH",
+                    "0225"
                   ]
                 }
               }
@@ -65183,6 +65173,15 @@
                   ]
                 }
               }
+            ]
+          },
+          {
+            "sec_code": "ME01",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              "Unspecified"
             ]
           }
         ]
@@ -88012,7 +88011,7 @@
                   },
                   "location": [
                     "IRB",
-                    "0318"
+                    "1116"
                   ]
                 }
               }
@@ -88190,7 +88189,7 @@
                   },
                   "location": [
                     "IRB",
-                    "1116"
+                    "0318"
                   ]
                 }
               }
@@ -89375,7 +89374,7 @@
                   },
                   "location": [
                     "IRB",
-                    "0318"
+                    "1116"
                   ]
                 }
               }
@@ -94701,6 +94700,46 @@
         ]
       },
       {
+        "code": "COMM459B",
+        "name": "Special Topics in Science Communication; Misinformation, Society, and Science Communication",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "This course explores misinformation and its impact on science communication and public attitudes towards science. We will examine how misinformation spreads in our current media environment, how people form attitudes about science, why people believe misinformation and what it means to be misinformed , and the challenges of correcting misinformation especially for new or uncertain areas of science. We will draw on theory and current science examples such as vaccines, nuclear energy, artificial intelligence, and gene editing.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "TuTh",
+                    "start_time": [
+                      9,
+                      30,
+                      "Am"
+                    ],
+                    "end_time": [
+                      10,
+                      45,
+                      "Am"
+                    ]
+                  },
+                  "location": [
+                    "SQH",
+                    "1103"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
         "code": "COMM476",
         "name": "Language, Communication, and Action",
         "credits": {
@@ -94841,6 +94880,46 @@
         "gen_eds": null,
         "description": "",
         "sections": null
+      },
+      {
+        "code": "COMM498A",
+        "name": "Seminar; Black Discourse in Digital Communication",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Rianna Walcott"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "TuTh",
+                    "start_time": [
+                      3,
+                      30,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      4,
+                      45,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "HBK",
+                    "0105"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
       },
       {
         "code": "COMM498J",
@@ -103550,8 +103629,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "John Shea",
-              "Boragan Aruoba"
+              "Boragan Aruoba",
+              "John Shea"
             ],
             "class_meetings": [
               {
@@ -103612,8 +103691,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Lawrence Ausubel",
-              "Emel Filiz Ozbay"
+              "Emel Filiz Ozbay",
+              "Lawrence Ausubel"
             ],
             "class_meetings": [
               {
@@ -107606,35 +107685,6 @@
                 }
               }
             ]
-          },
-          {
-            "sec_code": "0301",
-            "instructors": [
-              "Instructor: TBA"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "MW",
-                    "start_time": [
-                      12,
-                      30,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      1,
-                      45,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "EDU",
-                    "2119"
-                  ]
-                }
-              }
-            ]
           }
         ]
       },
@@ -109532,7 +109582,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Katryna Andrusik"
+              "Cherise Hunter"
             ],
             "class_meetings": [
               {
@@ -109846,8 +109896,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Jennifer McCatharn",
-              "Melissa Defayette"
+              "Melissa Defayette",
+              "Jennifer McCatharn"
             ],
             "class_meetings": [
               {
@@ -111256,8 +111306,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Brittani Berry",
-              "Christie De Leon"
+              "Christie De Leon",
+              "Brittani Berry"
             ],
             "class_meetings": [
               {
@@ -113760,6 +113810,29 @@
                 }
               }
             ]
+          },
+          {
+            "sec_code": "AEA1",
+            "instructors": [
+              "Stuart Laurence"
+            ],
+            "class_meetings": [
+              {
+                "OnlineSync": {
+                  "days": "TuTh",
+                  "start_time": [
+                    2,
+                    0,
+                    "Pm"
+                  ],
+                  "end_time": [
+                    3,
+                    15,
+                    "Pm"
+                  ]
+                }
+              }
+            ]
           }
         ]
       },
@@ -115807,8 +115880,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Ahmet Aydilek",
-              "Yunfeng Zhang"
+              "Yunfeng Zhang",
+              "Ahmet Aydilek"
             ],
             "class_meetings": [
               {
@@ -116680,7 +116753,7 @@
       },
       {
         "code": "ENCE688I",
-        "name": "Advanced Topics in Civil Engineering",
+        "name": "Advanced Topics in Civil Engineering; Discrete Choice Analysis",
         "credits": {
           "Range": [
             1,
@@ -117007,14 +117080,14 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "Tu",
+                    "days": "W",
                     "start_time": [
-                      3,
+                      12,
                       0,
                       "Pm"
                     ],
                     "end_time": [
-                      5,
+                      2,
                       50,
                       "Pm"
                     ]
@@ -117190,14 +117263,14 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "W",
+                    "days": "Tu",
                     "start_time": [
-                      12,
+                      3,
                       0,
                       "Pm"
                     ],
                     "end_time": [
-                      3,
+                      6,
                       0,
                       "Pm"
                     ]
@@ -117298,7 +117371,7 @@
           {
             "sec_code": "ESG1",
             "instructors": [
-              "Nestor Michael Tiglao"
+              "Romel Gomez"
             ],
             "class_meetings": [
               {
@@ -117339,7 +117412,7 @@
                   },
                   "location": [
                     "BLD4",
-                    "5202"
+                    "3202"
                   ]
                 }
               }
@@ -117366,13 +117439,13 @@
                 "OnlineSync": {
                   "days": "Th",
                   "start_time": [
-                    10,
-                    0,
+                    9,
+                    30,
                     "Am"
                   ],
                   "end_time": [
                     12,
-                    30,
+                    0,
                     "Pm"
                   ]
                 }
@@ -126580,8 +126653,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Benjamin Huffman",
-              "Joshua Cocker"
+              "Joshua Cocker",
+              "Benjamin Huffman"
             ],
             "class_meetings": [
               {
@@ -135938,7 +136011,7 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "MW",
+                    "days": "M",
                     "start_time": [
                       2,
                       0,
@@ -135953,6 +136026,21 @@
                   "location": [
                     "ANS",
                     "0402"
+                  ]
+                }
+              },
+              {
+                "OnlineSync": {
+                  "days": "W",
+                  "start_time": [
+                    2,
+                    0,
+                    "Pm"
+                  ],
+                  "end_time": [
+                    3,
+                    15,
+                    "Pm"
                   ]
                 }
               }
@@ -144429,8 +144517,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Ichiro Takeuchi",
-              "Aaron Kusne"
+              "Aaron Kusne",
+              "Ichiro Takeuchi"
             ],
             "class_meetings": [
               {
@@ -144952,8 +145040,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Ichiro Takeuchi",
-              "Aaron Kusne"
+              "Aaron Kusne",
+              "Ichiro Takeuchi"
             ],
             "class_meetings": [
               {
@@ -145859,8 +145947,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Amir Riaz",
-              "Cecilia Huertas Cerdeira"
+              "Cecilia Huertas Cerdeira",
+              "Amir Riaz"
             ],
             "class_meetings": [
               {
@@ -145910,8 +145998,8 @@
           {
             "sec_code": "0102",
             "instructors": [
-              "Amir Riaz",
-              "Cecilia Huertas Cerdeira"
+              "Cecilia Huertas Cerdeira",
+              "Amir Riaz"
             ],
             "class_meetings": [
               {
@@ -146074,8 +146162,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Amir Riaz",
-              "Damena Agonafer"
+              "Damena Agonafer",
+              "Amir Riaz"
             ],
             "class_meetings": [
               {
@@ -146125,8 +146213,8 @@
           {
             "sec_code": "0102",
             "instructors": [
-              "Amir Riaz",
-              "Damena Agonafer"
+              "Damena Agonafer",
+              "Amir Riaz"
             ],
             "class_meetings": [
               {
@@ -152664,8 +152752,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Raymond Weil",
-              "Eni Baballari"
+              "Eni Baballari",
+              "Raymond Weil"
             ],
             "class_meetings": [
               {
@@ -152715,8 +152803,8 @@
           {
             "sec_code": "0102",
             "instructors": [
-              "Raymond Weil",
-              "Eni Baballari"
+              "Eni Baballari",
+              "Raymond Weil"
             ],
             "class_meetings": [
               {
@@ -156564,6 +156652,53 @@
             ]
           },
           {
+            "sec_code": "0108",
+            "instructors": [
+              "Typhanye Dyer"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "TuTh",
+                    "start_time": [
+                      3,
+                      30,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      4,
+                      20,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "ESJ",
+                    "0224"
+                  ]
+                }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "M",
+                    "start_time": [
+                      11,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      11,
+                      50,
+                      "Am"
+                    ]
+                  },
+                  "location": null
+                }
+              }
+            ]
+          },
+          {
             "sec_code": "0201",
             "instructors": [
               "Typhanye Dyer"
@@ -156979,6 +157114,56 @@
                   "location": [
                     "SPH",
                     "0116B"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "sec_code": "0105",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "TuTh",
+                    "start_time": [
+                      11,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      11,
+                      50,
+                      "Am"
+                    ]
+                  },
+                  "location": [
+                    "ESJ",
+                    "0202"
+                  ]
+                }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "F",
+                    "start_time": [
+                      8,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      9,
+                      50,
+                      "Am"
+                    ]
+                  },
+                  "location": [
+                    "SPH",
+                    "0121"
                   ]
                 }
               }
@@ -167185,8 +167370,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Thomas Holtz",
-              "John Merck"
+              "John Merck",
+              "Thomas Holtz"
             ],
             "class_meetings": [
               {
@@ -175197,8 +175382,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Michel Cukier",
-              "Mohammad Islam"
+              "Mohammad Islam",
+              "Michel Cukier"
             ],
             "class_meetings": [
               {
@@ -176442,7 +176627,7 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "MW",
+                    "days": "M",
                     "start_time": [
                       2,
                       0,
@@ -176457,6 +176642,21 @@
                   "location": [
                     "ANS",
                     "0402"
+                  ]
+                }
+              },
+              {
+                "OnlineSync": {
+                  "days": "W",
+                  "start_time": [
+                    2,
+                    0,
+                    "Pm"
+                  ],
+                  "end_time": [
+                    3,
+                    15,
+                    "Pm"
                   ]
                 }
               }
@@ -186016,46 +186216,6 @@
         ]
       },
       {
-        "code": "HIST419K",
-        "name": "Special Topics in History; Radioactive Culture",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "Scientific and cultural history of radioactivity. Materials include scientific papers, images from popular culture, films, and graphic novels.",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Melinda Baldwin"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "W",
-                    "start_time": [
-                      10,
-                      0,
-                      "Am"
-                    ],
-                    "end_time": [
-                      12,
-                      30,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "TLF",
-                    "2100"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
         "code": "HIST419O",
         "name": "Special Topics in History; Plants &amp; Diaspora: Black and Indigenous Environmental History",
         "credits": {
@@ -186658,6 +186818,46 @@
         ]
       },
       {
+        "code": "HIST608M",
+        "name": "General Seminar; Science &amp; Technology",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Melinda Baldwin"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "W",
+                    "start_time": [
+                      6,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      8,
+                      30,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "TLF",
+                    "2101"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
         "code": "HIST608N",
         "name": "General Seminar; Global Interaction and Exchange",
         "credits": {
@@ -187202,8 +187402,8 @@
           {
             "sec_code": "0102",
             "instructors": [
-              "Priscilla Novak",
-              "Maushami DeSoto"
+              "Maushami DeSoto",
+              "Priscilla Novak"
             ],
             "class_meetings": [
               "OnlineAsync",
@@ -187264,8 +187464,8 @@
           {
             "sec_code": "0104",
             "instructors": [
-              "Priscilla Novak",
-              "Maushami DeSoto"
+              "Maushami DeSoto",
+              "Priscilla Novak"
             ],
             "class_meetings": [
               "OnlineAsync",
@@ -187404,6 +187604,37 @@
                     ],
                     "end_time": [
                       12,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "SPH",
+                    "0116B"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "sec_code": "0109",
+            "instructors": [
+              "Maushami DeSoto",
+              "Priscilla Novak"
+            ],
+            "class_meetings": [
+              "OnlineAsync",
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "F",
+                    "start_time": [
+                      1,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      1,
                       50,
                       "Pm"
                     ]
@@ -197212,46 +197443,6 @@
         ]
       },
       {
-        "code": "INAG201",
-        "name": "Agricultural Human Resources Management",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "The course introduces students to the study and application of the basic principles of human relations and personnel management. A variety of approaches to recruiting, training, delegating, motivating, and appraising employees are among the topics discussed.",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Kenneth Ingram"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "TuTh",
-                    "start_time": [
-                      9,
-                      30,
-                      "Am"
-                    ],
-                    "end_time": [
-                      10,
-                      45,
-                      "Am"
-                    ]
-                  },
-                  "location": [
-                    "JUL",
-                    "1123"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
         "code": "INAG203",
         "name": "Agricultural Finance",
         "credits": {
@@ -197269,15 +197460,15 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "TuTh",
+                    "days": "MWF",
                     "start_time": [
-                      11,
+                      1,
                       0,
-                      "Am"
+                      "Pm"
                     ],
                     "end_time": [
-                      12,
-                      15,
+                      1,
+                      50,
                       "Pm"
                     ]
                   },
@@ -197676,6 +197867,45 @@
         ]
       },
       {
+        "code": "INAG252",
+        "name": "Agricultural Public Relations",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": [
+          "DSSP"
+        ],
+        "description": "Introduces the fundamental concepts and procedures of public relations in agriculture. Topics include understanding external audiences; key practices in agricultural media relations, social media, executive communication, and crisis communication; and managing the research, planning, and evaluation aspects of the public relations process. Students will gain the public relations knowledge and skills necessary for communicating effectively with an organization's external audiences.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "TuTh",
+                    "start_time": [
+                      9,
+                      30,
+                      "Am"
+                    ],
+                    "end_time": [
+                      10,
+                      45,
+                      "Am"
+                    ]
+                  },
+                  "location": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
         "code": "INAG288",
         "name": "Internship",
         "credits": {
@@ -197942,6 +198172,15 @@
                   ]
                 }
               }
+            ]
+          },
+          {
+            "sec_code": "IM02",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              "OnlineAsync"
             ]
           }
         ]
@@ -199723,6 +199962,46 @@
                   "location": [
                     "CCC",
                     "1205"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "INST208Z",
+        "name": "Special Topics in Information Studies; Designing Tools for Tinkering and Learning",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "What do kids learn when playing with robots? How can video games teach people? Can people really learn a new language using an app? In this course, we will explore how technologies can help people learn. Central to the class will be looking at different types of tools, technologies, and environments, and investigating the various ways to help people learn. As part of the clas students will learn to see the world through the eyes of an educational technology designer and develop ways to create and evaluate technological tools for tinkering and learning. Along the way, we will apply an inclusive user-entered design process to a series of projects, which may include mobile applications, robotics, Internet of Things, toys, and games.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "M",
+                    "start_time": [
+                      2,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      4,
+                      45,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "HBK",
+                    "0302J"
                   ]
                 }
               }
@@ -205310,17 +205589,23 @@
             ],
             "class_meetings": [
               {
-                "OnlineSync": {
-                  "days": "MW",
-                  "start_time": [
-                    4,
-                    0,
-                    "Pm"
-                  ],
-                  "end_time": [
-                    5,
-                    15,
-                    "Pm"
+                "InPerson": {
+                  "classtime": {
+                    "days": "TuTh",
+                    "start_time": [
+                      9,
+                      30,
+                      "Am"
+                    ],
+                    "end_time": [
+                      10,
+                      45,
+                      "Am"
+                    ]
+                  },
+                  "location": [
+                    "HBK",
+                    "0115"
                   ]
                 }
               }
@@ -208806,7 +209091,7 @@
           {
             "sec_code": "FC03",
             "instructors": [
-              "Amber Moore"
+              "Mark Gray"
             ],
             "class_meetings": [
               {
@@ -209476,7 +209761,7 @@
           "DSHU",
           "SCIS"
         ],
-        "description": "Students will explore the realities of war through the work of journalists who pushed beyond the daily headlines, some risking life and limb, to challenge official versions and document uncomfortable realities about American conflicts.",
+        "description": "What role should the American news media play when the United States is at war? Students will explore the realities of war through the work of journalists who pushed beyond the daily headlines, some risking life and limb, to challenge official versions and document uncomfortable realities about American conflicts.",
         "sections": [
           {
             "sec_code": "0101",
@@ -210015,7 +210300,7 @@
           {
             "sec_code": "0201",
             "instructors": [
-              "Alanna Kopania"
+              "Instructor: TBA"
             ],
             "class_meetings": [
               {
@@ -212495,7 +212780,7 @@
           {
             "sec_code": "PWJ1",
             "instructors": [
-              "Chris Cioffi"
+              "Instructor: TBA"
             ],
             "class_meetings": [
               {
@@ -213306,21 +213591,7 @@
                   ]
                 }
               },
-              {
-                "OnlineSync": {
-                  "days": "Th",
-                  "start_time": [
-                    2,
-                    0,
-                    "Pm"
-                  ],
-                  "end_time": [
-                    3,
-                    15,
-                    "Pm"
-                  ]
-                }
-              }
+              "OnlineAsync"
             ]
           }
         ]
@@ -213724,7 +213995,7 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "MW",
+                    "days": "M",
                     "start_time": [
                       2,
                       0,
@@ -213739,6 +214010,21 @@
                   "location": [
                     "ANS",
                     "0402"
+                  ]
+                }
+              },
+              {
+                "OnlineSync": {
+                  "days": "W",
+                  "start_time": [
+                    2,
+                    0,
+                    "Pm"
+                  ],
+                  "end_time": [
+                    3,
+                    15,
+                    "Pm"
                   ]
                 }
               }
@@ -245966,46 +246252,6 @@
         "sections": null
       },
       {
-        "code": "MUSC448B",
-        "name": "Selected Topics in Music; Analysis of Popular Music",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "Cross-listed with MUSC699B. Credit only granted for MUSC448B or MUSC699B.",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Daniel Zimmerman"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "W",
-                    "start_time": [
-                      4,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      6,
-                      30,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "PAC",
-                    "2160"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
         "code": "MUSC448E",
         "name": "Financial Entrepreneurship for Arts Leaders",
         "credits": {
@@ -246896,8 +247142,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Corinne Hayes",
-              "Steven Bailey"
+              "Steven Bailey",
+              "Corinne Hayes"
             ],
             "class_meetings": [
               {
@@ -246934,8 +247180,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Corinne Hayes",
-              "Steven Bailey"
+              "Steven Bailey",
+              "Corinne Hayes"
             ],
             "class_meetings": [
               {
@@ -248596,46 +248842,6 @@
         "gen_eds": null,
         "description": "",
         "sections": null
-      },
-      {
-        "code": "MUSC699B",
-        "name": "Selected Topics in Music; Analysis of Popular Music",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "Cross-listed with MUSC448B. Credit only granted for MUSC448B or MUSC699B.",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Daniel Zimmerman"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "W",
-                    "start_time": [
-                      4,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      6,
-                      30,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "PAC",
-                    "2160"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
       },
       {
         "code": "MUSC699D",
@@ -251582,8 +251788,8 @@
           {
             "sec_code": "0105",
             "instructors": [
-              "Qin Wang",
-              "Abani Pradhan"
+              "Abani Pradhan",
+              "Qin Wang"
             ],
             "class_meetings": [
               {
@@ -256171,7 +256377,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Instructor: TBA"
+              "Nicholas Laskowski"
             ],
             "class_meetings": [
               {
@@ -256790,8 +256996,8 @@
                     ]
                   },
                   "location": [
-                    "ASY",
-                    "3217"
+                    "SKN",
+                    "1116"
                   ]
                 }
               }
@@ -256985,7 +257191,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Instructor: TBA"
+              "Nicholas Laskowski"
             ],
             "class_meetings": [
               {
@@ -275296,10 +275502,7 @@
         "code": "PSYC309F",
         "name": "Special Topics in Psychology",
         "credits": {
-          "Range": [
-            1,
-            3
-          ]
+          "Amount": 1
         },
         "gen_eds": null,
         "description": "",
@@ -279886,30 +280089,6 @@
         ]
       },
       {
-        "code": "RELS273",
-        "name": "Jesus, Mani, and Muhammad: The Dynamics of New Religious Movements",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": [
-          "DSHU",
-          "DVUP",
-          "SCIS"
-        ],
-        "description": "We examine three significant ancient religious figures: Jesus (d. 30s CE), Mani (d. 276 CE), and Muhammad (d. 632). All three were founders of long-lasting religions that were part of a dramatic change in the society and religion of the ancient world. Special areas of focus: the biographies of these founding figures, and how we know them; a historical approach to religious founders; and the sociology of new religious movements.",
-        "sections": [
-          {
-            "sec_code": "0103",
-            "instructors": [
-              "Instructor: TBA"
-            ],
-            "class_meetings": [
-              "Unspecified"
-            ]
-          }
-        ]
-      },
-      {
         "code": "RELS274",
         "name": "Jerusalem in Antiquity: The History of Sacred Space in a Holy City",
         "credits": {
@@ -282236,8 +282415,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Jeanette Snider",
-              "Rashawn Ray"
+              "Rashawn Ray",
+              "Jeanette Snider"
             ],
             "class_meetings": [
               {
@@ -291160,8 +291339,8 @@
           {
             "sec_code": "PLS1",
             "instructors": [
-              "Frauke Kreuter",
-              "Ashley Amaya"
+              "Ashley Amaya",
+              "Frauke Kreuter"
             ],
             "class_meetings": [
               {
@@ -291481,8 +291660,8 @@
           {
             "sec_code": "PLS1",
             "instructors": [
-              "Alexandra Breslin",
-              "Joerg Drechsler"
+              "Joerg Drechsler",
+              "Alexandra Breslin"
             ],
             "class_meetings": [
               {
@@ -291658,8 +291837,8 @@
           {
             "sec_code": "PLS1",
             "instructors": [
-              "Christoph Kern",
-              "Trent Buskirk"
+              "Trent Buskirk",
+              "Christoph Kern"
             ],
             "class_meetings": [
               {
@@ -295282,7 +295461,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Instructor: TBA"
+              "Karen Rehder"
             ],
             "class_meetings": [
               {
@@ -295330,7 +295509,7 @@
           {
             "sec_code": "0102",
             "instructors": [
-              "Instructor: TBA"
+              "Karen Rehder"
             ],
             "class_meetings": [
               {
@@ -295378,7 +295557,7 @@
           {
             "sec_code": "0103",
             "instructors": [
-              "Instructor: TBA"
+              "Karen Rehder"
             ],
             "class_meetings": [
               {
@@ -297283,7 +297462,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Instructor: TBA"
+              "Deborah Lewin"
             ],
             "class_meetings": [
               {
@@ -297313,7 +297492,7 @@
           {
             "sec_code": "0201",
             "instructors": [
-              "Instructor: TBA"
+              "Brooke Dalesio"
             ],
             "class_meetings": [
               {
@@ -297343,7 +297522,7 @@
           {
             "sec_code": "0301",
             "instructors": [
-              "Instructor: TBA"
+              "Tracy Dunheimer"
             ],
             "class_meetings": [
               {
@@ -299625,8 +299804,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Heather Mehrtens",
-              "Louise Godley"
+              "Louise Godley",
+              "Heather Mehrtens"
             ],
             "class_meetings": [
               {
