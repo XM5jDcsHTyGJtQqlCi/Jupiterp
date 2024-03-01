@@ -1905,7 +1905,7 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "TuTh",
+                    "days": "Tu",
                     "start_time": [
                       3,
                       30,
@@ -1918,8 +1918,8 @@
                     ]
                   },
                   "location": [
-                    "KEY",
-                    "0117"
+                    "JMZ",
+                    "2125"
                   ]
                 }
               }
@@ -4760,8 +4760,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Rose Cardinal",
-              "Amy Burk"
+              "Amy Burk",
+              "Rose Cardinal"
             ],
             "class_meetings": [
               "OnlineAsync",
@@ -5368,8 +5368,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Fabiana De Freitas Cardoso",
-              "J Rico"
+              "J Rico",
+              "Fabiana De Freitas Cardoso"
             ],
             "class_meetings": [
               {
@@ -12132,7 +12132,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Instructor: TBA"
+              "Jana VanderGoot"
             ],
             "class_meetings": [
               {
@@ -13046,8 +13046,8 @@
             "sec_code": "0101",
             "instructors": [
               "Julie Gabrielli",
-              "Brittany L Williams",
-              "Ralph Bennett"
+              "Ralph Bennett",
+              "Brittany L Williams"
             ],
             "class_meetings": [
               {
@@ -13125,7 +13125,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Instructor: TBA"
+              "Jana VanderGoot"
             ],
             "class_meetings": [
               {
@@ -22835,6 +22835,77 @@
                 }
               }
             ]
+          },
+          {
+            "sec_code": "FC01",
+            "instructors": [
+              "James Hunt"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "TuTh",
+                    "start_time": [
+                      6,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      7,
+                      15,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "ATL",
+                    "2400"
+                  ]
+                }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "M",
+                    "start_time": [
+                      6,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      8,
+                      0,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "ATL",
+                    "0254"
+                  ]
+                }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "F",
+                    "start_time": [
+                      1,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      1,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "ATL",
+                    "2400"
+                  ]
+                }
+              }
+            ]
           }
         ]
       },
@@ -28922,19 +28993,22 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "TuTh",
+                    "days": "W",
                     "start_time": [
-                      11,
+                      5,
                       0,
-                      "Am"
+                      "Pm"
                     ],
                     "end_time": [
-                      12,
-                      15,
+                      7,
+                      40,
                       "Pm"
                     ]
                   },
-                  "location": null
+                  "location": [
+                    "ESJ",
+                    "2212"
+                  ]
                 }
               }
             ]
@@ -29126,8 +29200,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Joshua Cocker",
-              "Benjamin Huffman"
+              "Benjamin Huffman",
+              "Joshua Cocker"
             ],
             "class_meetings": [
               {
@@ -39587,8 +39661,8 @@
           {
             "sec_code": "0501",
             "instructors": [
-              "Roy Thomason",
-              "Rellie Rozin"
+              "Rellie Rozin",
+              "Roy Thomason"
             ],
             "class_meetings": [
               {
@@ -44039,8 +44113,8 @@
           {
             "sec_code": "1108",
             "instructors": [
-              "Caitlin Fox",
-              "Justicia Opoku-Edusei"
+              "Justicia Opoku-Edusei",
+              "Caitlin Fox"
             ],
             "class_meetings": [
               {
@@ -44090,8 +44164,8 @@
           {
             "sec_code": "1109",
             "instructors": [
-              "Caitlin Fox",
-              "Justicia Opoku-Edusei"
+              "Justicia Opoku-Edusei",
+              "Caitlin Fox"
             ],
             "class_meetings": [
               {
@@ -44407,8 +44481,8 @@
           {
             "sec_code": "0109",
             "instructors": [
-              "Maira Goytia",
-              "Caitlin Fox"
+              "Caitlin Fox",
+              "Maira Goytia"
             ],
             "class_meetings": [
               {
@@ -46742,8 +46816,8 @@
           {
             "sec_code": "ESG1",
             "instructors": [
-              "Tracy Odim",
-              "Annie Foster Ahmed"
+              "Annie Foster Ahmed",
+              "Tracy Odim"
             ],
             "class_meetings": [
               {
@@ -48082,8 +48156,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "John Merck",
-              "Thomas Holtz"
+              "Thomas Holtz",
+              "John Merck"
             ],
             "class_meetings": [
               {
@@ -49302,8 +49376,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Brantley Hall",
-              "Brian Pierce"
+              "Brian Pierce",
+              "Brantley Hall"
             ],
             "class_meetings": [
               {
@@ -49353,8 +49427,8 @@
           {
             "sec_code": "0102",
             "instructors": [
-              "Brantley Hall",
-              "Brian Pierce"
+              "Brian Pierce",
+              "Brantley Hall"
             ],
             "class_meetings": [
               {
@@ -49415,8 +49489,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Brantley Hall",
-              "Brian Pierce"
+              "Brian Pierce",
+              "Brantley Hall"
             ],
             "class_meetings": [
               {
@@ -55011,22 +55085,19 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "TuTh",
+                    "days": "MW",
                     "start_time": [
-                      12,
+                      4,
                       0,
                       "Pm"
                     ],
                     "end_time": [
-                      1,
+                      5,
                       50,
                       "Pm"
                     ]
                   },
-                  "location": [
-                    "VMH",
-                    "2511"
-                  ]
+                  "location": null
                 }
               }
             ]
@@ -56452,7 +56523,7 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "W",
+                    "days": "M",
                     "start_time": [
                       6,
                       25,
@@ -56464,10 +56535,7 @@
                       "Pm"
                     ]
                   },
-                  "location": [
-                    "BA",
-                    "103"
-                  ]
+                  "location": null
                 }
               }
             ]
@@ -56481,7 +56549,7 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "M",
+                    "days": "W",
                     "start_time": [
                       6,
                       25,
@@ -56493,10 +56561,7 @@
                       "Pm"
                     ]
                   },
-                  "location": [
-                    "DC",
-                    "C3"
-                  ]
+                  "location": null
                 }
               },
               "Unspecified"
@@ -56551,7 +56616,7 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "W",
+                    "days": "M",
                     "start_time": [
                       6,
                       25,
@@ -56580,7 +56645,7 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "M",
+                    "days": "W",
                     "start_time": [
                       6,
                       25,
@@ -58849,6 +58914,29 @@
                 }
               },
               "OnlineAsync"
+            ]
+          },
+          {
+            "sec_code": "SO34",
+            "instructors": [
+              "Lu Zhang"
+            ],
+            "class_meetings": [
+              {
+                "OnlineSync": {
+                  "days": "Tu",
+                  "start_time": [
+                    8,
+                    45,
+                    "Pm"
+                  ],
+                  "end_time": [
+                    10,
+                    15,
+                    "Pm"
+                  ]
+                }
+              }
             ]
           }
         ]
@@ -65178,7 +65266,7 @@
           {
             "sec_code": "ME01",
             "instructors": [
-              "Instructor: TBA"
+              "Paul Albertus"
             ],
             "class_meetings": [
               "Unspecified"
@@ -97540,7 +97628,10 @@
                       "Pm"
                     ]
                   },
-                  "location": null
+                  "location": [
+                    "PAC",
+                    "1611"
+                  ]
                 }
               }
             ]
@@ -103629,8 +103720,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Boragan Aruoba",
-              "John Shea"
+              "John Shea",
+              "Boragan Aruoba"
             ],
             "class_meetings": [
               {
@@ -103691,8 +103782,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Emel Filiz Ozbay",
-              "Lawrence Ausubel"
+              "Lawrence Ausubel",
+              "Emel Filiz Ozbay"
             ],
             "class_meetings": [
               {
@@ -109896,8 +109987,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Melissa Defayette",
-              "Jennifer McCatharn"
+              "Jennifer McCatharn",
+              "Melissa Defayette"
             ],
             "class_meetings": [
               {
@@ -111306,8 +111397,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Christie De Leon",
-              "Brittani Berry"
+              "Brittani Berry",
+              "Christie De Leon"
             ],
             "class_meetings": [
               {
@@ -115880,8 +115971,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Yunfeng Zhang",
-              "Ahmet Aydilek"
+              "Ahmet Aydilek",
+              "Yunfeng Zhang"
             ],
             "class_meetings": [
               {
@@ -121226,6 +121317,88 @@
                   "location": [
                     "EGR",
                     "1110"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "ENEE301",
+        "name": "Current Trends in Electrical and Computer Engineering",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "A survey course on the current trends in Electrical and Computer Engineering (ECE). Students will be introduced to foundational knowledge of key technologies, providing them with technical information and a broad principled understanding of the relevance of these technologies to society. Students will acquire these knowledge bases through high-level lectures and hands-on experiential learning involving key technologies, including: energy generation and utilization, communication, advanced computing, information processing and machine intelligence, and autonomy.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "F",
+                    "start_time": [
+                      10,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      10,
+                      50,
+                      "Am"
+                    ]
+                  },
+                  "location": [
+                    "JMP",
+                    "2222"
+                  ]
+                }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "MW",
+                    "start_time": [
+                      11,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      12,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "AVW",
+                    "1322"
+                  ]
+                }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "TuTh",
+                    "start_time": [
+                      11,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      12,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "AVW",
+                    "1322"
                   ]
                 }
               }
@@ -126653,8 +126826,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Joshua Cocker",
-              "Benjamin Huffman"
+              "Benjamin Huffman",
+              "Joshua Cocker"
             ],
             "class_meetings": [
               {
@@ -143932,7 +144105,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Instructor: TBA"
+              "Christina Walter"
             ],
             "class_meetings": [
               "Unspecified"
@@ -144517,8 +144690,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Aaron Kusne",
-              "Ichiro Takeuchi"
+              "Ichiro Takeuchi",
+              "Aaron Kusne"
             ],
             "class_meetings": [
               {
@@ -145040,8 +145213,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Aaron Kusne",
-              "Ichiro Takeuchi"
+              "Ichiro Takeuchi",
+              "Aaron Kusne"
             ],
             "class_meetings": [
               {
@@ -145947,8 +146120,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Cecilia Huertas Cerdeira",
-              "Amir Riaz"
+              "Amir Riaz",
+              "Cecilia Huertas Cerdeira"
             ],
             "class_meetings": [
               {
@@ -145998,8 +146171,8 @@
           {
             "sec_code": "0102",
             "instructors": [
-              "Cecilia Huertas Cerdeira",
-              "Amir Riaz"
+              "Amir Riaz",
+              "Cecilia Huertas Cerdeira"
             ],
             "class_meetings": [
               {
@@ -146162,8 +146335,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Damena Agonafer",
-              "Amir Riaz"
+              "Amir Riaz",
+              "Damena Agonafer"
             ],
             "class_meetings": [
               {
@@ -146213,8 +146386,8 @@
           {
             "sec_code": "0102",
             "instructors": [
-              "Damena Agonafer",
-              "Amir Riaz"
+              "Amir Riaz",
+              "Damena Agonafer"
             ],
             "class_meetings": [
               {
@@ -152592,6 +152765,40 @@
         ]
       },
       {
+        "code": "ENSP360",
+        "name": "Every Drop Counts: Water, Food and Global Public Health",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "In-depth interdisciplinary study of the public health issues related to water use for global food production. Topics will include accessibility and availability of safe water for agriculture worldwide, potential microbiological and chemical hazards in agricultural water, alternative water sources such as reclaimed wastewater and return flows, food safety approaches to managing agricultural water, and agricultural influences on surface and groundwater quality. Political, social, and economic factors relating to agricultural water will be addressed, with special focus on regions that are leaders in innovative water management and regions where access to clean water for agriculture is a major challenge.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Leena Malayil"
+            ],
+            "class_meetings": [
+              {
+                "OnlineSync": {
+                  "days": "M",
+                  "start_time": [
+                    9,
+                    0,
+                    "Am"
+                  ],
+                  "end_time": [
+                    10,
+                    30,
+                    "Am"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
         "code": "ENSP386",
         "name": "Internship",
         "credits": {
@@ -152752,8 +152959,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Eni Baballari",
-              "Raymond Weil"
+              "Raymond Weil",
+              "Eni Baballari"
             ],
             "class_meetings": [
               {
@@ -152803,8 +153010,8 @@
           {
             "sec_code": "0102",
             "instructors": [
-              "Eni Baballari",
-              "Raymond Weil"
+              "Raymond Weil",
+              "Eni Baballari"
             ],
             "class_meetings": [
               {
@@ -167370,8 +167577,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "John Merck",
-              "Thomas Holtz"
+              "Thomas Holtz",
+              "John Merck"
             ],
             "class_meetings": [
               {
@@ -173069,8 +173276,8 @@
                     ]
                   },
                   "location": [
-                    "JMZ",
-                    "0103"
+                    "SPH",
+                    "1301"
                   ]
                 }
               }
@@ -173656,6 +173863,46 @@
                   "location": [
                     "TYD",
                     "0101"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "GVPT429K",
+        "name": "Problems in Political Behavior",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "Prerequisite: GVPT201. Restriction: Must be in Government &amp; Politics program.<br><br> This course will critically assess empirical research on the causes and consequences of contentious political behaviors such strikes, riots, peaceful protests, and insurrections with a particular focus on efforts to address these questions using quantitative methods. Topics we will address throughout the course include: why some protest campaigns succeed while others fail, the role of social media in coordinating demonstrations, and the impact of riots on public opinion and government policy.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Neil Lund"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "TuTh",
+                    "start_time": [
+                      2,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      3,
+                      15,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "TYD",
+                    "2111"
                   ]
                 }
               }
@@ -175382,8 +175629,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Mohammad Islam",
-              "Michel Cukier"
+              "Michel Cukier",
+              "Mohammad Islam"
             ],
             "class_meetings": [
               {
@@ -176085,6 +176332,46 @@
                   "location": [
                     "VMH",
                     "1407"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "HBUS307",
+        "name": "Business Experience Reflection",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "A business experience is defined as an experiential learning activity either with an external organization, i.e. an internship, or with a University of Maryland organization, that will provide valuable, hands-on experiences to supplement the knowledge learned in the IBH courses.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Elizabeth Galvin"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "TuTh",
+                    "start_time": [
+                      9,
+                      30,
+                      "Am"
+                    ],
+                    "end_time": [
+                      10,
+                      45,
+                      "Am"
+                    ]
+                  },
+                  "location": [
+                    "PFR",
+                    "1111"
                   ]
                 }
               }
@@ -179811,8 +180098,8 @@
                     ]
                   },
                   "location": [
-                    "TYD",
-                    "1102"
+                    "ASY",
+                    "3207"
                   ]
                 }
               },
@@ -187371,8 +187658,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Maushami DeSoto",
-              "Priscilla Novak"
+              "Priscilla Novak",
+              "Maushami DeSoto"
             ],
             "class_meetings": [
               "OnlineAsync",
@@ -187588,8 +187875,8 @@
           {
             "sec_code": "0108",
             "instructors": [
-              "Maushami DeSoto",
-              "Priscilla Novak"
+              "Priscilla Novak",
+              "Maushami DeSoto"
             ],
             "class_meetings": [
               "OnlineAsync",
@@ -209374,14 +209661,14 @@
             "class_meetings": [
               {
                 "OnlineSync": {
-                  "days": "W",
+                  "days": "M",
                   "start_time": [
-                    9,
+                    10,
                     0,
                     "Am"
                   ],
                   "end_time": [
-                    9,
+                    10,
                     50,
                     "Am"
                   ]
@@ -211348,6 +211635,46 @@
                   "location": [
                     "KNI",
                     "2107"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "JOUR389X",
+        "name": "News Coverage of Special Topics; Investigative Reporting with Artificial Intelligence and Open Source Intelligence (OSINT) Data",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "Prerequisite: Permission of instructor (smussend@umd.edu). Some prior exposure to at least one programming or scripting language, like Python,R or JavaScript, is recommended. If you lack that, completing a few introductory, online programming tutorials assigned by the instructor before the semester starts is strongly recommended.<br><br> A project-based skills course that teaches students to use cutting-edge investigative techniques that employ artificial intelligence, machine learning, generative language models or computational analysis of open source intelligence data sources, like near-real-time satellite imagery,global flight and shipping data, repositories of millions of leaked digital documents and massive collections of video files. Students will learn how leading news organizations, OSINT researchers, human rights groups and academic researchers are pioneering advanced methods to tell important stories about, for example, secret Chinese prison camps, networks of global shell companies shielding the ultra-wealthy from taxes, uncapped oil wells leaking climate-heating methane into the atmosphere, etc.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Sean Mussenden"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "M",
+                    "start_time": [
+                      1,
+                      30,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      4,
+                      15,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "KNI",
+                    "3210"
                   ]
                 }
               }
@@ -213475,6 +213802,46 @@
                   "location": [
                     "KNI",
                     "2107"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "JOUR689X",
+        "name": "News Coverage of Specialized Topics; Investigative Reporting with Artificial Intelligence and Open Source Intelligence (OSINT) Data",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "Prerequisite: Permission of instructor (smussend@umd.edu). Some prior exposure to at least one programming or scripting language, like Python,R or JavaScript, is recommended. If you lack that, completing a few introductory, online programming tutorials assigned by the instructor before the semester starts is strongly recommended.<br><br> A project-based skills course that teaches students to use cutting-edge investigative techniques that employ artificial intelligence, machine learning, generative language models or computational analysis of open source intelligence data sources, like near-real-time satellite imagery,global flight and shipping data, repositories of millions of leaked digital documents and massive collections of video files. Students will learn how leading news organizations, OSINT researchers, human rights groups and academic researchers are pioneering advanced methods to tell important stories about, for example, secret Chinese prison camps, networks of global shell companies shielding the ultra-wealthy from taxes, uncapped oil wells leaking climate-heating methane into the atmosphere, etc.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Sean Mussenden"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "M",
+                    "start_time": [
+                      1,
+                      30,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      4,
+                      15,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "KNI",
+                    "3210"
                   ]
                 }
               }
@@ -236435,7 +236802,7 @@
           {
             "sec_code": "0111",
             "instructors": [
-              "Allan Yashinski"
+              "Hatice Sahinoglu"
             ],
             "class_meetings": [
               {
@@ -236485,7 +236852,7 @@
           {
             "sec_code": "0112",
             "instructors": [
-              "Allan Yashinski"
+              "Hatice Sahinoglu"
             ],
             "class_meetings": [
               {
@@ -236535,7 +236902,7 @@
           {
             "sec_code": "0113",
             "instructors": [
-              "Allan Yashinski"
+              "Hatice Sahinoglu"
             ],
             "class_meetings": [
               {
@@ -236585,7 +236952,7 @@
           {
             "sec_code": "0121",
             "instructors": [
-              "Allan Yashinski"
+              "Hatice Sahinoglu"
             ],
             "class_meetings": [
               {
@@ -236635,7 +237002,7 @@
           {
             "sec_code": "0122",
             "instructors": [
-              "Allan Yashinski"
+              "Hatice Sahinoglu"
             ],
             "class_meetings": [
               {
@@ -236685,7 +237052,7 @@
           {
             "sec_code": "0123",
             "instructors": [
-              "Allan Yashinski"
+              "Hatice Sahinoglu"
             ],
             "class_meetings": [
               {
@@ -236735,7 +237102,7 @@
           {
             "sec_code": "0131",
             "instructors": [
-              "Allan Yashinski"
+              "Hatice Sahinoglu"
             ],
             "class_meetings": [
               {
@@ -236785,7 +237152,7 @@
           {
             "sec_code": "0132",
             "instructors": [
-              "Allan Yashinski"
+              "Hatice Sahinoglu"
             ],
             "class_meetings": [
               {
@@ -236835,7 +237202,7 @@
           {
             "sec_code": "0133",
             "instructors": [
-              "Allan Yashinski"
+              "Hatice Sahinoglu"
             ],
             "class_meetings": [
               {
@@ -239139,6 +239506,40 @@
         ]
       },
       {
+        "code": "MIEH333",
+        "name": "Every Drop Counts: Water, Food and Global Public Health",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "In-depth interdisciplinary study of the public health issues related to water use for global food production. Topics will include accessibility and availability of safe water for agriculture worldwide, potential microbiological and chemical hazards in agricultural water, alternative water sources such as reclaimed wastewater and return flows, food safety approaches to managing agricultural water, and agricultural influences on surface and groundwater quality. Political, social, and economic factors relating to agricultural water will be addressed, with special focus on regions that are leaders in innovative water management and regions where access to clean water for agriculture is a major challenge.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Leena Malayil"
+            ],
+            "class_meetings": [
+              {
+                "OnlineSync": {
+                  "days": "M",
+                  "start_time": [
+                    9,
+                    0,
+                    "Am"
+                  ],
+                  "end_time": [
+                    10,
+                    30,
+                    "Am"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
         "code": "MIEH600",
         "name": "Foundations of Environmental Health",
         "credits": {
@@ -240947,6 +241348,35 @@
                   "location": [
                     "PAC",
                     "1230"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "sec_code": "FC01",
+            "instructors": [
+              "Gerard Kunkel"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "MW",
+                    "start_time": [
+                      3,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      3,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "PAC",
+                    "2168"
                   ]
                 }
               }
@@ -247142,8 +247572,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Steven Bailey",
-              "Corinne Hayes"
+              "Corinne Hayes",
+              "Steven Bailey"
             ],
             "class_meetings": [
               {
@@ -247180,8 +247610,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Steven Bailey",
-              "Corinne Hayes"
+              "Corinne Hayes",
+              "Steven Bailey"
             ],
             "class_meetings": [
               {
@@ -251788,8 +252218,8 @@
           {
             "sec_code": "0105",
             "instructors": [
-              "Abani Pradhan",
-              "Qin Wang"
+              "Qin Wang",
+              "Abani Pradhan"
             ],
             "class_meetings": [
               {
@@ -264859,56 +265289,6 @@
         "description": "Second semester of a calculus based general physics course. Universal gravitation, electric and magnetic fields and potentials, simple circuits, Maxwell's equations in integral form. Continues the application of mathematics to conceptual models, now with more abstract components.",
         "sections": [
           {
-            "sec_code": "0101",
-            "instructors": [
-              "Richard Greene"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "TuTh",
-                    "start_time": [
-                      2,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      3,
-                      15,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "PHY",
-                    "1219"
-                  ]
-                }
-              },
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "F",
-                    "start_time": [
-                      2,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      2,
-                      50,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "PHY",
-                    "1219"
-                  ]
-                }
-              }
-            ]
-          },
-          {
             "sec_code": "0201",
             "instructors": [
               "Michelle Girvan"
@@ -264971,56 +265351,6 @@
         ],
         "description": "Second semester of a calculus based general physics course. Universal gravitation, electric and magnetic fields and potentials, simple circuits, Maxwell's equations in integral form. Continues the application of mathematics to conceptual models, now with more abstract components.",
         "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Richard Greene"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "TuTh",
-                    "start_time": [
-                      2,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      3,
-                      15,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "PHY",
-                    "1219"
-                  ]
-                }
-              },
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "F",
-                    "start_time": [
-                      2,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      2,
-                      50,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "PHY",
-                    "1219"
-                  ]
-                }
-              }
-            ]
-          },
           {
             "sec_code": "0201",
             "instructors": [
@@ -278648,7 +278978,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Arianna Gard"
+              "Elizabeth Redcay"
             ],
             "class_meetings": [
               "Unspecified"
@@ -278828,6 +279158,46 @@
                   "location": [
                     "ARC",
                     "1105"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "RDEV440",
+        "name": "Principles of Urban Design for Real Estate Professionals",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "Introduces students to the design issues associated with development of the basic real property asset classes (office, retail, and residential) and the context driven forces that shape these different development types. Also introduces non-design students to the principles of visual literacy and the capacity of different property to support development in the effort to enhance a community.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Robert McClennan"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "Tu",
+                    "start_time": [
+                      7,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      9,
+                      40,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "ARC",
+                    "1101"
                   ]
                 }
               }
@@ -282415,8 +282785,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Rashawn Ray",
-              "Jeanette Snider"
+              "Jeanette Snider",
+              "Rashawn Ray"
             ],
             "class_meetings": [
               {
@@ -290755,7 +291125,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Lizhen Lin"
+              "Instructor: TBA"
             ],
             "class_meetings": [
               {
@@ -290824,7 +291194,7 @@
       },
       {
         "code": "STAT818J",
-        "name": "Selected Topics in Statistics",
+        "name": "Selected Topics in Statistics; Large Deviations",
         "credits": {
           "Range": [
             1,
@@ -290858,6 +291228,49 @@
                   "location": [
                     "CHE",
                     "2140"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "STAT818N",
+        "name": "Selected Topics in Statistics; Statistical Foundations of Deep Neural Network Models",
+        "credits": {
+          "Range": [
+            1,
+            3
+          ]
+        },
+        "gen_eds": null,
+        "description": "",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Lizhen Lin"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "TuTh",
+                    "start_time": [
+                      11,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      12,
+                      15,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "PLS",
+                    "1146"
                   ]
                 }
               }
@@ -291339,8 +291752,8 @@
           {
             "sec_code": "PLS1",
             "instructors": [
-              "Ashley Amaya",
-              "Frauke Kreuter"
+              "Frauke Kreuter",
+              "Ashley Amaya"
             ],
             "class_meetings": [
               {
@@ -291660,8 +292073,8 @@
           {
             "sec_code": "PLS1",
             "instructors": [
-              "Joerg Drechsler",
-              "Alexandra Breslin"
+              "Alexandra Breslin",
+              "Joerg Drechsler"
             ],
             "class_meetings": [
               {
@@ -291837,8 +292250,8 @@
           {
             "sec_code": "PLS1",
             "instructors": [
-              "Trent Buskirk",
-              "Christoph Kern"
+              "Christoph Kern",
+              "Trent Buskirk"
             ],
             "class_meetings": [
               {
@@ -295640,6 +296053,46 @@
                   "location": [
                     "ATL",
                     "2400"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "TLPL286",
+        "name": "Accelerated Introduction to STEM Teaching",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "This course is the starting point for students pursuing or seriously considering the middle school or secondary STEM undergraduate and graduate certification pathways. This one-semester course will substitute for both TLPL101 and TLPL102, thereby accelerating the undergraduate pathway. Students will make four visits to a local middle school classroom to observe, facilitate discussions, and lead STEM lessons. Students can expect a highly collaborative, discussion-based exploration of STEM teaching and learning, classroom complexity, and social justice.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "M",
+                    "start_time": [
+                      3,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      4,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "PHY",
+                    "1108"
                   ]
                 }
               }
@@ -299804,8 +300257,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Louise Godley",
-              "Heather Mehrtens"
+              "Heather Mehrtens",
+              "Louise Godley"
             ],
             "class_meetings": [
               {
@@ -302633,6 +303086,35 @@
             ]
           },
           {
+            "sec_code": "FC24",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "M",
+                    "start_time": [
+                      4,
+                      30,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      5,
+                      45,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "JMZ",
+                    "0125"
+                  ]
+                }
+              }
+            ]
+          },
+          {
             "sec_code": "FC25",
             "instructors": [
               "Instructor: TBA"
@@ -302649,6 +303131,35 @@
                     ],
                     "end_time": [
                       12,
+                      45,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "JMZ",
+                    "1122"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "sec_code": "FC26",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "M",
+                    "start_time": [
+                      4,
+                      30,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      5,
                       45,
                       "Pm"
                     ]
@@ -303179,6 +303690,61 @@
                     "HBK",
                     "1112"
                   ]
+                }
+              }
+            ]
+          },
+          {
+            "sec_code": "FC45",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "W",
+                    "start_time": [
+                      6,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      7,
+                      15,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "KEY",
+                    "0121"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "sec_code": "FC46",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "F",
+                    "start_time": [
+                      11,
+                      30,
+                      "Am"
+                    ],
+                    "end_time": [
+                      12,
+                      45,
+                      "Pm"
+                    ]
+                  },
+                  "location": null
                 }
               }
             ]
@@ -306096,6 +306662,171 @@
                   "location": [
                     "SQH",
                     "1101"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "WGSS298N",
+        "name": "The Politics of Sexuality in America: A Historical Approach",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": [
+          "DSHS",
+          "DVUP",
+          "SCIS"
+        ],
+        "description": "Why do particular issues about sexuality hold such an important place in American political debates? What animates these controversies and what can a historical perspective on these issues add to our understanding of modern sexual politics? This class explores the historical sexual politics that undergird contemporary debates concerning sexuality in America. It focuses on topics that garner significant public attention - Reproductive rights - LGBTQ rights - Sexting - and explores the histories that undergird Americans disagreements.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Clare Lyons"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "MW",
+                    "start_time": [
+                      11,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      11,
+                      50,
+                      "Am"
+                    ]
+                  },
+                  "location": [
+                    "PLS",
+                    "1140"
+                  ]
+                }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "W",
+                    "start_time": [
+                      1,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      1,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "KEY",
+                    "0100"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "sec_code": "0102",
+            "instructors": [
+              "Clare Lyons"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "MW",
+                    "start_time": [
+                      11,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      11,
+                      50,
+                      "Am"
+                    ]
+                  },
+                  "location": [
+                    "PLS",
+                    "1140"
+                  ]
+                }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "F",
+                    "start_time": [
+                      11,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      11,
+                      50,
+                      "Am"
+                    ]
+                  },
+                  "location": [
+                    "KEY",
+                    "0100"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "sec_code": "0103",
+            "instructors": [
+              "Clare Lyons"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "MW",
+                    "start_time": [
+                      11,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      11,
+                      50,
+                      "Am"
+                    ]
+                  },
+                  "location": [
+                    "PLS",
+                    "1140"
+                  ]
+                }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "F",
+                    "start_time": [
+                      1,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      1,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "KEY",
+                    "0100"
                   ]
                 }
               }
