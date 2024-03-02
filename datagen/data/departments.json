@@ -4760,8 +4760,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Amy Burk",
-              "Rose Cardinal"
+              "Rose Cardinal",
+              "Amy Burk"
             ],
             "class_meetings": [
               "OnlineAsync",
@@ -5368,8 +5368,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "J Rico",
-              "Fabiana De Freitas Cardoso"
+              "Fabiana De Freitas Cardoso",
+              "J Rico"
             ],
             "class_meetings": [
               {
@@ -13046,8 +13046,8 @@
             "sec_code": "0101",
             "instructors": [
               "Julie Gabrielli",
-              "Ralph Bennett",
-              "Brittany L Williams"
+              "Brittany L Williams",
+              "Ralph Bennett"
             ],
             "class_meetings": [
               {
@@ -15223,14 +15223,14 @@
                   "classtime": {
                     "days": "TuTh",
                     "start_time": [
-                      11,
-                      0,
+                      9,
+                      30,
                       "Am"
                     ],
                     "end_time": [
-                      12,
-                      15,
-                      "Pm"
+                      10,
+                      45,
+                      "Am"
                     ]
                   },
                   "location": [
@@ -29200,8 +29200,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Benjamin Huffman",
-              "Joshua Cocker"
+              "Joshua Cocker",
+              "Benjamin Huffman"
             ],
             "class_meetings": [
               {
@@ -35599,6 +35599,43 @@
         ]
       },
       {
+        "code": "BMGT383",
+        "name": "The Business of Sports",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "This course provides an overview of the history of sports management as a profession, while examining the many essential business principles necessary for effective leadership in the industry.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Sue Sherburne"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "Th",
+                    "start_time": [
+                      5,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      7,
+                      40,
+                      "Pm"
+                    ]
+                  },
+                  "location": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
         "code": "BMGT385",
         "name": "Operations Management",
         "credits": {
@@ -35891,6 +35928,43 @@
             ],
             "class_meetings": [
               "Unspecified"
+            ]
+          }
+        ]
+      },
+      {
+        "code": "BMGT398E",
+        "name": "Individual Study in Business and Management; Leadership Development and Mentorship in Business",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "Restricted to Smith Business Leadership Fellows (SBLF)",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "Tu",
+                    "start_time": [
+                      5,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      7,
+                      40,
+                      "Pm"
+                    ]
+                  },
+                  "location": null
+                }
+              }
             ]
           }
         ]
@@ -36320,7 +36394,7 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "TuTh",
+                    "days": "MW",
                     "start_time": [
                       3,
                       30,
@@ -36406,46 +36480,6 @@
                 }
               },
               "OnlineAsync"
-            ]
-          }
-        ]
-      },
-      {
-        "code": "BMGT408C",
-        "name": "Emerging Topics in Information Systems; Quality Web Development in Business",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "Restricted to Quest Program students.",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Daniel Laurence"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "Th",
-                    "start_time": [
-                      5,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      7,
-                      40,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "VMH",
-                    "1415"
-                  ]
-                }
-              }
             ]
           }
         ]
@@ -38326,6 +38360,69 @@
         ]
       },
       {
+        "code": "BMGT466",
+        "name": "Global Business Strategy",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "Focuses on the strategic challenges that directly result from and are associated with the globalization of industries and companies. Topics include drivers of industry globalization, difference between global and multi-domestic industry, global expansion strategies, sources of competitive advantage in a global context, and coordination of a company across a global network.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Paulo Prochno"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "MW",
+                    "start_time": [
+                      9,
+                      30,
+                      "Am"
+                    ],
+                    "end_time": [
+                      10,
+                      45,
+                      "Am"
+                    ]
+                  },
+                  "location": null
+                }
+              }
+            ]
+          },
+          {
+            "sec_code": "0201",
+            "instructors": [
+              "Paulo Prochno"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "MW",
+                    "start_time": [
+                      12,
+                      30,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      1,
+                      45,
+                      "Pm"
+                    ]
+                  },
+                  "location": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
         "code": "BMGT468A",
         "name": "Special Topics in Management and Organization; Making Better Business Decisions with Data: An Introduction to Causal Inference",
         "credits": {
@@ -38397,8 +38494,8 @@
                     ]
                   },
                   "location": [
-                    "JMZ",
-                    "2120"
+                    "VMH",
+                    "3330H"
                   ]
                 }
               }
@@ -38517,8 +38614,8 @@
                     ]
                   },
                   "location": [
-                    "JMZ",
-                    "2125"
+                    "VMH",
+                    "3330H"
                   ]
                 }
               }
@@ -38970,6 +39067,32 @@
                 }
               }
             ]
+          },
+          {
+            "sec_code": "0201",
+            "instructors": [
+              "Paul Shapiro"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "MW",
+                    "start_time": [
+                      12,
+                      30,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      1,
+                      45,
+                      "Pm"
+                    ]
+                  },
+                  "location": null
+                }
+              }
+            ]
           }
         ]
       },
@@ -39032,15 +39155,15 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "F",
+                    "days": "Tu",
                     "start_time": [
-                      10,
+                      11,
                       0,
                       "Am"
                     ],
                     "end_time": [
-                      12,
-                      40,
+                      1,
+                      0,
                       "Pm"
                     ]
                   },
@@ -39661,8 +39784,8 @@
           {
             "sec_code": "0501",
             "instructors": [
-              "Rellie Rozin",
-              "Roy Thomason"
+              "Roy Thomason",
+              "Rellie Rozin"
             ],
             "class_meetings": [
               {
@@ -44113,8 +44236,8 @@
           {
             "sec_code": "1108",
             "instructors": [
-              "Justicia Opoku-Edusei",
-              "Caitlin Fox"
+              "Caitlin Fox",
+              "Justicia Opoku-Edusei"
             ],
             "class_meetings": [
               {
@@ -44164,8 +44287,8 @@
           {
             "sec_code": "1109",
             "instructors": [
-              "Justicia Opoku-Edusei",
-              "Caitlin Fox"
+              "Caitlin Fox",
+              "Justicia Opoku-Edusei"
             ],
             "class_meetings": [
               {
@@ -44481,8 +44604,8 @@
           {
             "sec_code": "0109",
             "instructors": [
-              "Caitlin Fox",
-              "Maira Goytia"
+              "Maira Goytia",
+              "Caitlin Fox"
             ],
             "class_meetings": [
               {
@@ -46816,8 +46939,8 @@
           {
             "sec_code": "ESG1",
             "instructors": [
-              "Annie Foster Ahmed",
-              "Tracy Odim"
+              "Tracy Odim",
+              "Annie Foster Ahmed"
             ],
             "class_meetings": [
               {
@@ -47571,8 +47694,8 @@
           {
             "sec_code": "1105",
             "instructors": [
-              "Corine Van der Weele",
-              "Kenneth Frauwirth"
+              "Kenneth Frauwirth",
+              "Corine Van der Weele"
             ],
             "class_meetings": [
               {
@@ -47992,8 +48115,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Sabrina Kramer",
-              "Corine Van der Weele"
+              "Corine Van der Weele",
+              "Sabrina Kramer"
             ],
             "class_meetings": [
               {
@@ -48043,8 +48166,8 @@
           {
             "sec_code": "0102",
             "instructors": [
-              "Sabrina Kramer",
-              "Corine Van der Weele"
+              "Corine Van der Weele",
+              "Sabrina Kramer"
             ],
             "class_meetings": [
               {
@@ -48141,6 +48264,57 @@
                 }
               }
             ]
+          },
+          {
+            "sec_code": "0104",
+            "instructors": [
+              "Sabrina Kramer",
+              "Corine Van der Weele"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "MWF",
+                    "start_time": [
+                      11,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      11,
+                      50,
+                      "Am"
+                    ]
+                  },
+                  "location": [
+                    "ESJ",
+                    "1202"
+                  ]
+                }
+              },
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "Th",
+                    "start_time": [
+                      2,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      4,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "BPS",
+                    "0213"
+                  ]
+                }
+              }
+            ]
           }
         ]
       },
@@ -48156,8 +48330,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Thomas Holtz",
-              "John Merck"
+              "John Merck",
+              "Thomas Holtz"
             ],
             "class_meetings": [
               {
@@ -49376,8 +49550,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Brian Pierce",
-              "Brantley Hall"
+              "Brantley Hall",
+              "Brian Pierce"
             ],
             "class_meetings": [
               {
@@ -49427,8 +49601,8 @@
           {
             "sec_code": "0102",
             "instructors": [
-              "Brian Pierce",
-              "Brantley Hall"
+              "Brantley Hall",
+              "Brian Pierce"
             ],
             "class_meetings": [
               {
@@ -49489,8 +49663,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Brian Pierce",
-              "Brantley Hall"
+              "Brantley Hall",
+              "Brian Pierce"
             ],
             "class_meetings": [
               {
@@ -62203,28 +62377,25 @@
           {
             "sec_code": "ESG1",
             "instructors": [
-              "Wendy Stickle"
+              "Instructor: TBA"
             ],
             "class_meetings": [
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "W",
+                    "days": "Tu",
                     "start_time": [
-                      9,
+                      12,
                       30,
-                      "Am"
+                      "Pm"
                     ],
                     "end_time": [
-                      12,
+                      3,
                       0,
                       "Pm"
                     ]
                   },
-                  "location": [
-                    "BLD3",
-                    "3240"
-                  ]
+                  "location": null
                 }
               }
             ]
@@ -62580,22 +62751,19 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "Tu",
+                    "days": "M",
                     "start_time": [
-                      11,
-                      0,
+                      9,
+                      30,
                       "Am"
                     ],
                     "end_time": [
-                      1,
-                      30,
+                      12,
+                      0,
                       "Pm"
                     ]
                   },
-                  "location": [
-                    "BLD3",
-                    "4212"
-                  ]
+                  "location": null
                 }
               }
             ]
@@ -62759,10 +62927,7 @@
                       "Pm"
                     ]
                   },
-                  "location": [
-                    "BLD3",
-                    "2225"
-                  ]
+                  "location": null
                 }
               },
               "OnlineAsync"
@@ -63380,21 +63545,6 @@
               "Thomas Alexander"
             ],
             "class_meetings": [
-              {
-                "OnlineSync": {
-                  "days": "W",
-                  "start_time": [
-                    9,
-                    30,
-                    "Am"
-                  ],
-                  "end_time": [
-                    10,
-                    45,
-                    "Am"
-                  ]
-                }
-              },
               "OnlineAsync"
             ]
           }
@@ -97695,6 +97845,35 @@
             ]
           },
           {
+            "sec_code": "0401",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "TuTh",
+                    "start_time": [
+                      2,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      3,
+                      15,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "HBK",
+                    "1112"
+                  ]
+                }
+              }
+            ]
+          },
+          {
             "sec_code": "FC01",
             "instructors": [
               "Susan Miller"
@@ -103720,8 +103899,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "John Shea",
-              "Boragan Aruoba"
+              "Boragan Aruoba",
+              "John Shea"
             ],
             "class_meetings": [
               {
@@ -103782,8 +103961,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Lawrence Ausubel",
-              "Emel Filiz Ozbay"
+              "Emel Filiz Ozbay",
+              "Lawrence Ausubel"
             ],
             "class_meetings": [
               {
@@ -105291,7 +105470,7 @@
                   },
                   "location": [
                     "LEF",
-                    "2122"
+                    "1221"
                   ]
                 }
               }
@@ -106103,12 +106282,12 @@
                 "OnlineSync": {
                   "days": "Th",
                   "start_time": [
-                    12,
+                    1,
                     0,
                     "Pm"
                   ],
                   "end_time": [
-                    2,
+                    3,
                     45,
                     "Pm"
                   ]
@@ -106275,7 +106454,7 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "W",
+                    "days": "Th",
                     "start_time": [
                       2,
                       0,
@@ -106288,8 +106467,8 @@
                     ]
                   },
                   "location": [
-                    "MTH",
-                    "0304"
+                    "CHE",
+                    "2145"
                   ]
                 }
               },
@@ -109987,8 +110166,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Jennifer McCatharn",
-              "Melissa Defayette"
+              "Jennifer McCatharn"
             ],
             "class_meetings": [
               {
@@ -110032,8 +110210,7 @@
           {
             "sec_code": "0102",
             "instructors": [
-              "Jennifer McCatharn",
-              "Melissa Defayette"
+              "Jennifer McCatharn"
             ],
             "class_meetings": [
               {
@@ -110294,6 +110471,7 @@
           {
             "sec_code": "0101",
             "instructors": [
+              "Jennifer McCatharn",
               "Dawn Martin"
             ],
             "class_meetings": [
@@ -110334,7 +110512,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Instructor: TBA"
+              "Anne Karabell"
             ],
             "class_meetings": [
               {
@@ -111143,8 +111321,8 @@
                       "Pm"
                     ],
                     "end_time": [
-                      5,
-                      0,
+                      4,
+                      45,
                       "Pm"
                     ]
                   },
@@ -111397,8 +111575,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Brittani Berry",
-              "Christie De Leon"
+              "Christie De Leon",
+              "Brittani Berry"
             ],
             "class_meetings": [
               {
@@ -115971,8 +116149,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Ahmet Aydilek",
-              "Yunfeng Zhang"
+              "Yunfeng Zhang",
+              "Ahmet Aydilek"
             ],
             "class_meetings": [
               {
@@ -121336,7 +121514,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Instructor: TBA"
+              "Danilo Romero"
             ],
             "class_meetings": [
               {
@@ -121629,7 +121807,7 @@
           {
             "sec_code": "0201",
             "instructors": [
-              "Danilo Romero"
+              "Kevin Daniels"
             ],
             "class_meetings": [
               {
@@ -121679,7 +121857,7 @@
           {
             "sec_code": "0202",
             "instructors": [
-              "Danilo Romero"
+              "Kevin Daniels"
             ],
             "class_meetings": [
               {
@@ -126826,8 +127004,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Benjamin Huffman",
-              "Joshua Cocker"
+              "Joshua Cocker",
+              "Benjamin Huffman"
             ],
             "class_meetings": [
               {
@@ -129259,15 +129437,15 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "F",
+                    "days": "Tu",
                     "start_time": [
-                      10,
+                      11,
                       0,
                       "Am"
                     ],
                     "end_time": [
-                      12,
-                      40,
+                      1,
+                      0,
                       "Pm"
                     ]
                   },
@@ -144690,8 +144868,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Ichiro Takeuchi",
-              "Aaron Kusne"
+              "Aaron Kusne",
+              "Ichiro Takeuchi"
             ],
             "class_meetings": [
               {
@@ -145202,6 +145380,64 @@
         ]
       },
       {
+        "code": "ENMA626",
+        "name": "Fundamentals of Failure Mechanisms",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "Advanced failure mechanisms in reliability engineering wiil be taught from a basic materials and defects point of view. The methods of predicting the physics of failure of devices, materials, components and systems are reviewed. The main emphasis will be given to basic degradation mechanisms through understanding the physics, chemistry, and mechanics of such mechanisms. Mechanical failures are introduced through understanding fatigue, creep and yielding in materials, devices and components. The principles of cumulative damage and mechanical yielding theory are taught. The concepts of reliability growth, accelerated life testing, environmental testing are introduced. Physical, chemical and thermal related failures are introduced through a basic understanding of degradation mechanisms such as diffusion, electromigration, defects and defect migration. The failure mechanisms in basic material types will be taught. Failure mechanisms observed in real electronic devices and electronic packaging will also be presented. Problems related to manufacturing, and microelectronics will be analyzed. Mechanical failures are emphasized from the point of view of complex fatigue theory.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Aristos Christou"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "M",
+                    "start_time": [
+                      1,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      3,
+                      40,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "JMP",
+                    "2217"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "sec_code": "ER01",
+            "instructors": [
+              "Aristos Christou"
+            ],
+            "class_meetings": [
+              "OnlineAsync"
+            ]
+          },
+          {
+            "sec_code": "RE01",
+            "instructors": [
+              "Aristos Christou"
+            ],
+            "class_meetings": [
+              "OnlineAsync"
+            ]
+          }
+        ]
+      },
+      {
         "code": "ENMA637",
         "name": "Machine Learning for Materials Science",
         "credits": {
@@ -145213,8 +145449,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Ichiro Takeuchi",
-              "Aaron Kusne"
+              "Aaron Kusne",
+              "Ichiro Takeuchi"
             ],
             "class_meetings": [
               {
@@ -146120,8 +146356,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Amir Riaz",
-              "Cecilia Huertas Cerdeira"
+              "Cecilia Huertas Cerdeira",
+              "Amir Riaz"
             ],
             "class_meetings": [
               {
@@ -146171,8 +146407,8 @@
           {
             "sec_code": "0102",
             "instructors": [
-              "Amir Riaz",
-              "Cecilia Huertas Cerdeira"
+              "Cecilia Huertas Cerdeira",
+              "Amir Riaz"
             ],
             "class_meetings": [
               {
@@ -146335,8 +146571,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Amir Riaz",
-              "Damena Agonafer"
+              "Damena Agonafer",
+              "Amir Riaz"
             ],
             "class_meetings": [
               {
@@ -146386,8 +146622,8 @@
           {
             "sec_code": "0102",
             "instructors": [
-              "Amir Riaz",
-              "Damena Agonafer"
+              "Damena Agonafer",
+              "Amir Riaz"
             ],
             "class_meetings": [
               {
@@ -152959,8 +153195,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Raymond Weil",
-              "Eni Baballari"
+              "Eni Baballari",
+              "Raymond Weil"
             ],
             "class_meetings": [
               {
@@ -153010,8 +153246,8 @@
           {
             "sec_code": "0102",
             "instructors": [
-              "Raymond Weil",
-              "Eni Baballari"
+              "Eni Baballari",
+              "Raymond Weil"
             ],
             "class_meetings": [
               {
@@ -153531,7 +153767,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Martin Rabenhorst"
+              "Brian Needelman"
             ],
             "class_meetings": [
               "Unspecified"
@@ -153551,7 +153787,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Martin Rabenhorst"
+              "Brian Needelman"
             ],
             "class_meetings": [
               "Unspecified"
@@ -153571,7 +153807,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Martin Rabenhorst"
+              "Brian Needelman"
             ],
             "class_meetings": [
               "Unspecified"
@@ -153855,7 +154091,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Brian Needelman"
+              "Brian Needelman",
+              "Maxine Levin"
             ],
             "class_meetings": [
               {
@@ -158310,6 +158547,7 @@
           {
             "sec_code": "0101",
             "instructors": [
+              "Bruce Parsell",
               "William Usher"
             ],
             "class_meetings": [
@@ -158511,7 +158749,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Rhoda Margesson"
+              "Instructor: TBA"
             ],
             "class_meetings": [
               {
@@ -167577,8 +167815,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Thomas Holtz",
-              "John Merck"
+              "John Merck",
+              "Thomas Holtz"
             ],
             "class_meetings": [
               {
@@ -175629,8 +175867,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Michel Cukier",
-              "Mohammad Islam"
+              "Michel Cukier"
             ],
             "class_meetings": [
               {
@@ -175680,8 +175917,7 @@
           {
             "sec_code": "0201",
             "instructors": [
-              "Michel Cukier",
-              "Mohammad Islam"
+              "Michel Cukier"
             ],
             "class_meetings": [
               {
@@ -175731,8 +175967,7 @@
           {
             "sec_code": "0301",
             "instructors": [
-              "Michel Cukier",
-              "Mohammad Islam"
+              "Michel Cukier"
             ],
             "class_meetings": [
               {
@@ -175795,8 +176030,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Michel Cukier",
-              "Mohammad Islam"
+              "Michel Cukier"
             ],
             "class_meetings": [
               {
@@ -175825,8 +176059,7 @@
           {
             "sec_code": "0201",
             "instructors": [
-              "Michel Cukier",
-              "Mohammad Islam"
+              "Michel Cukier"
             ],
             "class_meetings": [
               {
@@ -176223,7 +176456,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Thomas Woods"
+              "Instructor: TBA"
             ],
             "class_meetings": [
               "Unspecified"
@@ -176241,7 +176474,7 @@
           {
             "sec_code": "0301",
             "instructors": [
-              "Michael Lehrschall"
+              "Instructor: TBA"
             ],
             "class_meetings": [
               "Unspecified"
@@ -182811,19 +183044,19 @@
                   "classtime": {
                     "days": "MW",
                     "start_time": [
-                      9,
+                      1,
                       0,
-                      "Am"
+                      "Pm"
                     ],
                     "end_time": [
-                      9,
+                      1,
                       50,
-                      "Am"
+                      "Pm"
                     ]
                   },
                   "location": [
-                    "TMH",
-                    "0301"
+                    "MMH",
+                    "1400"
                   ]
                 }
               },
@@ -182861,19 +183094,19 @@
                   "classtime": {
                     "days": "MW",
                     "start_time": [
-                      9,
+                      1,
                       0,
-                      "Am"
+                      "Pm"
                     ],
                     "end_time": [
-                      9,
+                      1,
                       50,
-                      "Am"
+                      "Pm"
                     ]
                   },
                   "location": [
-                    "TMH",
-                    "0301"
+                    "MMH",
+                    "1400"
                   ]
                 }
               },
@@ -182911,19 +183144,19 @@
                   "classtime": {
                     "days": "MW",
                     "start_time": [
-                      9,
+                      1,
                       0,
-                      "Am"
+                      "Pm"
                     ],
                     "end_time": [
-                      9,
+                      1,
                       50,
-                      "Am"
+                      "Pm"
                     ]
                   },
                   "location": [
-                    "TMH",
-                    "0301"
+                    "MMH",
+                    "1400"
                   ]
                 }
               },
@@ -182932,14 +183165,14 @@
                   "classtime": {
                     "days": "W",
                     "start_time": [
-                      1,
+                      9,
                       0,
-                      "Pm"
+                      "Am"
                     ],
                     "end_time": [
-                      1,
+                      9,
                       50,
-                      "Pm"
+                      "Am"
                     ]
                   },
                   "location": [
@@ -182961,19 +183194,19 @@
                   "classtime": {
                     "days": "MW",
                     "start_time": [
-                      9,
+                      1,
                       0,
-                      "Am"
+                      "Pm"
                     ],
                     "end_time": [
-                      9,
+                      1,
                       50,
-                      "Am"
+                      "Pm"
                     ]
                   },
                   "location": [
-                    "TMH",
-                    "0301"
+                    "MMH",
+                    "1400"
                   ]
                 }
               },
@@ -183011,19 +183244,19 @@
                   "classtime": {
                     "days": "MW",
                     "start_time": [
-                      9,
+                      1,
                       0,
-                      "Am"
+                      "Pm"
                     ],
                     "end_time": [
-                      9,
+                      1,
                       50,
-                      "Am"
+                      "Pm"
                     ]
                   },
                   "location": [
-                    "TMH",
-                    "0301"
+                    "MMH",
+                    "1400"
                   ]
                 }
               },
@@ -183061,19 +183294,19 @@
                   "classtime": {
                     "days": "MW",
                     "start_time": [
-                      9,
+                      1,
                       0,
-                      "Am"
+                      "Pm"
                     ],
                     "end_time": [
-                      9,
+                      1,
                       50,
-                      "Am"
+                      "Pm"
                     ]
                   },
                   "location": [
-                    "TMH",
-                    "0301"
+                    "MMH",
+                    "1400"
                   ]
                 }
               },
@@ -184345,48 +184578,6 @@
         ]
       },
       {
-        "code": "HIST224",
-        "name": "Modern Military History, 1494-1815",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": [
-          "DSHS"
-        ],
-        "description": "Survey of global military history from the European \"discovery\" of the Americas to the end of the Napoleonic Wars. Explores how the creation of professional armies, advancement of weapons technology, and evolution of military-civilian relations in Europe during these three centuries sparked the \"Rise of the West\".",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Patrick Chung"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "MW",
-                    "start_time": [
-                      2,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      3,
-                      15,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "SQH",
-                    "1103"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
         "code": "HIST226",
         "name": "Revolution, Regret, and Reform: The People and Principles in American Political History",
         "credits": {
@@ -184586,48 +184777,6 @@
                       10,
                       45,
                       "Am"
-                    ]
-                  },
-                  "location": [
-                    "KEY",
-                    "0103"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "code": "HIST266",
-        "name": "The United States in World Affairs",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": [
-          "DSHS"
-        ],
-        "description": "A study of the United States as an emerging world power and the American response to changing status in world affairs. Emphasis on the relationship between internal and external development of the nation.",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Howard Smead"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "TuTh",
-                    "start_time": [
-                      3,
-                      30,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      4,
-                      45,
-                      "Pm"
                     ]
                   },
                   "location": [
@@ -185340,6 +185489,46 @@
         ]
       },
       {
+        "code": "HIST319G",
+        "name": "Special Topics in History; The Vikings",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Christopher Halsted"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "TuTh",
+                    "start_time": [
+                      11,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      12,
+                      15,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "TLF",
+                    "1101"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
         "code": "HIST319N",
         "name": "Special Topics in History; History of the Black Power Movement",
         "credits": {
@@ -185649,10 +185838,7 @@
                       "Pm"
                     ]
                   },
-                  "location": [
-                    "TLF",
-                    "1101"
-                  ]
+                  "location": null
                 }
               }
             ]
@@ -186159,21 +186345,21 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "MW",
+                    "days": "TuTh",
                     "start_time": [
-                      2,
-                      0,
+                      3,
+                      30,
                       "Pm"
                     ],
                     "end_time": [
-                      3,
-                      15,
+                      4,
+                      45,
                       "Pm"
                     ]
                   },
                   "location": [
                     "KEY",
-                    "0126"
+                    "0103"
                   ]
                 }
               }
@@ -186329,48 +186515,6 @@
                   "location": [
                     "TLF",
                     "2108"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "code": "HIST408J",
-        "name": "Senior Seminar; Telling War Stories: Using Oral History to Write Military History",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": [
-          "DSSP"
-        ],
-        "description": "",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Patrick Chung"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "W",
-                    "start_time": [
-                      10,
-                      0,
-                      "Am"
-                    ],
-                    "end_time": [
-                      12,
-                      30,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "TLF",
-                    "2101"
                   ]
                 }
               }
@@ -187608,10 +187752,7 @@
                       "Pm"
                     ]
                   },
-                  "location": [
-                    "TLF",
-                    "2108"
-                  ]
+                  "location": null
                 }
               }
             ]
@@ -187658,8 +187799,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Priscilla Novak",
-              "Maushami DeSoto"
+              "Maushami DeSoto",
+              "Priscilla Novak"
             ],
             "class_meetings": [
               "OnlineAsync",
@@ -187875,8 +188016,8 @@
           {
             "sec_code": "0108",
             "instructors": [
-              "Priscilla Novak",
-              "Maushami DeSoto"
+              "Maushami DeSoto",
+              "Priscilla Novak"
             ],
             "class_meetings": [
               "OnlineAsync",
@@ -194180,7 +194321,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Rhoda Margesson"
+              "Instructor: TBA"
             ],
             "class_meetings": [
               {
@@ -207133,6 +207274,15 @@
                 }
               }
             ]
+          },
+          {
+            "sec_code": "IM02",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              "OnlineAsync"
+            ]
           }
         ]
       },
@@ -207993,29 +208143,6 @@
   {
     "name": "ISRL",
     "courses": [
-      {
-        "code": "ISRL249G",
-        "name": "Diversify and Multiply: Jewish Culture and the Production of an Identity",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": [
-          "DSHU",
-          "DVUP"
-        ],
-        "description": "Provides students with a unique exploration of cultural products produced by a diverse array of Jewish creators of literature, comedy and film. The texts, films, and performing arts touch on the central social, economic, and cultural issues of Jews during the ages, and up to the 21st century. This course will explore Jewish creativity throughout history, as well as the Jewish encounter with modernity as a whole. We will be diving into prominent creators such as Tiffany Haddish, Larry David, Sholem Aleichem, Adam Sandler, S. Y. Abramovitsch, Judd Apatow, Philip Roth, Amy Schumer, I. B. Singer, Ben Stiller, Franz Kafka, Dan Levy, and others. Examining their creations will open a window to the diverse methods of construction of modern Jewish identities.",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Instructor: TBA"
-            ],
-            "class_meetings": [
-              "Unspecified"
-            ]
-          }
-        ]
-      },
       {
         "code": "ISRL329C",
         "name": "Special Topics in Israel Studies; Israel: Politics and Society",
@@ -210593,21 +210720,21 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "MW",
+                    "days": "TuTh",
                     "start_time": [
-                      11,
+                      7,
                       0,
-                      "Am"
+                      "Pm"
                     ],
                     "end_time": [
-                      12,
+                      8,
                       50,
                       "Pm"
                     ]
                   },
                   "location": [
-                    "TWS",
-                    "0222A"
+                    "KNI",
+                    "2105"
                   ]
                 }
               }
@@ -232428,7 +232555,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Instructor: TBA"
+              "Terence Long"
             ],
             "class_meetings": [
               "OnlineAsync"
@@ -235960,19 +236087,19 @@
                   "classtime": {
                     "days": "TuTh",
                     "start_time": [
-                      12,
+                      9,
                       30,
-                      "Pm"
+                      "Am"
                     ],
                     "end_time": [
-                      1,
+                      10,
                       45,
-                      "Pm"
+                      "Am"
                     ]
                   },
                   "location": [
-                    "JMP",
-                    "1202"
+                    "KEB",
+                    "1200"
                   ]
                 }
               }
@@ -240430,6 +240557,46 @@
                   "location": [
                     "JMZ",
                     "1224"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "MLAW378R",
+        "name": "Special topics in Law and Society; Restorative Justice to the Power of Three",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "Restorative justice is dawning in our society as an alternative to the traditional, punitive, and hierarchical methods of discipline and conflict resolution. This interactive, experience-based course, will equip you to resolve conflict and bring healing to situations throughout your life, and facilitate restorative interventions and applications.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Brandee Pettus"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "M",
+                    "start_time": [
+                      3,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      5,
+                      30,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "SQH",
+                    "1111"
                   ]
                 }
               }
@@ -247572,8 +247739,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Corinne Hayes",
-              "Steven Bailey"
+              "Steven Bailey",
+              "Corinne Hayes"
             ],
             "class_meetings": [
               {
@@ -247610,8 +247777,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Corinne Hayes",
-              "Steven Bailey"
+              "Steven Bailey",
+              "Corinne Hayes"
             ],
             "class_meetings": [
               {
@@ -252218,8 +252385,8 @@
           {
             "sec_code": "0105",
             "instructors": [
-              "Qin Wang",
-              "Abani Pradhan"
+              "Abani Pradhan",
+              "Qin Wang"
             ],
             "class_meetings": [
               {
@@ -266108,19 +266275,19 @@
                   "classtime": {
                     "days": "TuTh",
                     "start_time": [
-                      2,
-                      0,
+                      12,
+                      30,
                       "Pm"
                     ],
                     "end_time": [
-                      3,
-                      15,
+                      1,
+                      45,
                       "Pm"
                     ]
                   },
                   "location": [
-                    "HBK",
-                    "0123"
+                    "PHY",
+                    "0405"
                   ]
                 }
               }
@@ -270174,46 +270341,6 @@
                   "location": [
                     "TMH",
                     "0102"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "code": "PLCY689K",
-        "name": "Public Policy Topics; Politics of Education",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "Must be in a major in PLCY-School of Public Policy; or permission of PLCY-School of Public Policy. Cross-listed with TLPL687. Credit only granted for TLPL687 or PLCY689K.<br><br> Educational institutions as political entities. Focuses on conceptual perspectives for examining political dynamics in governmental and organizational contexts. Provides opportunities to carry out original case studies of policy making processes at various levels of the education policy system.",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Meghan Comstock"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "Tu",
-                    "start_time": [
-                      1,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      3,
-                      45,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "EDU",
-                    "2212"
                   ]
                 }
               }
@@ -282785,8 +282912,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Jeanette Snider",
-              "Rashawn Ray"
+              "Rashawn Ray",
+              "Jeanette Snider"
             ],
             "class_meetings": [
               {
@@ -291752,8 +291879,8 @@
           {
             "sec_code": "PLS1",
             "instructors": [
-              "Frauke Kreuter",
-              "Ashley Amaya"
+              "Ashley Amaya",
+              "Frauke Kreuter"
             ],
             "class_meetings": [
               {
@@ -292073,8 +292200,8 @@
           {
             "sec_code": "PLS1",
             "instructors": [
-              "Alexandra Breslin",
-              "Joerg Drechsler"
+              "Joerg Drechsler",
+              "Alexandra Breslin"
             ],
             "class_meetings": [
               {
@@ -292250,8 +292377,8 @@
           {
             "sec_code": "PLS1",
             "instructors": [
-              "Christoph Kern",
-              "Trent Buskirk"
+              "Trent Buskirk",
+              "Christoph Kern"
             ],
             "class_meetings": [
               {
@@ -292387,46 +292514,6 @@
         ]
       },
       {
-        "code": "TDPS258",
-        "name": "Special Topics in Introductory Performing Arts",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "",
-        "sections": [
-          {
-            "sec_code": "0105",
-            "instructors": [
-              "Instructor: TBA"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "MW",
-                    "start_time": [
-                      10,
-                      0,
-                      "Am"
-                    ],
-                    "end_time": [
-                      11,
-                      15,
-                      "Am"
-                    ]
-                  },
-                  "location": [
-                    "PAC",
-                    "1815"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
         "code": "TDPS258C",
         "name": "Special Topics in Introductory Performing Arts; Cultural Institutions in the United States",
         "credits": {
@@ -292446,14 +292533,14 @@
                   "classtime": {
                     "days": "TuTh",
                     "start_time": [
-                      11,
-                      0,
+                      9,
+                      30,
                       "Am"
                     ],
                     "end_time": [
-                      12,
-                      15,
-                      "Pm"
+                      10,
+                      45,
+                      "Am"
                     ]
                   },
                   "location": [
@@ -292499,6 +292586,46 @@
                   "location": [
                     "PAC",
                     "2733"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "TDPS458E",
+        "name": "Special Topics in Advanced Performing Arts; Arts Entrepreneurship: Theory and Practice",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "Cross-listed with THET669U. Credit only granted for TDPS458U or THET669U.<br><br> Based on social and arts entrepreneurship knowledge as well as contemporary professional practice, this class establishes arts entrepreneurship as a unique discipline with the goal of connecting creative initiatives (products, artforms, and programs) to audiences, resources, and communities. With a focus on the artist entrepreneur, this course introduces students to the ways in which creative initiatives both create value andoffer solutions to social, political, environmental, and cultural issues. Students will develop artist impact statements and identify different contexts and ways to apply their talents and creative initiatives in society.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Kate Keeney"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "TuTh",
+                    "start_time": [
+                      11,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      12,
+                      15,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "PAC",
+                    "1809"
                   ]
                 }
               }
@@ -294427,7 +294554,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Instructor: TBA"
+              "James Harding"
             ],
             "class_meetings": [
               {
@@ -294451,47 +294578,6 @@
                   ]
                 }
               }
-            ]
-          }
-        ]
-      },
-      {
-        "code": "THET428L",
-        "name": "Special Topics in Advanced Theatre and Performance; Advanced Techniques Lighting Design: Programming",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "Required pre-requisite THET377. Students must pay a $25 lab fee.",
-        "sections": [
-          {
-            "sec_code": "5501",
-            "instructors": [
-              "Instructor: TBA"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "TuTh",
-                    "start_time": [
-                      3,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      4,
-                      50,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "PAC",
-                    "3731"
-                  ]
-                }
-              },
-              "OnlineAsync"
             ]
           }
         ]
@@ -294903,6 +294989,46 @@
                   "location": [
                     "PAC",
                     "1809"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "THET608M",
+        "name": "Seminar: Theory and Performance Studies; Theatre About Show Business",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "James Harding"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "Tu",
+                    "start_time": [
+                      4,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      6,
+                      30,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "PAC",
+                    "1815"
                   ]
                 }
               }
@@ -298885,46 +299011,6 @@
         ]
       },
       {
-        "code": "TLPL687",
-        "name": "Politics of Education",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "Educational institutions as political entities. Focuses on conceptual perspectives for examining political dynamics in governmental and organizational contexts. Provides opportunities to carry out original case studies of policy making processes at various levels of the education policy system.",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Meghan Comstock"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "Tu",
-                    "start_time": [
-                      1,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      3,
-                      45,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "EDU",
-                    "2212"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
         "code": "TLPL689",
         "name": "Internship in Education",
         "credits": {
@@ -299326,46 +299412,6 @@
         ]
       },
       {
-        "code": "TLPL767",
-        "name": "Law, Equity, and Diversity in Education",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "An examination of 'dilemmas of difference' on selected issues that arise at the intersection of law and education policy. Dilemmas and value conflicts imbedded in modern federal and state case law dealing with race, gender, sexual orientation, religion and disability.",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Campbell Scribner"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "Tu",
-                    "start_time": [
-                      4,
-                      15,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      7,
-                      0,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "TWS",
-                    "0221"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
         "code": "TLPL774",
         "name": "Urban Education",
         "credits": {
@@ -299497,13 +299543,13 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Instructor: TBA"
+              "Claudia Galindo"
             ],
             "class_meetings": [
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "Th",
+                    "days": "M",
                     "start_time": [
                       12,
                       0,
@@ -299516,8 +299562,8 @@
                     ]
                   },
                   "location": [
-                    "WDS",
-                    "1131"
+                    "EDU",
+                    "2101"
                   ]
                 }
               }
@@ -300257,8 +300303,8 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Heather Mehrtens",
-              "Louise Godley"
+              "Louise Godley",
+              "Heather Mehrtens"
             ],
             "class_meetings": [
               {
