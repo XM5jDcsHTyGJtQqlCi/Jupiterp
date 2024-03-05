@@ -970,7 +970,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Julius Fleming"
+              "Instructor: TBA"
             ],
             "class_meetings": [
               {
@@ -3949,7 +3949,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Julius Fleming"
+              "Instructor: TBA"
             ],
             "class_meetings": [
               {
@@ -12939,7 +12939,7 @@
                     ],
                     "end_time": [
                       9,
-                      40,
+                      30,
                       "Pm"
                     ]
                   },
@@ -13411,7 +13411,7 @@
                     ],
                     "end_time": [
                       9,
-                      40,
+                      30,
                       "Pm"
                     ]
                   },
@@ -18118,46 +18118,6 @@
         "sections": null
       },
       {
-        "code": "ARTH389C",
-        "name": "Special Topics in Art History and Archaeology; Gender, Representation, and Identity: Women Artists from 1860-1940",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "This course focuses on women artists from approximately 1860-1940 who worked within the styles of different avant-garde movements, including Impressionism, Symbolism, Expressionism, and Surrealism. The position of women within avant-garde movements was complex as they fought for professional advancement while often being barred from mainstream art academies and facing limited opportunities. Nevertheless, many women carved out spaces of representation and their work critically adds to our understanding of avant-garde movements. We will examine the art production by women artists and the challenging artistic milieus they navigated during this time. We will also consider the current scholarship on women artists and the lenses through which art historians have previously studied them.",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Alison Singer"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "Tu",
-                    "start_time": [
-                      4,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      6,
-                      30,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "ASY",
-                    "3215"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
         "code": "ARTH389I",
         "name": "Special Topics in Art History and Archaeology; Social and Socialist Realisms: Art, Revolution, and Solidarity in the Global Cold War",
         "credits": {
@@ -18184,6 +18144,46 @@
                     6,
                     30,
                     "Pm"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "ARTH389M",
+        "name": "Special Topics in Art History and Archaeology; Afrofuturism",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "Examines Black creative works that express futuristic spaces of radical possibility and radical imagination, often loosely termed \"Afrofuturism.\" Afrofuturism encompasses a network of Black artists who are geographically diverse and whose creative explorations are located at the intersection of art, technoculture, and Black identity. These visual artists, writers, musicians, and filmmakers engage different mediums and technologies to articulate new futures through a Black cultural lens, often with a space-age theme. Throughout this course, we will trace the Afrofuturist point of view in 20th and 21st century Black speculative fiction, film, music, and the visual arts. We will analyze fiction by authors like Octavia Butler and Samuel R. Delany, study artworks by Wangechi Mutu, Jean-Michel Basquiat, and Yinka Shonibare, explore the music and visual output by Sun Ra, Parliament Funkadelic, and Janelle Mon\u001ae and consider films such as \"Black Panther.\"",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "Tu",
+                    "start_time": [
+                      4,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      6,
+                      30,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "ASY",
+                    "3215"
                   ]
                 }
               }
@@ -20398,21 +20398,20 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Ji Park",
               "Antwon Key"
             ],
             "class_meetings": [
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "TuTh",
+                    "days": "MW",
                     "start_time": [
-                      12,
+                      9,
                       30,
-                      "Pm"
+                      "Am"
                     ],
                     "end_time": [
-                      3,
+                      12,
                       0,
                       "Pm"
                     ]
@@ -20447,14 +20446,14 @@
                   "classtime": {
                     "days": "MW",
                     "start_time": [
-                      9,
-                      0,
-                      "Am"
+                      12,
+                      30,
+                      "Pm"
                     ],
                     "end_time": [
-                      11,
-                      30,
-                      "Am"
+                      3,
+                      0,
+                      "Pm"
                     ]
                   },
                   "location": [
@@ -21161,12 +21160,12 @@
                   "classtime": {
                     "days": "TuTh",
                     "start_time": [
-                      3,
+                      9,
                       30,
-                      "Pm"
+                      "Am"
                     ],
                     "end_time": [
-                      6,
+                      12,
                       0,
                       "Pm"
                     ]
@@ -21201,12 +21200,12 @@
                   "classtime": {
                     "days": "MW",
                     "start_time": [
-                      12,
+                      3,
                       30,
                       "Pm"
                     ],
                     "end_time": [
-                      3,
+                      6,
                       0,
                       "Pm"
                     ]
@@ -26136,8 +26135,8 @@
                     ]
                   },
                   "location": [
-                    "ESJ",
-                    "0215"
+                    "IRB",
+                    "1116"
                   ]
                 }
               },
@@ -26186,8 +26185,8 @@
                     ]
                   },
                   "location": [
-                    "ESJ",
-                    "0215"
+                    "IRB",
+                    "1116"
                   ]
                 }
               },
@@ -37918,13 +37917,13 @@
                   "classtime": {
                     "days": "TuTh",
                     "start_time": [
-                      9,
-                      30,
+                      8,
+                      0,
                       "Am"
                     ],
                     "end_time": [
-                      10,
-                      45,
+                      9,
+                      15,
                       "Am"
                     ]
                   },
@@ -39511,7 +39510,7 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "MW",
+                    "days": "TuTh",
                     "start_time": [
                       12,
                       0,
@@ -39523,10 +39522,7 @@
                       "Pm"
                     ]
                   },
-                  "location": [
-                    "VMH",
-                    "1520"
-                  ]
+                  "location": null
                 }
               }
             ]
@@ -51693,7 +51689,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Instructor: TBA"
+              "Nikita Kimani"
             ],
             "class_meetings": [
               {
@@ -51722,13 +51718,13 @@
           {
             "sec_code": "0201",
             "instructors": [
-              "Instructor: TBA"
+              "Nikita Kimani"
             ],
             "class_meetings": [
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "Tu",
+                    "days": "W",
                     "start_time": [
                       4,
                       0,
@@ -51741,8 +51737,8 @@
                     ]
                   },
                   "location": [
-                    "JMZ",
-                    "1120"
+                    "SKN",
+                    "1115"
                   ]
                 }
               }
@@ -55469,10 +55465,7 @@
                       "Pm"
                     ]
                   },
-                  "location": [
-                    "VMH",
-                    "1520"
-                  ]
+                  "location": null
                 }
               }
             ]
@@ -64984,20 +64977,17 @@
                   "classtime": {
                     "days": "TuTh",
                     "start_time": [
-                      3,
-                      30,
+                      2,
+                      0,
                       "Pm"
                     ],
                     "end_time": [
-                      4,
-                      45,
+                      3,
+                      15,
                       "Pm"
                     ]
                   },
-                  "location": [
-                    "PLS",
-                    "1140"
-                  ]
+                  "location": null
                 }
               }
             ]
@@ -65395,20 +65385,17 @@
                   "classtime": {
                     "days": "TuTh",
                     "start_time": [
-                      3,
-                      30,
+                      2,
+                      0,
                       "Pm"
                     ],
                     "end_time": [
-                      4,
-                      45,
+                      3,
+                      15,
                       "Pm"
                     ]
                   },
-                  "location": [
-                    "PLS",
-                    "1140"
-                  ]
+                  "location": null
                 }
               }
             ]
@@ -65454,7 +65441,10 @@
                       "Am"
                     ]
                   },
-                  "location": null
+                  "location": [
+                    "CHE",
+                    "2145"
+                  ]
                 }
               }
             ]
@@ -94596,6 +94586,46 @@
         ]
       },
       {
+        "code": "COMM398W",
+        "name": "Selected Topics in Communication; Rhetoric, Racism, Resistance",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "This course will engage the relationship between communication, racism, and resistance. We'll explore how rhetoric contributes to and reinforces racial systems of power alongside the ways racialized communities wield rhetoric as a mode of resistance. The goal of the course is for students to reflect on the role of rhetoric in sustaining systems of disenfranchisement, how rhetoric can be a form of racial violence, and the profound ways rhetoric can assist in dismantling racist structures of power. Topics include studying the social movements from Black, Asian American, Latinx, and Indigenous communities; colorblind and post-racial public discourse; DEI in contemporary political debates; intersectional approaches to the study of racism; and the transnational and imperial politics of racism within and beyond the United States.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "TuTh",
+                    "start_time": [
+                      11,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      12,
+                      15,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "TYD",
+                    "0102"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
         "code": "COMM399",
         "name": "Honors Thesis",
         "credits": {
@@ -103173,36 +103203,6 @@
                   "location": [
                     "TYD",
                     "1118"
-                  ]
-                }
-              },
-              "OnlineAsync"
-            ]
-          },
-          {
-            "sec_code": "0301",
-            "instructors": [
-              "Ronda Ansted"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "Tu",
-                    "start_time": [
-                      3,
-                      30,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      5,
-                      20,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "TYD",
-                    "0102"
                   ]
                 }
               },
@@ -121558,6 +121558,35 @@
                     "1322"
                   ]
                 }
+              }
+            ]
+          },
+          {
+            "sec_code": "0102",
+            "instructors": [
+              "Danilo Romero"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "F",
+                    "start_time": [
+                      10,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      10,
+                      50,
+                      "Am"
+                    ]
+                  },
+                  "location": [
+                    "JMP",
+                    "2222"
+                  ]
+                }
               },
               {
                 "InPerson": {
@@ -129155,21 +129184,21 @@
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "TuTh",
+                    "days": "M",
                     "start_time": [
-                      11,
+                      5,
                       0,
-                      "Am"
+                      "Pm"
                     ],
                     "end_time": [
-                      12,
-                      15,
+                      7,
+                      30,
                       "Pm"
                     ]
                   },
                   "location": [
-                    "PLS",
-                    "1115"
+                    "AJC",
+                    "2119"
                   ]
                 }
               }
@@ -137601,7 +137630,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Julius Fleming"
+              "Instructor: TBA"
             ],
             "class_meetings": [
               {
@@ -138060,7 +138089,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Julius Fleming"
+              "Instructor: TBA"
             ],
             "class_meetings": [
               {
@@ -152873,6 +152902,46 @@
                   "location": [
                     "SYM",
                     "0215"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "ENSP203",
+        "name": "Perspectives in Environmental Justice",
+        "credits": {
+          "Amount": 1
+        },
+        "gen_eds": null,
+        "description": "This course will explore campus based environmental justice related course offerings, local environmental justice initiatives, and employment opportunities that exist for students having an interest in environmental justice",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "MW",
+                    "start_time": [
+                      4,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      5,
+                      15,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "PLS",
+                    "1117"
                   ]
                 }
               }
@@ -176088,38 +176157,38 @@
         ]
       },
       {
-        "code": "HACS201",
-        "name": "Introduction to UNIX",
+        "code": "HACS208C",
+        "name": "Seminar in Cybersecurity; Interpersonal Cyber Communications",
         "credits": {
-          "Amount": 1
+          "Amount": 3
         },
         "gen_eds": null,
-        "description": "Introduction to the operating system UNIX through lectures and hands-on assignments.",
+        "description": "",
         "sections": [
           {
             "sec_code": "0101",
             "instructors": [
-              "Bertrand Sobesto"
+              "Instructor: TBA"
             ],
             "class_meetings": [
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "Th",
+                    "days": "TuTh",
                     "start_time": [
-                      5,
+                      9,
                       30,
-                      "Pm"
+                      "Am"
                     ],
                     "end_time": [
-                      6,
-                      20,
-                      "Pm"
+                      10,
+                      45,
+                      "Am"
                     ]
                   },
                   "location": [
-                    "PHY",
-                    "4311"
+                    "PFR",
+                    "1105"
                   ]
                 }
               }
@@ -176274,6 +176343,35 @@
                 }
               }
             ]
+          },
+          {
+            "sec_code": "0201",
+            "instructors": [
+              "Cassandra Harrington"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "TuTh",
+                    "start_time": [
+                      11,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      12,
+                      15,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "PHY",
+                    "4311B"
+                  ]
+                }
+              }
+            ]
           }
         ]
       },
@@ -176403,46 +176501,6 @@
         "gen_eds": null,
         "description": "",
         "sections": null
-      },
-      {
-        "code": "HACS497",
-        "name": "Cybersecurity Experience Reflection",
-        "credits": {
-          "Amount": 3
-        },
-        "gen_eds": null,
-        "description": "Cybersecurity experience is defined as an experiential learning activity either with a University of Maryland entity or with an external organization that will provide valuable, hands-on experience to supplement the knowledge learned in other ACES coursework. This course is intended to help students reflect on their cybersecurity experience and to learn from others' cybersecurity experiences. It is also intended to help students gain professional skills that will aid in their future career.",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Cassandra Harrington"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "TuTh",
-                    "start_time": [
-                      12,
-                      30,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      1,
-                      45,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "PHY",
-                    "4311B"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
       },
       {
         "code": "HACS498",
@@ -183036,7 +183094,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Richard Bell"
+              "Howard Smead"
             ],
             "class_meetings": [
               {
@@ -183086,7 +183144,7 @@
           {
             "sec_code": "0102",
             "instructors": [
-              "Richard Bell"
+              "Howard Smead"
             ],
             "class_meetings": [
               {
@@ -183136,7 +183194,7 @@
           {
             "sec_code": "0103",
             "instructors": [
-              "Richard Bell"
+              "Howard Smead"
             ],
             "class_meetings": [
               {
@@ -183186,7 +183244,7 @@
           {
             "sec_code": "0104",
             "instructors": [
-              "Richard Bell"
+              "Howard Smead"
             ],
             "class_meetings": [
               {
@@ -183236,7 +183294,7 @@
           {
             "sec_code": "0105",
             "instructors": [
-              "Richard Bell"
+              "Howard Smead"
             ],
             "class_meetings": [
               {
@@ -183286,7 +183344,7 @@
           {
             "sec_code": "0106",
             "instructors": [
-              "Richard Bell"
+              "Howard Smead"
             ],
             "class_meetings": [
               {
@@ -185495,7 +185553,7 @@
           "Amount": 3
         },
         "gen_eds": null,
-        "description": "",
+        "description": "Study of the Vikings from their origins in late antique Scandinavia through the Norman conquest, looking at them both as feared pillagers and conquerors in the west and merchant adventurers in the east. Focus on combining textual histories, myth, and archaeology to reconstruct an image of Viking life, motivations, and society.",
         "sections": [
           {
             "sec_code": "0101",
@@ -195552,6 +195610,35 @@
             "class_meetings": [
               "OnlineAsync"
             ]
+          },
+          {
+            "sec_code": "0104",
+            "instructors": [
+              "Mira Azarm"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "M",
+                    "start_time": [
+                      4,
+                      0,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      5,
+                      30,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "ESJ",
+                    "2101"
+                  ]
+                }
+              }
+            ]
           }
         ]
       },
@@ -195655,7 +195742,7 @@
           {
             "sec_code": "0101",
             "instructors": [
-              "Instructor: TBA"
+              "Mira Azarm"
             ],
             "class_meetings": [
               "Unspecified"
@@ -205142,86 +205229,6 @@
         ]
       },
       {
-        "code": "INST388B",
-        "name": "\"Maker Movement\" Approach to Computing; Wunderkammer",
-        "credits": {
-          "Amount": 1
-        },
-        "gen_eds": null,
-        "description": "This 1-credit course explores the creation of Wunderkammers, a 16th century room or space for oddities, curiosities, and more. We will approach this from a modern perspective, learning about and using objects, technology and interactivity, culminating in a public, experiential presentation. Students will learn all the tools needed to make their imaginative rooms come to life: projection, physical computation, fabrication and installation techniques.",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Instructor: TBA"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "M",
-                    "start_time": [
-                      2,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      4,
-                      0,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "PLS",
-                    "1168"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "code": "INST388C",
-        "name": "\"Maker Movement\" Approach to Computing; Transmedia Storytelling",
-        "credits": {
-          "Amount": 1
-        },
-        "gen_eds": null,
-        "description": "Students will learn about transmedia storytelling which is a process where integral elements of a fiction get dispersed systematically across multiple delivery channels for the purpose of creating a unified and coordinated entertainment experience. How are these interactive stories conceived of? Who decides which media they traverse, what technologies they use, which audiences to target and how? How do transmedia designers decide which aspects or story bits are interactive and which are like \"cutscenes\" that provide background and exposition? This practicum will introduce students to the social, technological, and creative dimensions of interactive transmedia experiences (story worlds, alternate reality games, various book formats).",
-        "sections": [
-          {
-            "sec_code": "0101",
-            "instructors": [
-              "Instructor: TBA"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "M",
-                    "start_time": [
-                      2,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      4,
-                      0,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "PLS",
-                    "1168"
-                  ]
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
         "code": "INST398G",
         "name": "Special Topics in Information Studies; Leadership in Learning Communities",
         "credits": {
@@ -206188,35 +206195,6 @@
                 }
               }
             ]
-          },
-          {
-            "sec_code": "0107",
-            "instructors": [
-              "Instructor: TBA"
-            ],
-            "class_meetings": [
-              {
-                "InPerson": {
-                  "classtime": {
-                    "days": "TuTh",
-                    "start_time": [
-                      2,
-                      0,
-                      "Pm"
-                    ],
-                    "end_time": [
-                      3,
-                      15,
-                      "Pm"
-                    ]
-                  },
-                  "location": [
-                    "HJP",
-                    "2242"
-                  ]
-                }
-              }
-            ]
           }
         ]
       },
@@ -206422,10 +206400,7 @@
         "code": "INST608T",
         "name": "Special Topics in Information Studies; Trauma-Informed Librarianship",
         "credits": {
-          "Range": [
-            1,
-            3
-          ]
+          "Amount": 3
         },
         "gen_eds": null,
         "description": "",
@@ -207366,6 +207341,26 @@
           },
           {
             "sec_code": "IM02",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              "OnlineAsync"
+            ]
+          }
+        ]
+      },
+      {
+        "code": "INST764",
+        "name": "Data Literacy for Arts and Entertainment Management",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "This survey course provides an overview of the integral use of data and information to manage, inform the operations, engage customers, patrons, and donors, and influence product/exhibit/program design in arts and entertainment businesses and organizations. The course will introduce core concepts of data literacy such as metadata and data management for collection curation and management, information seeking behaviors and enabling search, data management for business operations, descriptive analytics for reporting, using data for customer relationship management, and more advanced analytics. The course will explore how all these concepts fit together in the context of Arts and Entertainment Management and provide laboratory projects that provide hands-on experience with the different information and data management practices discussed.",
+        "sections": [
+          {
+            "sec_code": "IM01",
             "instructors": [
               "Instructor: TBA"
             ],
@@ -211067,19 +211062,19 @@
                   "classtime": {
                     "days": "MW",
                     "start_time": [
-                      1,
+                      11,
                       0,
-                      "Pm"
+                      "Am"
                     ],
                     "end_time": [
-                      2,
+                      12,
                       50,
                       "Pm"
                     ]
                   },
                   "location": [
-                    "KNI",
-                    "2107"
+                    "TWS",
+                    "0222B"
                   ]
                 }
               }
@@ -211224,7 +211219,7 @@
                     ],
                     "end_time": [
                       6,
-                      30,
+                      20,
                       "Pm"
                     ]
                   },
@@ -211413,6 +211408,46 @@
                   "location": [
                     "TWS",
                     "0116"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "JOUR368T",
+        "name": "Topics in Broadcast and Electronic Media; Documentary Video Production and Cinematography",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "Prerequisite: JOUR347 or JOUR370.<br><br> Introduction to shooting, editing and production of video for film and web; includes visual storytelling, story research, lighting, interviewing, editing, managing video and film projects.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Alanna Kopania"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "MW",
+                    "start_time": [
+                      11,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      12,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "TWS",
+                    "0222A"
                   ]
                 }
               }
@@ -211722,6 +211757,46 @@
                   "location": [
                     "KNI",
                     "2103"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "JOUR389P",
+        "name": "News Coverage of Special Topics; Beyond the Briefing Room: Covering the White House and National Politics in a Divided America",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "Prerequisite: JOUR320.<br><br> This is a course about the practice of political journalism at the highest level. We will explore political bias and objectivity, the debate over the public's right to know, national security and classification, and manipulation by White House officials. Students willfollow the 2024 election from the perspective of a correspondent on the trail. And we will work on critical skills: writing on deadline, developing sources, crafting questions for live briefings, building expertise quickly, using new technologies, and framing enterprise stories.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "TuTh",
+                    "start_time": [
+                      9,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      10,
+                      50,
+                      "Am"
+                    ]
+                  },
+                  "location": [
+                    "KNI",
+                    "1101"
                   ]
                 }
               }
@@ -213462,7 +213537,7 @@
                     ],
                     "end_time": [
                       6,
-                      30,
+                      20,
                       "Pm"
                     ]
                   },
@@ -213609,6 +213684,46 @@
                   "location": [
                     "TWS",
                     "0116"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "JOUR668T",
+        "name": "Topics in Broadcasting and Electronic Media; Documentary Video Production and Cinematography",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "Prerequisite: JOUR501 or JOUR502.<br><br> Introduction to shooting, editing and production of video for film and web; includes visual storytelling, story research, lighting, interviewing, editing, managing video and film projects.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Alanna Kopania"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "MW",
+                    "start_time": [
+                      11,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      12,
+                      50,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "TWS",
+                    "0222A"
                   ]
                 }
               }
@@ -213889,6 +214004,46 @@
                   "location": [
                     "KNI",
                     "2103"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "JOUR689P",
+        "name": "News Coverage of Specialized Topics; Beyond the Briefing Room: Covering the White House and National Politics in a Divided America",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "Prerequisite: JOUR620.<br><br> This is a course about the practice of political journalism at the highest level. We will explore political bias and objectivity, the debate over the public's right to know, national security and classification, and manipulation by White House officials. Students willfollow the 2024 election from the perspective of a correspondent on the trail. And we will work on critical skills: writing on deadline, developing sources, crafting questions for live briefings, building expertise quickly, using new technologies, and framing enterprise stories.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "TuTh",
+                    "start_time": [
+                      9,
+                      0,
+                      "Am"
+                    ],
+                    "end_time": [
+                      10,
+                      50,
+                      "Am"
+                    ]
+                  },
+                  "location": [
+                    "KNI",
+                    "1101"
                   ]
                 }
               }
@@ -235941,27 +236096,27 @@
           {
             "sec_code": "0501",
             "instructors": [
-              "Instructor: TBA"
+              "Ke Chen"
             ],
             "class_meetings": [
               {
                 "InPerson": {
                   "classtime": {
-                    "days": "MWF",
+                    "days": "TuTh",
                     "start_time": [
-                      3,
+                      2,
                       0,
                       "Pm"
                     ],
                     "end_time": [
                       3,
-                      50,
+                      15,
                       "Pm"
                     ]
                   },
                   "location": [
-                    "PHY",
-                    "2213"
+                    "HBK",
+                    "0123"
                   ]
                 }
               }
@@ -269953,6 +270108,46 @@
         ]
       },
       {
+        "code": "PLCY488P",
+        "name": "Advanced Special Topics in Public Policy; Science and Global Security",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "Prerequisites: Must have taken one of the following two-course physics sequences: PHYS131 and 132; PHYS141 and PHYS142; PHYS161 and PHYS260; or PHYS171 and PHYS272. Restriction: Must have earned a minimum of 60 credits.<br><br> This course examines technologies of modern warfare and intelligence. Topics include the design, production, deployment, and effects of nuclear weapons; ballistic missiles and missile defense; bombers, cruise missiles, hypersonic weapons, and air defense; submarines and anti-submarine warfare; artificial intelligence and autonomous vehicles; satellites and anti-satellite weapons; verification and intelligence technologies; and chemical, biological, and radiological weapons.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Steve Fetter"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "W",
+                    "start_time": [
+                      4,
+                      15,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      6,
+                      45,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "VMH",
+                    "1203"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
         "code": "PLCY610",
         "name": "Quantitative Aspects of Public Policy",
         "credits": {
@@ -270160,6 +270355,46 @@
         ]
       },
       {
+        "code": "PLCY640",
+        "name": "Microeconomic and Policy Analysis",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "Applies intermediate microeconomic theory to public policy issues: resource allocation by firms and consumers; the response of economic agents to changes in incentives; market allocations in competitive and non-competitive environments; and market failures and government remedies. Uses extended case studies of particular issues in such areas as the environment (acid rain), international trade (tariffs), industry regulation (cable TV), and the provision of public goods (highways).",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "Tu",
+                    "start_time": [
+                      1,
+                      30,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      4,
+                      0,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "TMH",
+                    "0102"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
         "code": "PLCY641",
         "name": "Macroeconomics and Policy Analysis",
         "credits": {
@@ -270301,6 +270536,46 @@
                   "location": [
                     "JMZ",
                     "3205"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "PLCY688P",
+        "name": "Topics in Public Policy; Science, Technology, and National Security",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "This course examines technologies of modern warfare and intelligence. Topics include the design, production, deployment, and effects of nuclear weapons; ballistic missiles and missile defense; bombers, cruise missiles, hypersonic weapons, and air defense; submarines and anti-submarine warfare; artificial intelligence and autonomous vehicles; satellites and anti-satellite weapons; verification and intelligence technologies; and chemical, biological, and radiological weapons. The grade will be determined by weekly problem sets and a take-home final exam. Knowledge of physics at the PHYS 141/142 level helpful but not essential.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Steve Fetter"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "W",
+                    "start_time": [
+                      4,
+                      15,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      6,
+                      45,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "VMH",
+                    "1203"
                   ]
                 }
               }
@@ -270746,13 +271021,13 @@
                   "classtime": {
                     "days": "Tu",
                     "start_time": [
-                      1,
-                      30,
+                      4,
+                      15,
                       "Pm"
                     ],
                     "end_time": [
-                      4,
-                      0,
+                      6,
+                      45,
                       "Pm"
                     ]
                   },
@@ -271007,6 +271282,43 @@
         ]
       },
       {
+        "code": "PLCY781",
+        "name": "International Economic Policy",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "Issues and choices facing the United States in today's global economy. Primary, but not exclusive, emphasis is given to \"competitive interdependence\" among advanced industrial societies.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "Tu",
+                    "start_time": [
+                      9,
+                      15,
+                      "Am"
+                    ],
+                    "end_time": [
+                      11,
+                      45,
+                      "Am"
+                    ]
+                  },
+                  "location": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
         "code": "PLCY783",
         "name": "Development and Foreign Aid",
         "credits": {
@@ -271039,6 +271351,46 @@
                   "location": [
                     "JMZ",
                     "1103"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "PLCY784",
+        "name": "Disease, Disaster, and Development",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "Studies development, the process by which needy people in fragile societies become self-sufficient people in resilient societies, in relation to disease and disaster, with particular attention to the developed world's response.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Instructor: TBA"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "W",
+                    "start_time": [
+                      9,
+                      15,
+                      "Am"
+                    ],
+                    "end_time": [
+                      11,
+                      45,
+                      "Am"
+                    ]
+                  },
+                  "location": [
+                    "VMH",
+                    "1203"
                   ]
                 }
               }
@@ -290438,7 +290790,7 @@
           {
             "sec_code": "0401",
             "instructors": [
-              "Ke Chen"
+              "Instructor: TBA"
             ],
             "class_meetings": [
               {
@@ -298589,6 +298941,46 @@
         "sections": null
       },
       {
+        "code": "TLPL631",
+        "name": "Historical Foundations of the Arts in Education",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "An investigation into major historical events and underlying beliefs, values and practices that influence contemporary arts education (visual art, drama, dance, music) at all levels of instruction. Selected literature that focuses on cultural contexts, individuals, institutions, events and national and international perspectives is used to investigate changing conceptions and practices of arts education.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Margaret Walker"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "Tu",
+                    "start_time": [
+                      4,
+                      15,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      7,
+                      0,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "EDU",
+                    "1315"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
         "code": "TLPL645",
         "name": "Content Area Reading",
         "credits": {
@@ -298922,7 +299314,7 @@
                   },
                   "location": [
                     "EDU",
-                    "1315"
+                    "2121"
                   ]
                 }
               }
@@ -299003,6 +299395,46 @@
                   "location": [
                     "EDU",
                     "3315"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "TLPL681",
+        "name": "History of Education in the United States",
+        "credits": {
+          "Amount": 3
+        },
+        "gen_eds": null,
+        "description": "A study of the origins and development of education in the United States, emphasizing the variety of interpretive and methodological concerns that define the field.",
+        "sections": [
+          {
+            "sec_code": "0101",
+            "instructors": [
+              "Campbell Scribner"
+            ],
+            "class_meetings": [
+              {
+                "InPerson": {
+                  "classtime": {
+                    "days": "Tu",
+                    "start_time": [
+                      4,
+                      15,
+                      "Pm"
+                    ],
+                    "end_time": [
+                      7,
+                      0,
+                      "Pm"
+                    ]
+                  },
+                  "location": [
+                    "TWS",
+                    "0221"
                   ]
                 }
               }
