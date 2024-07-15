@@ -10,19 +10,23 @@ Copyright (C) 2024 Andrew Cupps
     export let target: string = '_self';
     export let fullWidth: boolean = false;
     export let isOnPage: boolean = false;
+    export let reduceXMargin: boolean = false;
 </script>
 
-<a href={link} target={target}
-        class='mx-4 px-1 font-normal transition'
-        class:w-[90%]={fullWidth}
-        class:siteLinkUnderline={isOnPage}
-        class:text-orange={isOnPage}
-        class:hover:text-orange={!isOnPage}
-        class:dark:hover:text-lightOrange={!isOnPage}
-        class:text-textLight={!isOnPage}
-        class:dark:text-white={!isOnPage}>
-    {text}
-</a>
+<div class='mx-4 px-1 font-normal'
+        class:mx-0={reduceXMargin}>
+    <a href={link} target={target}
+        class='transition text-nowrap'
+            class:w-[90%]={fullWidth}
+            class:siteLinkUnderline={isOnPage}
+            class:text-orange={isOnPage}
+            class:hover:text-orange={!isOnPage}
+            class:dark:hover:text-lightOrange={!isOnPage}
+            class:text-textLight={!isOnPage}
+            class:dark:text-white={!isOnPage}>
+        {text}
+    </a>
+</div>
 
 <style>
     .siteLinkUnderline {
